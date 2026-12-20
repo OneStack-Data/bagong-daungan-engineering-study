@@ -6,7 +6,7 @@ Built for **Planetary Command** / **The Counter**.
 
 ![Bagong Daungan — Traders Drum (k3) Axial View](docs/media/traders-drum-city-sky.jpg)
 
-### 🚀 **[Launch the Interactive Prototype (1:23 CAD→Blender Walkthrough + 3D Drum Cart + 2:14 Doc) →](https://onestack-data.github.io/bagong-daungan-engineering-study/)**
+### 🚀 **[Launch the Interactive Prototype (1:24 CAD→Blender Walkthrough + 3D Drum Cart + 2:14 Doc) →](https://onestack-data.github.io/bagong-daungan-engineering-study/)**
 ### 🛞 **[Drive the Curved Drum Directly (Zero-Dependency 3D WebGL) →](https://onestack-data.github.io/bagong-daungan-engineering-study/drum-carts/)**
 
 ---
@@ -63,7 +63,7 @@ cargo run --release --example bagong_radiation_mc
 
 ## What's Inside
 
-- **`docs/`** — Live interactive web prototype (GitHub Pages): **1:23 CAD → Engineering → Blender Walkthrough** (moving FreeCAD v4 CAD, rotating hub seals & magnetic bearings, Blender city flythroughs, eye-level Blender walking tours, playable Rust/WebGL payoff & receipts), **embedded 3D WebGL Drum Cart simulator** (`docs/drum-carts/`), 2:14 chaptered engineering documentary, 11-hotspot interactive blueprint explorer, 20-image Cycles/CAD gallery, live dropped-ball Coriolis simulator, 7-mode power & thermal explorer, casualty & Harbour lock ODE tester, CalculiX FEA/BOM charts, and searchable `F01–F33` closure matrix.
+- **`docs/`** — Live interactive web prototype (GitHub Pages): **1:24 CAD → Engineering → Blender Walkthrough** (moving FreeCAD v4 CAD, rotating hub seals & magnetic bearings, Blender city flythroughs, eye-level curved-street Blender walk, real-time NeDO neural cloth residents, playable Rust/WebGL payoff & receipts), **embedded 3D WebGL Drum Cart simulator** (`docs/drum-carts/`), 2:14 chaptered engineering documentary, 11-hotspot interactive blueprint explorer, 20-image Cycles/CAD gallery, live dropped-ball Coriolis simulator, 7-mode power & thermal explorer, casualty & Harbour lock ODE tester, CalculiX FEA/BOM charts, and searchable `F01–F33` closure matrix.
 - **`study/closure-2026-12-17/`** — Complete `F01–F33` closure matrix, master design basis, **all 13 CalculiX `2.23` `.inp` FEA decks** (including `*HEAT TRANSFER` cryo-rock transient), Python ODE/thermal/ECLSS/lock/excavation scripts, and verified JSON reports.
 - **`study/cad-2026-12-17/`** — Parametric FreeCAD `26.3` / OpenCASCADE B-Rep builders, clash audit (`0/207`), exact BOM & mass budget, studio cutaway renders, and engineering cross-section blueprints (`BP-01..BP-07`).
 - **`examples/`** — Three standalone zero-dependency Rust solvers extracted cleanly from the project's physics engine.

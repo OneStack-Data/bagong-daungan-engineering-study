@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bagong Daungan — Open Engineering Study &amp; Interactive Prototype</title>
-  <meta name="description" content="2 months, 89 rounds, 589 commits of AI-led multi-physics engineering inside real asteroid (39282) 2001 BM36 — with live in-browser 3D WebGL drum cart driving, Coriolis physics, 215.22 Mt FreeCAD v4 CAD (0/207 clashes), 13/13 CalculiX 2.23 3D FEA decks, and 1M-ray Rust radiation MC." />
+  <meta name="description" content="A 150,000-person spinning asteroid city—modeled in exact 3D FreeCAD CAD, stress-tested with 13 CalculiX 3D FEA decks, ray-traced for radiation, and playable in our custom Rust engine. Open interactive labs &amp; solvers (physical tests still open)." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Bagong Daungan — Playable Asteroid City &amp; Open Engineering Study" />
-  <meta property="og:description" content="Not one-shot AI slop: 62 days, 89 rounds, 589 commits. Drive the curved 3D drum cart, drop Coriolis balls, inspect 13 CalculiX FEA decks &amp; run zero-dep Rust solvers." />
+  <meta property="og:description" content="Shoot a gun inside a spinning 150,000-person asteroid city and Coriolis bends the bullet. Inspect 73 exact CAD solids, 13 CalculiX FEA decks, and zero-dep Rust solvers." />
   <meta property="og:url" content="https://onestack-data.github.io/bagong-daungan-engineering-study/" />
   <meta property="og:image" content="https://onestack-data.github.io/bagong-daungan-engineering-study/media/og-preview.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bagong Daungan — Playable Asteroid City &amp; Open Engineering Study" />
-  <meta name="twitter:description" content="62 days of AI-led engineering: walk, shoot Coriolis bullets, fly to zero-g, drive the 3D drum cart live, and inspect every CAD/FEA/Rust receipt." />
+  <meta name="twitter:description" content="Coriolis ballistics, 0.50g→0.12g flight, 73 exact FreeCAD solids, 13 CalculiX FEA decks &amp; open Rust solvers—physical tests still open." />
   <meta name="twitter:image" content="https://onestack-data.github.io/bagong-daungan-engineering-study/media/og-preview.jpg" />
   <style>
     :root {
@@ -44,7 +44,9 @@
     .badges { display: flex; flex-wrap: wrap; gap: 8px; }
     .badge { font-family: var(--mono); font-size: 11px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--card2); color: var(--fg); }
     .badge.warn { border-color: var(--warning); color: var(--warning); }
-    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .kpi-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+    @media (max-width: 980px) { .kpi-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 560px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
     .kpi b { display: block; font-size: 21px; font-variant-numeric: tabular-nums; }
     .kpi span { font-size: 12px; color: var(--muted); }
     .green { color: var(--success); }
@@ -95,30 +97,30 @@
 <body>
   <div class="wrap">
     <!-- Hero Header -->
-    <header class="card">
+    <header class="card" style="padding:16px 20px;">
       <div class="row">
         <div>
-          <p class="eyebrow">Open Engineering Study · (39282) 2001 BM36 · Built for The Counter / Planetary Command</p>
+          <p class="eyebrow">Open Engineering Study · Real Asteroid (39282) 2001 BM36</p>
           <h1>Bagong Daungan</h1>
           <p class="lead">
-            A 150,000-person spinning asteroid harbour — engineered with real 3D CalculiX FEA, coupled life-support ODEs, 1M-history radiation Monte Carlo, zero-clash 11-tier CAD, and Blender Cycles OPTIX rendering.
+            A 150,000-person spinning asteroid city—modeled in exact 3D CAD, stress-tested with CalculiX FEA, ray-traced for cosmic radiation, and playable in our custom Rust engine.
           </p>
         </div>
         <div class="badges">
-          <span class="badge">CalculiX 2.23</span>
+          <span class="badge">CalculiX 2.23 FEA</span>
           <span class="badge">FreeCAD v4 · 73 Solids</span>
-          <span class="badge">Cycles OPTIX AgX</span>
-          <span class="badge warn">#617 Physical Tests Open</span>
+          <span class="badge">Custom Rust Engine</span>
+          <span class="badge warn">Physical Tests Still Open</span>
         </div>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;">
-        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study" target="_blank" rel="noopener" class="btn active" style="text-decoration:none;">GitHub Study, CAD &amp; Rust Solvers ↗</a>
-        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/releases/tag/v1.0-closure-2026-12-17" target="_blank" rel="noopener" class="btn" style="text-decoration:none;">Full 1080p Master Video &amp; Release Archive ↗</a>
-        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/blob/main/CITATION.cff" target="_blank" rel="noopener" class="btn" style="text-decoration:none;">Cite This Study (CITATION.cff) ↗</a>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
+        <a href="#video-theater" class="btn active" style="text-decoration:none;">Watch 64s Walkthrough ↓</a>
+        <button class="btn" onclick="jumpTab('coriolis')">Try Coriolis &amp; Drum Labs ↓</button>
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study" target="_blank" rel="noopener" class="btn" style="text-decoration:none;">GitHub CAD, FEA &amp; Rust Solvers ↗</a>
       </div>
       <div class="kpi-grid">
         <div class="subcard kpi"><b>215.22 Mt</b><span>CAD Mass (4.59% spoil used)</span></div>
-        <div class="subcard kpi"><b class="green">0 / 207</b><span>OCCT Solid Clashes</span></div>
+        <div class="subcard kpi"><b class="green">0 / 207</b><span>Solid Clashes</span></div>
         <div class="subcard kpi"><b>150,000</b><span>Residents (8 Drums)</span></div>
         <div class="subcard kpi"><b>14.67 GWth</b><span>Radiator Capacity</span></div>
         <div class="subcard kpi"><b>99.29%</b><span>Water Recovery Loop</span></div>
@@ -126,37 +128,20 @@
       </div>
     </header>
 
-    <!-- Anti-AI-Slop Receipts Banner -->
-    <section class="card" style="border-color:rgba(245,158,11,0.45);background:linear-gradient(135deg,rgba(245,158,11,0.08),rgba(17,26,40,0.96) 55%);">
-      <div class="row" style="gap:16px;align-items:flex-start;">
-        <div style="flex:2;min-width:260px;">
-          <p class="eyebrow" style="color:var(--primary);">How This Study Was Built · Anti-AI-Slop Receipts</p>
-          <h2 style="margin-bottom:6px;">Not a one-shot prompt. 62 days of AI-led, adversarially reviewed engineering.</h2>
-          <p class="small" style="font-size:13.5px;color:#cbd5e1;margin:0;">
-            Between <b>Oct 19 and Dec 20, 2026</b>, a human steered vision and taste while frontier AI led <b>89 sequential engineering rounds (<code>R02–R90</code>)</b>, <b>271 study commits + 318 Blender 3D commits</b>, and <b>113+ explicit human decisions</b>. Multi-chat adversarial reviewers repeatedly returned <code>CANNOT ESTABLISH FEASIBILITY</code>, negative-control FEA caught buckling (<code>G1_150</code> 688.9 MPa, λ₁=1.89 → redesigned <code>G3_400</code> λ₁=34.39), and blind cold-read QA agents failed early 3D passes until mesh QA hit <code>0/0/0/0/0</code>. Internal issue <b><code>#617</code> stays intentionally OPEN</b> because simulation ≠ physical regolith, cryo-grout, bellows, or Vectran qualification.
-          </p>
-        </div>
-        <div style="flex:1;min-width:220px;display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-          <div class="subcard kpi" style="padding:10px;"><b class="cyan" style="font-size:18px;">62 days</b><span>Oct 19 → Dec 20</span></div>
-          <div class="subcard kpi" style="padding:10px;"><b style="font-size:18px;">89 rounds</b><span>R02 → R90</span></div>
-          <div class="subcard kpi" style="padding:10px;"><b class="amber" style="font-size:18px;">589 commits</b><span>271 study + 318 3D</span></div>
-          <div class="subcard kpi" style="padding:10px;"><b class="green" style="font-size:18px;">113+ picks</b><span>Human-steered</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Video Theater -->
-    <section class="card">
+    <!-- Featured Video Theater (Above the Fold) -->
+    <section class="card" id="video-theater">
       <div class="row" style="margin-bottom:10px;">
         <div>
-          <p class="eyebrow" id="vid-eyebrow">5-Act Walkthrough · Live Moving 3D CAD → Rotating Seals &amp; Bearings → Blender Walk &amp; NeDO Cloth → Playable Game</p>
-          <h2 id="vid-heading">Watch the 1:24 CAD → Engineering → Blender Walkthrough</h2>
+          <p class="eyebrow" id="vid-eyebrow">Payoff-First Walkthrough · Playable Rust Physics → 3D CAD &amp; Seals → FEA Failure-Fix → Cycles City</p>
+          <h2 id="vid-heading">Watch the 64s Gameplay → CAD → FEA Walkthrough (with Audio)</h2>
         </div>
-        <span class="mono small" id="vid-meta">1920×1080 · 24 fps · 1:24 · H.264</span>
+        <span class="mono small" id="vid-meta">1280×720 web · 24 fps · 1:04 · H.264 + AAC</span>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-        <button class="btn active" id="vid-btn-viral">1:24 CAD → Engineering → Blender Walkthrough</button>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center;">
+        <button class="btn active" id="vid-btn-viral">64s Gameplay → CAD → FEA Walkthrough (Audio)</button>
         <button class="btn" id="vid-btn-doc">2:14 Full 10-Chapter Engineering Documentary</button>
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/releases/tag/v1.0-closure-2026-12-17" target="_blank" rel="noopener" class="small mono" style="color:var(--accent);margin-left:auto;text-decoration:none;">1080p Masters &amp; Archive ↗</a>
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/blob/main/CITATION.cff" target="_blank" rel="noopener" class="small mono" style="color:var(--accent);text-decoration:none;">CITATION.cff ↗</a>
       </div>
       <div class="video-wrap">
         <video id="doc-video" controls preload="metadata" poster="./media/traders-drum-city-sky.jpg">
@@ -169,13 +154,13 @@
     <!-- Interactive Tabs -->
     <nav class="tabs" id="tabs">
       <button class="btn active" data-tab="blueprint">1. Interactive Blueprint</button>
-      <button class="btn" data-tab="cart">2. Drive the Drum (3D WebGL)</button>
+      <button class="btn" data-tab="cart">2. Drum Physics Sandbox (WebGL)</button>
       <button class="btn" data-tab="gallery">3. Render, CAD &amp; Data Gallery (20)</button>
       <button class="btn" data-tab="coriolis">4. Spin-Gravity &amp; Coriolis Lab</button>
       <button class="btn" data-tab="thermal">5. Power &amp; Thermal Explorer</button>
       <button class="btn" data-tab="survival">6. Survival &amp; Radiation Lab</button>
       <button class="btn" data-tab="fea">7. FEA Stress &amp; BOM</button>
-      <button class="btn" data-tab="matrix">8. F01–F33 Matrix</button>
+      <button class="btn" data-tab="matrix">8. Engineering Closure Matrix (33 Checks)</button>
     </nav>
 
     <!-- Tab 1: Blueprint -->
@@ -243,9 +228,9 @@
         <div class="row" style="margin-bottom:10px;">
           <h2>Live Dropped-Ball Coriolis Simulator</h2>
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button class="btn active gbtn" data-g="1.0">1.0 g (k3/k5)</button>
-            <button class="btn gbtn" data-g="0.5">0.5 g (6 drums)</button>
-            <button class="btn gbtn" data-g="0.0">0.0 g (Harbour)</button>
+            <button class="btn active gbtn" data-g="1.0">1.0 g (Family Drums)</button>
+            <button class="btn gbtn" data-g="0.5">0.5 g (Work &amp; Farm Drums)</button>
+            <button class="btn gbtn" data-g="0.0">0.0 g (Zero-G Harbour)</button>
           </div>
         </div>
         <div class="subcard row" style="margin-bottom:10px;">
@@ -338,8 +323,8 @@
         <h2>CalculiX 2.23 FEA Peak Stresses vs Limits</h2>
         <p class="small" style="margin-bottom:12px;">Solved in 3D C3D20 / CAX8 solid &amp; axisymmetric meshes with NLGEOM buckling and 0.1 MPa rubble voids.</p>
         <div class="subcard" style="margin-bottom:12px;border-color:rgba(245,158,11,0.5);">
-          <div class="mono small amber" style="margin-bottom:4px;">FAILURE-DRIVEN ITERATION PROOF · F13 ENDCAP</div>
-          <div style="font-size:13px;color:#e2e8f0;"><b>G1_150 negative control</b> caught knuckle buckling (688.9 MPa, λ₁ = 1.89) → redesigned to stiffened <b>G3_400 + 4 rings</b> (191.0 MPa, <b class="green">λ₁ = 34.39</b>).</div>
+          <div class="mono small amber" style="margin-bottom:4px;">FAILURE-DRIVEN ITERATION PROOF · DRUM ENDCAP</div>
+          <div style="font-size:13px;color:#e2e8f0;"><b>Thin endcap negative control</b> caught knuckle buckling (688.9 MPa, λ₁ = 1.89) → redesigned with <b>thickened endcap + 4 rings</b> (191.0 MPa, <b class="green">λ₁ = 34.39</b>).</div>
         </div>
         <div id="fea-bars"></div>
         <button class="btn" style="margin-top:10px;" onclick="openLB('./media/plate-02-calculix-fea-suite.jpg','CalculiX 2.23 3D FEA Scorecard (13/13 Decks)')">Open Full-Res FEA Scorecard Plate ↗</button>
@@ -376,9 +361,28 @@
       </div>
     </section>
 
+    <!-- How This Study Was Built (Plain-English Verification Banner) -->
+    <section class="card" style="border-color:rgba(245,158,11,0.45);background:linear-gradient(135deg,rgba(245,158,11,0.08),rgba(17,26,40,0.96) 55%);">
+      <div class="row" style="gap:16px;align-items:flex-start;">
+        <div style="flex:2;min-width:260px;">
+          <p class="eyebrow" style="color:var(--primary);">How This Study Was Built · Verification &amp; Honest Boundaries</p>
+          <h2 style="margin-bottom:6px;">62 days of failure-driven, adversarially reviewed engineering.</h2>
+          <p class="small" style="font-size:13.5px;color:#cbd5e1;margin:0;">
+            Between <b>Oct 19 and Dec 20, 2026</b>, a human director steered <b>89 sequential engineering rounds</b>, <b>589 commits</b>, and <b>113+ explicit design decisions</b>. Independent reviewers rejected unfeasible drafts, a negative-control FEA mesh caught endcap buckling (688.9 MPa → redesigned to 191.0 MPa), and blind QA failed early 3D passes until zero clashes remained. <b>Physical feasibility remains intentionally OPEN</b> pending real-world asteroid regolith, cryo-grout, bellows, and Vectran qualification.
+          </p>
+        </div>
+        <div style="flex:1;min-width:220px;display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+          <div class="subcard kpi" style="padding:10px;"><b class="cyan" style="font-size:18px;">62 days</b><span>Oct 19 → Dec 20</span></div>
+          <div class="subcard kpi" style="padding:10px;"><b style="font-size:18px;">89 rounds</b><span>Sequential reviews</span></div>
+          <div class="subcard kpi" style="padding:10px;"><b class="amber" style="font-size:18px;">589 commits</b><span>271 study + 318 3D</span></div>
+          <div class="subcard kpi" style="padding:10px;"><b class="green" style="font-size:18px;">113+ picks</b><span>Human-steered</span></div>
+        </div>
+      </div>
+    </section>
+
     <footer class="card" style="text-align:center;font-size:12px;color:var(--muted);">
-      <b style="color:var(--fg);">Bagong Daungan Open Engineering Study</b> · Asteroid (39282) 2001 BM36 · Built for <b>Planetary Command</b> / <b>The Counter</b><br/>
-      <span class="amber">Status:</span> Computational &amp; CAD closure complete (<code>F01–F33</code>). Physical qualification (<code>#617</code>) remains <b>OPEN</b> pending real-world regolith, cryo-grout, bellows &amp; Vectran testing.<br/>
+      <b style="color:var(--fg);">Bagong Daungan Open Engineering Study</b> · Asteroid (39282) 2001 BM36 · Built for <b>Planetary Command</b><br/>
+      <span class="amber">Status:</span> Computational &amp; CAD closure complete (33 engineering checks). Physical qualification remains <b>OPEN</b> pending real-world regolith, cryo-grout, bellows &amp; Vectran testing.<br/>
       <div style="margin-top:8px;">
         <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study" style="color:var(--accent);" target="_blank" rel="noopener">GitHub Repo &amp; Solvers</a> ·
         <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/blob/main/LICENSE" style="color:var(--accent);" target="_blank" rel="noopener">MIT / CC-BY-4.0 License</a> ·
@@ -437,13 +441,13 @@
       chapterBtns.classList.toggle('hidden', isViral);
       vidSrc.src = isViral ? './bagong-daungan-viral-x-cut.mp4' : './bagong-daungan-showcase-web.mp4';
       vidMeta.textContent = isViral
-        ? '1920×1080 · 24 fps · 1:24 · H.264'
+        ? '1280×720 web · 24 fps · 1:04 · H.264 + AAC'
         : '1280×720 web · 24 fps · 2:14 · 10 Chapters · H.264';
       vidEyebrow.textContent = isViral
-        ? '5-Act Walkthrough · Live Moving 3D CAD → Rotating Seals & Bearings → Blender Walk & NeDO Cloth → Playable Game'
+        ? 'Payoff-First Walkthrough · Playable Rust Physics → 3D CAD & Seals → FEA Failure-Fix → Cycles City'
         : 'Full 10-Chapter Engineering Documentary (Full 1080p master on GitHub Release)';
       vidHeading.textContent = isViral
-        ? 'Watch the 1:24 CAD → Engineering → Blender Walkthrough'
+        ? 'Watch the 64s Gameplay → CAD → FEA Walkthrough (with Audio)'
         : 'Watch the 2:14 Full Engineering Documentary';
       vid.load();
     }
@@ -462,6 +466,10 @@
 
     // Tabs
     let activeTab = 'blueprint';
+    function jumpTab(tabName) {
+      const btn = document.querySelector(`#tabs button[data-tab="${tabName}"]`);
+      if (btn) { btn.click(); document.getElementById('tabs').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }
     document.querySelectorAll('#tabs button').forEach(btn => btn.addEventListener('click', () => {
       activeTab = btn.dataset.tab;
       document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('active', b === btn));
@@ -490,7 +498,7 @@
       ["./media/freecad-v4-studio-cutaways.jpg", "FreeCAD v4 3D Studio Cutaway Sheet (8 Views)", "Master 11-tier assembly, k0 drum, exploded F13 rotating hub seal, BMP-1 bearing, Harbour/F26, 4-tier farm, fusion cavern & 1:1 townhouse."],
       ["./media/freecad-v4-blueprints.jpg", "OpenCASCADE B-Rep Engineering Blueprints", "Exact cross-sections BP-01..BP-07: counter-rotating ring, 0.20 m magnetic air gaps, dog-leg radiation baffles & strata."],
       ["./media/plate-01-bom-mass-budget.jpg", "Data Plate 01 — 215.22 Mt BOM & Spoil Balance", "Exact OCCT solid volumes and masses across 8 materials. Liners use only 4.59% of 1.41B m³ mined asteroid spoil."],
-      ["./media/plate-02-calculix-fea-suite.jpg", "Data Plate 02 — CalculiX 2.23 3D FEA Suite", "13/13 decks including G1_150 negative-control buckling (λ1=1.89) redesigned to stiffened G3_400 (λ1=34.39)."],
+      ["./media/plate-02-calculix-fea-suite.jpg", "Data Plate 02 — CalculiX 2.23 3D FEA Suite", "13/13 decks including thin endcap negative-control buckling (λ1=1.89) redesigned with 4 stiffening rings (λ1=34.39)."],
       ["./media/plate-03-radiation-eclss-survival.jpg", "Data Plate 03 — 1M-Ray MC & ECLSS Survival", "3D CSG Monte Carlo radiation vs ALARA limits, 3.0 GWe power, 14.67 GWth heat rejection, 99.29% water & 80× F20 refuges."],
     ];
     document.getElementById('gallery-grid').innerHTML = GALLERY.map(([src, t, d]) =>
@@ -703,14 +711,14 @@
 
     // Survival
     const CAS = [
-      ['C1', 'N-2 Reactors Out', '+350.0 MWe Margin', 'Losing 2 of 6 reactors leaves 2,000 MWe online; shedding heavy smelters holds essential loads at 1,650 MWe for 2,160 hours.'],
-      ['C2', '50% Radiator Loss', '296.5 K Peak (<303 K)', 'Losing half of deep-space radiators simultaneously peaks cabin air at 23.4 °C — warm, never dangerous.'],
-      ['C3', '180 d Farm Blackout', '7,625 t Food Left', 'The 24,500 t dry vault sustains 150,000 residents with 81.3 days remaining; Bosch/OGA runs on 480 MW reclaimed from dark grow lamps.'],
-      ['C5', '1 m² Hull Puncture', '100.97 kPa @ 1 s', '1.10 billion m³ of drum air drops only 0.356 kPa in 1 s — giving 3,146 minutes above 70 kPa.'],
-      ['C6', 'R84 Seal Fault', '26.5 s Guard Close', 'Sliding guard door seals the hub throat in 26.5 s under single-motor fault while pressure holds 101.28 kPa.'],
-      ['C7', 'Carrington SPE Storm', '0.0004 mSv Habitat', 'Unshielded astronauts take 5.0 Sv (fatal). Inside BM36 rock and the 735 kt ice door: less than a dental X-ray.'],
+      ['S1', 'N-2 Reactors Out', '+350.0 MWe Margin', 'Losing 2 of 6 reactors leaves 2,000 MWe online; shedding heavy smelters holds essential loads at 1,650 MWe for 2,160 hours.'],
+      ['S2', '50% Radiator Loss', '296.5 K Peak (<303 K)', 'Losing half of deep-space radiators simultaneously peaks cabin air at 23.4 °C — warm, never dangerous.'],
+      ['S3', '180 d Farm Blackout', '7,625 t Food Left', 'The 24,500 t dry vault sustains 150,000 residents with 81.3 days remaining; Bosch/OGA runs on 480 MW reclaimed from dark grow lamps.'],
+      ['S4', '1 m² Hull Puncture', '100.97 kPa @ 1 s', '1.10 billion m³ of drum air drops only 0.356 kPa in 1 s — giving 3,146 minutes above 70 kPa.'],
+      ['S5', 'Rotary Seal Fault', '26.5 s Guard Close', 'Sliding guard door seals the hub throat in 26.5 s under single-motor fault while pressure holds 101.28 kPa.'],
+      ['S6', 'Carrington SPE Storm', '0.0004 mSv Habitat', 'Unshielded astronauts take 5.0 Sv (fatal). Inside BM36 rock and the 735 kt ice door: less than a dental X-ray.'],
     ];
-    let curC = 'C5';
+    let curC = 'S4';
     function renderCas() {
       document.getElementById('cas-btns').innerHTML = CAS.map(([id, l]) => `<button class="btn csb ${id === curC ? 'active' : ''}" data-c="${id}">${id}: ${l}</button>`).join('');
       document.querySelectorAll('.csb').forEach(b => b.onclick = () => { curC = b.dataset.c; renderCas(); });
@@ -739,7 +747,7 @@
 
     // FEA & BOM
     document.getElementById('fea-bars').innerHTML = [
-      ['PHYS-11 24-conv Bellows', 416.8, 686, 'λ1=8.995'], ['F26 Air Sphere & Nozzle', 198.7, 355, '10.79 mm'], ['G3_400 Endcap (NLGEOM)', 183.6, 355, 'λ1=34.39'],
+      ['24-Fold Flexible Bellows', 416.8, 686, 'λ1=8.995'], ['10-Bar Air Sphere & Nozzle', 198.7, 355, '10.79 mm'], ['Stiffened Endcap (NLGEOM)', 183.6, 355, 'λ1=34.39'],
       ['F09 Stiffened Bay Benchmark', 153.6, 355, '0.002% err'], ['F15 50 m Cellular Arch', 89.4, 355, 'λ1=143.6'], ['R84 Hub 3D Cutouts', 44.4, 355, '12.94 mm'],
       ['F11 Liner @ 0.1 MPa Rubble', 9.6, 30, '30.58 mm'], ['L625 Yard Tie-Wall', 7.9, 30, '4.81 mm'],
     ].map(([l, v, m, n]) => `<div class="bar-item"><div class="bar-head"><span>${l}</span><span>${v} / ${m} MPa (${n})</span></div><div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100, v / m * 100)}%;background:${v/m < 0.4 ? '#10b981' : v/m < 0.65 ? '#38bdf8' : '#f59e0b'}"></div></div></div>`).join('');
@@ -760,7 +768,7 @@
       ['F08','Power','30-day cryo rock outage (FEA)','125.35 → 126.69 K (1,227 d margin)','PASS'],
       ['F09','Structural','Ring-stiffened family hull margin','153.58 MPa (0.002% err)','PASS'],
       ['F10','Structural','Inhabited drum + 5 Mt urban load','5.85 m cellar box-ring girders','PASS'],
-      ['F11','Structural','3D C3D20 liner on 0.1 MPa rubble','9.60 MPa / 30.58 mm','OPEN #617'],
+      ['F11','Structural','3D C3D20 liner on 0.1 MPa rubble','9.60 MPa / 30.58 mm','OPEN (Physical Test)'],
       ['F12','Structural','AMB rotor & Campbell harmonics','4.3× @ 2.93 rpm · SF=21.2','PASS'],
       ['F13','Structural','Endcap, PHYS-11 bellows & J1-J3','416.8 MPa · 3.50 m clear','PASS'],
       ['F14','Structural','24 mm Vectran harbour membrane','703.7 MPa · SF = 4.55×','PASS'],
@@ -775,10 +783,10 @@
       ['F23','ECLSS','90 d & 180 d farm outage vault','7,625 t left · 0.0415 kPa CO2','PASS'],
       ['F24','ECLSS','N2 rotary seal leakage buffer','65.67 kg/d · 500.3 yr LN2','PASS'],
       ['F25','Ops','24h Harbour lock pumpdown ODE','7.08 h · 420 MW · Mach 0.311','PASS'],
-      ['F26','Structural','100 × R=20 m 10-bar air spheres','198.67 MPa · 892.05 kPa peak','OPEN #617'],
+      ['F26','Structural','100 × R=20 m 10-bar air spheres','198.67 MPa · 892.05 kPa peak','OPEN (Physical Test)'],
       ['F27','Safety','1M-history 3D radiation CSG MC','0.000 mSv Drum · 0.0484 Harbour','PASS'],
       ['F28','Structural','8-bank cavern excavation shoulder','7.65 kPa · 0.411 MPa VM','PASS'],
-      ['F29','Structural','Unified ground-property envelope','0.1–50 MPa rock + 2 GPa grout','OPEN #617'],
+      ['F29','Structural','Unified ground-property envelope','0.1–50 MPa rock + 2 GPa grout','OPEN (Physical Test)'],
       ['F30','Ops','300-yr 4-wave founding model','520 Mt mined · 4.59% spoil','PASS'],
       ['F31','Ops','Occupied hot-swap maintenance','4 h AMB / 14 h seal (SF=400)','PASS'],
       ['F32','Ops','Steady-state Belt port economy','$18.4B rev · $6.3B/yr net','PASS'],

@@ -1,10 +1,10 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drum / delivery trial</title><link rel="stylesheet" href="style.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drum / spin-gravity physics sandbox</title><link rel="stylesheet" href="style.css"></head><body>
 <main><canvas id="scene" aria-label="3D drum cart driving view" tabindex="0"></canvas>
-<header><div><h1>Drum <span>/ delivery trial</span></h1><p>Bagong Daungan · 112 m radius · geometric prototype</p></div><button id="pause">Pause</button></header>
-<aside><div class="tabs"><button id="delivery" class="selected">Delivery round</button><button id="lab">Physics apron</button></div>
+<header><div><h1>Drum <span>/ spin-gravity physics sandbox</span></h1><p>Bagong Daungan · 112 m radius · interactive physics prototype</p></div><button id="pause">Pause</button></header>
+<aside><div class="tabs"><button id="lab" class="selected">Physics apron</button><button id="delivery">Delivery round</button></div>
 <h2 id="objective">01 / Pull into the roadside bay</h2><p id="instruction">Follow the amber guide off the travel lane. Park inside the outlined bay, press P, then E.</p>
 <div class="progress"><i id="progress"></i></div>
-<label for="drum">Drum rotation</label><select id="drum"><option value="2">Normal · 2 rpm</option><option value="2.93">Family · 2.93 rpm</option></select>
+<label for="drum">Drum rotation</label><select id="drum"><option value="2">Normal · 2 rpm</option><option value="2.93" selected>Family · 2.93 rpm (1.0 g)</option></select>
 <div class="metrics"><div><strong id="speed">0.0</strong><span>m/s</span></div><div><strong id="weight">0.50</strong><span>g / wheel loading</span></div></div>
 <div class="loadtrack"><i id="loadbar"></i></div><div class="smallrow"><span>Against spin</span><span>With spin</span></div>
 <dl><dt>Direction</dt><dd id="direction">Axial</dd><dt>Cargo</dt><dd id="cargo">200 kg</dd><dt>Parking brake</dt><dd id="brake">Released</dd><dt>Tyre demand</dt><dd id="grip">Within grip</dd><dt>Position (arc / axial)</dt><dd id="position">0 / 8 m</dd></dl>

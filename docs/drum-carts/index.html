@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drum / delivery trial</title><link rel="stylesheet" href="style.css"></head><body>
+<main><canvas id="scene" aria-label="3D drum cart driving view" tabindex="0"></canvas>
+<header><div><h1>Drum <span>/ delivery trial</span></h1><p>Bagong Daungan · 112 m radius · geometric prototype</p></div><button id="pause">Pause</button></header>
+<aside><div class="tabs"><button id="delivery" class="selected">Delivery round</button><button id="lab">Physics apron</button></div>
+<h2 id="objective">01 / Pull into the roadside bay</h2><p id="instruction">Follow the amber guide off the travel lane. Park inside the outlined bay, press P, then E.</p>
+<div class="progress"><i id="progress"></i></div>
+<label for="drum">Drum rotation</label><select id="drum"><option value="2">Normal · 2 rpm</option><option value="2.93">Family · 2.93 rpm</option></select>
+<div class="metrics"><div><strong id="speed">0.0</strong><span>m/s</span></div><div><strong id="weight">0.50</strong><span>g / wheel loading</span></div></div>
+<div class="loadtrack"><i id="loadbar"></i></div><div class="smallrow"><span>Against spin</span><span>With spin</span></div>
+<dl><dt>Direction</dt><dd id="direction">Axial</dd><dt>Cargo</dt><dd id="cargo">200 kg</dd><dt>Parking brake</dt><dd id="brake">Released</dd><dt>Tyre demand</dt><dd id="grip">Within grip</dd><dt>Position (arc / axial)</dt><dd id="position">0 / 8 m</dd></dl>
+<section id="labtools" hidden><p>The apron permits cross-drum driving for comparison. It is not a permitted delivery route.</p><button id="spinward">Face with spin →</button><button id="antispin">← Face against spin</button><label for="friction">Grip fixture <output id="mu">0.65</output></label><input id="friction" type="range" min="0.15" max="0.9" step="0.05" value="0.65"></section>
+<div class="tabs"><button id="drive">Drive</button><button id="reverse">Reverse</button><button id="stop">Brake to stop</button></div><button id="reset" class="reset">Restart round ↺</button><details><summary>What this proves</summary><p>Exact constant-radius wheel loading; simplified tyre-limited acceleration and braking. Vehicle mass, grip and steering are fixtures. No tipping, suspension, people, hub transfer or hardware qualification.</p></details>
+</aside>
+<div class="cargo-action"><button id="cargoAction">Handle cargo · E</button><span id="actionHint">Pull fully into the amber roadside bay.</span></div>
+<div id="toast" role="status">W / S to drive · A / D to steer</div>
+<footer><span><kbd>W S</kbd> drive</span><span><kbd>A D</kbd> steer</span><span><kbd>Space</kbd> brake</span><span><kbd>P</kbd> park</span><span><kbd>E</kbd> handle cargo</span><span><kbd>R</kbd> reset</span></footer>
+<div class="touch"><button data-key="a" aria-label="Steer left">←</button><button data-key="w" aria-label="Accelerate">↑</button><button data-key="s" aria-label="Reverse">↓</button><button data-key="d" aria-label="Steer right">→</button><button data-key=" " aria-label="Brake">Brake</button><button id="touchpark">P</button><button id="touchuse">E</button></div>
+</main><script type="module" src="app.js"></script></body></html>

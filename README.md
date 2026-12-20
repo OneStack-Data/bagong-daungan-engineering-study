@@ -6,7 +6,21 @@ Built for **Planetary Command** / **The Counter**.
 
 ![Bagong Daungan — Traders Drum (k3) Axial View](docs/media/traders-drum-city-sky.jpg)
 
-### 🚀 **[Launch the Interactive Prototype & Watch the 2:14 Engineering Documentary →](https://onestack-data.github.io/bagong-daungan-engineering-study/)**
+### 🚀 **[Launch the Interactive Prototype (60s Gameplay Cut + 3D Drum Cart + 2:14 Documentary) →](https://onestack-data.github.io/bagong-daungan-engineering-study/)**
+### 🛞 **[Drive the Curved Drum Directly (Zero-Dependency 3D WebGL) →](https://onestack-data.github.io/bagong-daungan-engineering-study/drum-carts/)**
+
+---
+
+## How This Study Was Run (Not One-Shot AI Slop)
+
+Between **Oct 19 and Dec 20, 2026 (62 days)**, a human steered vision, taste, and trade-offs while frontier AI **led** the multi-physics engineering study under ruthless adversarial review:
+
+- **Real volume:** **271** engineering-study commits + **318** Blender 3D commits (`589` total), **89 sequential rounds (`R02–R90`)**, and **113+ explicit human engineering decisions**.
+- **R01–R03 rubble-pile shock:** Checking real asteroid `(39282) 2001 BM36` showed ice-bearing rubble overburden (`~12–21 kPa`) is ~5× weaker than 1-atm air → forced a full redesign around 24 mm woven Vectran membranes, 26 m cryo-grout liners, and holding surrounding rock at `125.35 K`.
+- **Adversarial self-rejection (`R04–R90`):** Multi-chat reviewers repeatedly returned `CANNOT ESTABLISH FEASIBILITY` instead of rubber-stamping ideas.
+- **Mechanical dead-ends caught (`R87`, `J1–J5`):** Fixed rear rails colliding with freight carriers and a stuck retractable pilot jamming both central pressure gates → full pivot to a 24-convolution bellows carrier with a 2-stage active scavenge seal (`3.50 m` aft park clearance).
+- **Negative-control FEA (`CalculiX 2.23`):** Deliberately ran failing endcap `G1_150` (`688.9 MPa`, `λ₁ = 1.89` knuckle buckling) to prove the mesh catches failure → redesigned to `G3_400` + 4 knuckle rings (`191.0 MPa`, `λ₁ = 34.39`).
+- **Blind cold-read QA:** Fresh agents that didn't build the Blender scenes failed early passes (road-blocking spokes, cooling-main collisions) until mesh QA hit `0/0/0/0/0` and CAD v4 hit `0 / 207` OCCT clashes.
 
 ---
 
@@ -49,7 +63,7 @@ cargo run --release --example bagong_radiation_mc
 
 ## What's Inside
 
-- **`docs/`** — Live interactive web prototype (GitHub Pages): 2:14 chaptered engineering documentary, 11-hotspot interactive blueprint explorer, 20-image Cycles/CAD gallery, live dropped-ball Coriolis simulator, 7-mode power & thermal explorer, casualty & Harbour lock ODE tester, CalculiX FEA/BOM charts, and searchable `F01–F33` closure matrix.
+- **`docs/`** — Live interactive web prototype (GitHub Pages): **60s gameplay-first launch cut** (in-engine Rust walking/shooting/flying + 3D WebGL cart + engineering receipts), **embedded 3D WebGL Drum Cart simulator** (`docs/drum-carts/`), 2:14 chaptered engineering documentary, 11-hotspot interactive blueprint explorer, 20-image Cycles/CAD gallery, live dropped-ball Coriolis simulator, 7-mode power & thermal explorer, casualty & Harbour lock ODE tester, CalculiX FEA/BOM charts, and searchable `F01–F33` closure matrix.
 - **`study/closure-2026-12-17/`** — Complete `F01–F33` closure matrix, master design basis, **all 13 CalculiX `2.23` `.inp` FEA decks** (including `*HEAT TRANSFER` cryo-rock transient), Python ODE/thermal/ECLSS/lock/excavation scripts, and verified JSON reports.
 - **`study/cad-2026-12-17/`** — Parametric FreeCAD `26.3` / OpenCASCADE B-Rep builders, clash audit (`0/207`), exact BOM & mass budget, studio cutaway renders, and engineering cross-section blueprints (`BP-01..BP-07`).
 - **`examples/`** — Three standalone zero-dependency Rust solvers extracted cleanly from the project's physics engine.

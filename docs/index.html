@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bagong Daungan — Open Engineering Study &amp; Interactive Prototype</title>
-  <meta name="description" content="Multi-physics digital twin of a 150,000-person spinning asteroid city inside (39282) 2001 BM36: 215.22 Mt FreeCAD v4 CAD (0/207 clashes), 13/13 CalculiX 2.23 3D FEA decks, 1M-ray Rust Monte Carlo radiation shielding, coupled ECLSS, and interactive Coriolis/blueprint prototype." />
+  <meta name="description" content="2 months, 89 rounds, 589 commits of AI-led multi-physics engineering inside real asteroid (39282) 2001 BM36 — with live in-browser 3D WebGL drum cart driving, Coriolis physics, 215.22 Mt FreeCAD v4 CAD (0/207 clashes), 13/13 CalculiX 2.23 3D FEA decks, and 1M-ray Rust radiation MC." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Bagong Daungan — 150,000-Person Asteroid City Digital Twin" />
-  <meta property="og:description" content="FreeCAD v4 (215.22 Mt, 0/207 clashes) · CalculiX 2.23 3D FEA (13/13 decks) · 1M-ray radiation MC · Coupled ECLSS · Live interactive blueprint &amp; Coriolis lab." />
+  <meta property="og:title" content="Bagong Daungan — Playable Asteroid City &amp; Open Engineering Study" />
+  <meta property="og:description" content="Not one-shot AI slop: 62 days, 89 rounds, 589 commits. Drive the curved 3D drum cart, drop Coriolis balls, inspect 13 CalculiX FEA decks &amp; run zero-dep Rust solvers." />
   <meta property="og:url" content="https://onestack-data.github.io/bagong-daungan-engineering-study/" />
   <meta property="og:image" content="https://onestack-data.github.io/bagong-daungan-engineering-study/media/og-preview.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Bagong Daungan — 150,000-Person Asteroid City Digital Twin" />
-  <meta name="twitter:description" content="Explore the interactive blueprint, Coriolis gravity lab, 13 CalculiX FEA decks, and 2:14 engineering documentary." />
+  <meta name="twitter:title" content="Bagong Daungan — Playable Asteroid City &amp; Open Engineering Study" />
+  <meta name="twitter:description" content="62 days of AI-led engineering: walk, shoot Coriolis bullets, fly to zero-g, drive the 3D drum cart live, and inspect every CAD/FEA/Rust receipt." />
   <meta name="twitter:image" content="https://onestack-data.github.io/bagong-daungan-engineering-study/media/og-preview.jpg" />
   <style>
     :root {
@@ -126,32 +126,56 @@
       </div>
     </header>
 
-    <!-- Featured Documentary Video Theater -->
+    <!-- Anti-AI-Slop Receipts Banner -->
+    <section class="card" style="border-color:rgba(245,158,11,0.45);background:linear-gradient(135deg,rgba(245,158,11,0.08),rgba(17,26,40,0.96) 55%);">
+      <div class="row" style="gap:16px;align-items:flex-start;">
+        <div style="flex:2;min-width:260px;">
+          <p class="eyebrow" style="color:var(--primary);">How This Study Was Built · Anti-AI-Slop Receipts</p>
+          <h2 style="margin-bottom:6px;">Not a one-shot prompt. 62 days of AI-led, adversarially reviewed engineering.</h2>
+          <p class="small" style="font-size:13.5px;color:#cbd5e1;margin:0;">
+            Between <b>Oct 19 and Dec 20, 2026</b>, a human steered vision and taste while frontier AI led <b>89 sequential engineering rounds (<code>R02–R90</code>)</b>, <b>271 study commits + 318 Blender 3D commits</b>, and <b>113+ explicit human decisions</b>. Multi-chat adversarial reviewers repeatedly returned <code>CANNOT ESTABLISH FEASIBILITY</code>, negative-control FEA caught buckling (<code>G1_150</code> 688.9 MPa, λ₁=1.89 → redesigned <code>G3_400</code> λ₁=34.39), and blind cold-read QA agents failed early 3D passes until mesh QA hit <code>0/0/0/0/0</code>. Internal issue <b><code>#617</code> stays intentionally OPEN</b> because simulation ≠ physical regolith, cryo-grout, bellows, or Vectran qualification.
+          </p>
+        </div>
+        <div style="flex:1;min-width:220px;display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+          <div class="subcard kpi" style="padding:10px;"><b class="cyan" style="font-size:18px;">62 days</b><span>Oct 19 → Dec 20</span></div>
+          <div class="subcard kpi" style="padding:10px;"><b style="font-size:18px;">89 rounds</b><span>R02 → R90</span></div>
+          <div class="subcard kpi" style="padding:10px;"><b class="amber" style="font-size:18px;">589 commits</b><span>271 study + 318 3D</span></div>
+          <div class="subcard kpi" style="padding:10px;"><b class="green" style="font-size:18px;">113+ picks</b><span>Human-steered</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Video Theater -->
     <section class="card">
       <div class="row" style="margin-bottom:10px;">
         <div>
-          <p class="eyebrow">Full 1080p HD Engineering Documentary</p>
-          <h2>Watch the Tour</h2>
+          <p class="eyebrow" id="vid-eyebrow">Gameplay-First Viral Cut · In-Engine Rust + 3D WebGL + Engineering Receipts</p>
+          <h2 id="vid-heading">Watch the 60s Launch Cut (or Full 2:14 Documentary)</h2>
         </div>
-        <span class="mono small" id="vid-meta">1920×1080 · 24 fps · 2:14 · 10 Chapters · H.264</span>
+        <span class="mono small" id="vid-meta">1920×1080 · 24 fps · 1:00 · H.264</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <button class="btn active" id="vid-btn-viral">60s Gameplay + Engineering Cut (X Launch)</button>
+        <button class="btn" id="vid-btn-doc">2:14 Full 10-Chapter Engineering Documentary</button>
       </div>
       <div class="video-wrap">
         <video id="doc-video" controls preload="metadata" poster="./media/traders-drum-city-sky.jpg">
-          <source src="./bagong-daungan-showcase-web.mp4" type="video/mp4" />
+          <source id="doc-video-src" src="./bagong-daungan-viral-x-cut.mp4" type="video/mp4" />
         </video>
       </div>
-      <div class="chapters" id="chapter-btns"></div>
+      <div class="chapters hidden" id="chapter-btns"></div>
     </section>
 
     <!-- Interactive Tabs -->
     <nav class="tabs" id="tabs">
       <button class="btn active" data-tab="blueprint">1. Interactive Blueprint</button>
-      <button class="btn" data-tab="gallery">2. Render, CAD &amp; Data Gallery (20)</button>
-      <button class="btn" data-tab="coriolis">3. Spin-Gravity &amp; Coriolis Lab</button>
-      <button class="btn" data-tab="thermal">4. Power &amp; Thermal Explorer</button>
-      <button class="btn" data-tab="survival">5. Survival &amp; Radiation Lab</button>
-      <button class="btn" data-tab="fea">6. FEA Stress &amp; BOM</button>
-      <button class="btn" data-tab="matrix">7. F01–F33 Matrix</button>
+      <button class="btn" data-tab="cart">2. Drive the Drum (3D WebGL)</button>
+      <button class="btn" data-tab="gallery">3. Render, CAD &amp; Data Gallery (20)</button>
+      <button class="btn" data-tab="coriolis">4. Spin-Gravity &amp; Coriolis Lab</button>
+      <button class="btn" data-tab="thermal">5. Power &amp; Thermal Explorer</button>
+      <button class="btn" data-tab="survival">6. Survival &amp; Radiation Lab</button>
+      <button class="btn" data-tab="fea">7. FEA Stress &amp; BOM</button>
+      <button class="btn" data-tab="matrix">8. F01–F33 Matrix</button>
     </nav>
 
     <!-- Tab 1: Blueprint -->
@@ -192,7 +216,21 @@
       </aside>
     </section>
 
-    <!-- Tab 2: Gallery -->
+    <!-- Tab 2: Drive the Drum (3D WebGL) -->
+    <section id="panel-cart" class="panel card hidden">
+      <div class="row" style="margin-bottom:10px;">
+        <div>
+          <p class="eyebrow">Zero-Dependency Native WebGL · 112 m Radius Cylinder · 120 Hz Fixed Step</p>
+          <h2>Drive the Curved Drum — Spinward vs. Antispinward Grip Lab</h2>
+          <p class="small" style="margin:2px 0 0;">Click inside the 3D view and use <b>W/S</b> to drive, <b>A/D</b> to steer, <b>Space</b> to brake, <b>P</b> to park, and <b>E</b> to transfer cargo. Switch to <b>Physics apron</b> to drive across the drum and watch wheel loading jump heavier with spin and lighter against spin.</p>
+        </div>
+        <a href="./drum-carts/index.html" target="_blank" rel="noopener" class="btn active" style="text-decoration:none;">Open Fullscreen ↗</a>
+      </div>
+      <iframe src="./drum-carts/index.html" style="width:100%;height:700px;border:1px solid var(--border);border-radius:12px;background:#090d14;" title="Drive the Curved Drum 3D WebGL Simulator" allow="fullscreen"></iframe>
+      <p class="small" style="margin-top:8px;">Prototype fixture assumptions: 280 kg powered sidecar, 25 kg handcart, 0.65 grip coefficient (adjustable on the apron). Exact constant-radius normal loading on a spinning 112 m cylinder; no suspension, tipping, or hardware qualification.</p>
+    </section>
+
+    <!-- Tab 3: Gallery -->
     <section id="panel-gallery" class="panel card hidden">
       <p class="eyebrow">Real Blender Cycles OPTIX &amp; Cutaway Renders</p>
       <h2 style="margin-bottom:14px;">Click any frame to zoom full-screen</h2>
@@ -376,13 +414,41 @@
       ["Scorecard", 128.5],
     ];
     const vid = document.getElementById('doc-video');
-    document.getElementById('chapter-btns').innerHTML = CHAPTERS.map(([lbl, t]) =>
+    const vidSrc = document.getElementById('doc-video-src');
+    const vidBtnViral = document.getElementById('vid-btn-viral');
+    const vidBtnDoc = document.getElementById('vid-btn-doc');
+    const vidMeta = document.getElementById('vid-meta');
+    const vidEyebrow = document.getElementById('vid-eyebrow');
+    const vidHeading = document.getElementById('vid-heading');
+    const chapterBtns = document.getElementById('chapter-btns');
+
+    chapterBtns.innerHTML = CHAPTERS.map(([lbl, t]) =>
       `<button class="btn" data-t="${t}">${lbl} <span class="mono cyan">${t.toFixed(0)}s</span></button>`
     ).join('');
-    document.querySelectorAll('#chapter-btns button').forEach(b => b.addEventListener('click', () => {
+    chapterBtns.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
       vid.currentTime = Number(b.dataset.t);
       vid.play().catch(() => {});
     }));
+
+    function switchVideo(mode) {
+      const isViral = mode === 'viral';
+      vidBtnViral.classList.toggle('active', isViral);
+      vidBtnDoc.classList.toggle('active', !isViral);
+      chapterBtns.classList.toggle('hidden', isViral);
+      vidSrc.src = isViral ? './bagong-daungan-viral-x-cut.mp4' : './bagong-daungan-showcase-web.mp4';
+      vidMeta.textContent = isViral
+        ? '1920×1080 · 24 fps · 1:00 · H.264'
+        : '1280×720 web · 24 fps · 2:14 · 10 Chapters · H.264';
+      vidEyebrow.textContent = isViral
+        ? 'Gameplay-First Viral Cut · In-Engine Rust + 3D WebGL + Engineering Receipts'
+        : 'Full 10-Chapter Engineering Documentary (Full 1080p master on GitHub Release)';
+      vidHeading.textContent = isViral
+        ? 'Watch the 60s Launch Cut (or Full 2:14 Documentary)'
+        : 'Watch the 2:14 Full Engineering Documentary';
+      vid.load();
+    }
+    vidBtnViral.addEventListener('click', () => switchVideo('viral'));
+    vidBtnDoc.addEventListener('click', () => switchVideo('doc'));
 
     // Lightbox
     const lb = document.getElementById('lb');

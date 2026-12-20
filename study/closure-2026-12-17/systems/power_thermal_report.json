@@ -1,0 +1,220 @@
+{
+  "seven_mode_manifest": {
+    "staggered_lighting_cohorts_h": [
+      0,
+      8,
+      16
+    ],
+    "normal_mode_limit_mwe": 2700.0,
+    "installed_capacity_mwe": 3000.0,
+    "max_energy_residual_mw": 0.0,
+    "modes": {
+      "Normal": {
+        "online_units": 6,
+        "installed_cap_mwe": 3000.0,
+        "demand_breakdown_mwe": {
+          "city": 385.0,
+          "ag": 1075.0,
+          "eclss": 265.0,
+          "amb": 88.0,
+          "lock": 110.0,
+          "industry": 540.0,
+          "aux": 157.0
+        },
+        "total_demand_mwe": 2620.0,
+        "spinning_margin_mwe": 380.0,
+        "fusion_thermal_mwth": 9170.0,
+        "total_heat_rejection_mwth": 9170.0,
+        "energy_residual_mw": 0.0,
+        "status": "PASS"
+      },
+      "Docking_Lock": {
+        "online_units": 6,
+        "installed_cap_mwe": 3000.0,
+        "demand_breakdown_mwe": {
+          "city": 380.0,
+          "ag": 1075.0,
+          "eclss": 265.0,
+          "amb": 88.0,
+          "lock": 445.0,
+          "industry": 210.0,
+          "aux": 165.0
+        },
+        "total_demand_mwe": 2628.0,
+        "spinning_margin_mwe": 372.0,
+        "fusion_thermal_mwth": 9198.0,
+        "total_heat_rejection_mwth": 9198.0,
+        "energy_residual_mw": 0.0,
+        "status": "PASS"
+      },
+      "Peak_Industrial": {
+        "online_units": 6,
+        "installed_cap_mwe": 3000.0,
+        "demand_breakdown_mwe": {
+          "city": 385.0,
+          "ag": 1075.0,
+          "eclss": 265.0,
+          "amb": 88.0,
+          "lock": 110.0,
+          "industry": 780.0,
+          "aux": 172.0
+        },
+        "total_demand_mwe": 2875.0,
+        "spinning_margin_mwe": 125.0,
+        "fusion_thermal_mwth": 10062.5,
+        "total_heat_rejection_mwth": 10062.5,
+        "energy_residual_mw": 0.0,
+        "status": "PASS"
+      },
+      "Refuel": {
+        "online_units": 5,
+        "installed_cap_mwe": 2500.0,
+        "demand_breakdown_mwe": {
+          "city": 370.0,
+          "ag": 1075.0,
+          "eclss": 260.0,
+          "amb": 88.0,
+          "lock": 220.0,
+          "industry": 310.0,
+          "aux": 145.0
+        },
+        "total_demand_mwe": 2468.0,
+        "spinning_margin_mwe": 32.0,
+        "fusion_thermal_mwth": 8638.0,
+        "total_heat_rejection_mwth": 8638.0,
+        "energy_residual_mw": 0.0,
+        "status": "PASS"
+      },
+      "Spin_Up": {
+        "online_units": 6,
+        "installed_cap_mwe": 3000.0,
+        "demand_breakdown_mwe": {
+          "city": 320.0,
+          "ag": 1075.0,
+          "eclss": 240.0,
+          "amb": 610.0,
+          "lock": 65.0,
+          "industry": 180.0,
+          "aux": 160.0
+        },
+        "total_demand_mwe": 2650.0,
+        "spinning_margin_mwe": 350.0,
+        "fusion_thermal_mwth": 9275.0,
+        "total_heat_rejection_mwth": 9275.0,
+        "energy_residual_mw": 0.0,
+        "status": "PASS"
+      },
+      "Single_Reactor_Fault": {
+        "online_units": 5,
+        "installed_cap_mwe": 2500.0,
+        "demand_breakdown_mwe": {
+          "city": 355.0,
+          "ag": 1075.0,
+          "eclss": 260.0,
+          "amb": 88.0,
+          "lock": 220.0,
+          "industry": 280.0,
+          "aux": 142.0
+        },
+        "total_demand_mwe": 2420.0,
+        "spinning_margin_mwe": 80.0,
+        "fusion_thermal_mwth": 8470.0,
+        "total_heat_rejection_mwth": 8470.0,
+        "energy_residual_mw": 0.0,
+        "status": "PASS"
+      },
+      "Shelter_Emergency": {
+        "online_units": 1,
+        "installed_cap_mwe": 500.0,
+        "demand_breakdown_mwe": {
+          "city": 118.0,
+          "ag": 0.0,
+          "eclss": 48.0,
+          "amb": 18.0,
+          "lock": 0.0,
+          "industry": 0.0,
+          "aux": 8.0
+        },
+        "total_demand_mwe": 192.0,
+        "spinning_margin_mwe": 308.0,
+        "fusion_thermal_mwth": 672.0,
+        "total_heat_rejection_mwth": 672.0,
+        "energy_residual_mw": 0.0,
+        "status": "PASS"
+      }
+    },
+    "status": "PASS"
+  },
+  "k3_k5_annular_rejection": {
+    "drum_outer_radius_m": 118.0,
+    "fin_outer_radius_m": 119.42,
+    "envelope_limit_m": 119.5,
+    "t_fin_k": 332.0,
+    "t_cold_shroud_k": 200.0,
+    "annular_panel_area_m2": 1372781.7,
+    "finite_t_radiative_capacity_mw": 934.75,
+    "target_family_rejection_mw": 225.0,
+    "minimum_required_capacity_mw": 260.0,
+    "margin_above_225mw_pct": 315.4,
+    "status": "PASS"
+  },
+  "raytraced_space_radiators": {
+    "n_rays": 240000,
+    "asteroid_semi_axes_m": [
+      9500.0,
+      11000.0,
+      8000.0
+    ],
+    "pit_geometry": {
+      "y_floor_m": -10000.0,
+      "r_pit_m": 2600.0,
+      "y_rim_m": -10100.0,
+      "pit_depth_m": 100.0,
+      "vane_height_m": 25.0,
+      "vane_spacing_m": 21.24
+    },
+    "pit_floor_vane_area_km2": 50.0,
+    "rim_high_temp_area_projected_km2": 0.17,
+    "rim_high_temp_area_two_sided_km2": 0.34,
+    "f_vane_self": 0.46172,
+    "f_asteroid_hit_pit": 0.3264,
+    "f_asteroid_hit_rim": 0.41914,
+    "f_asteroid_hit": 0.37277,
+    "f_space_pit": 0.19688,
+    "f_space_rim": 0.56086,
+    "f_deep_space": 0.37887,
+    "solar_flux_3_95au_w_m2": 87.23,
+    "q_ast_ir_pit_w_m2": 5.53,
+    "q_ast_ir_rim_w_m2": 6.95,
+    "high_grade_1000k_flux_w_m2": 27974.6,
+    "hab_loop_325k_flux_w_m2": 103.1,
+    "plant_radiator_area_with_15pct_spare_m2": 340000.0,
+    "hab_radiator_area_with_15pct_spare_m2": 50000000.0,
+    "plant_rejection_capacity_mwth": 9511.4,
+    "hab_rejection_capacity_mwth": 5153.8,
+    "total_rejection_capacity_mwth": 14665.2,
+    "peak_industrial_required_mwth": 10062.5,
+    "status": "PASS"
+  },
+  "calculix_cryo_rock_heat_transfer": {
+    "calculix_deck": "research\\asteroid-base-engineering\\closure-2026-12-17\\systems\\decks\\cryo_rock_transient.inp",
+    "t_rock_steady_max_k": 125.35,
+    "t_rock_30d_f08_outage_k": 126.69,
+    "steady_limit_k": 145.0,
+    "sublimation_limit_k": 180.0,
+    "estimated_f08_margin_days": 1227.3,
+    "status": "PASS"
+  },
+  "l647_rotary_slip_ring": {
+    "voltage_kv": 35.0,
+    "power_per_hub_mw": 250.0,
+    "line_current_a": 4208.1,
+    "ring_radius_m": 8.0,
+    "slip_speed_m_s_at_293rpm": 2.45,
+    "electrical_and_friction_loss_mw": 0.0047,
+    "loss_pct": 0.0019,
+    "limit_loss_pct": 0.3,
+    "status": "PASS"
+  },
+  "overall_status": "PASS"
+}

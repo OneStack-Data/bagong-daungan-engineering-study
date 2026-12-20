@@ -1,0 +1,19 @@
+{
+  "solver": "engine-physics/physics/examples/bagong_radiation_mc.rs",
+  "geometry_mode": "3d_csg_raytrace",
+  "n_histories": 1000000,
+  "histories_release": 1000000,
+  "drum_annual_dose_msv_yr": 0.000000,
+  "drum_limit_msv_yr": 0.30,
+  "dog_leg_spoke_exit_dose_msv_yr": 0.041764,
+  "dog_leg_limit_msv_yr": 2.0,
+  "harbour_occupational_dose_msv_yr": 0.048403,
+  "harbour_alara_limit_msv_yr": 5.0,
+  "shipyard_occupational_dose_msv_yr": 0.015538,
+  "shipyard_alara_limit_msv_yr": 5.0,
+  "spe_1972_drum_dose_msv": 0.000000e0,
+  "spe_limit_msv": 1.0,
+  "fusion_cavern_leak_msv_yr": 1.133e-32,
+  "mc_sigma_msv": 0.000000e0,
+  "overall_status": "PASS"
+}

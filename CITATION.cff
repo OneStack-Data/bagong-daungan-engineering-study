@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "Bagong Daungan: Multi-Physics Engineering & Structural Modeling Study of a 150,000-Person Habitat Inside Asteroid (39282) 2001 BM36"
+message: "If you cite this study, CAD suite, or solver code, please use the metadata below."
+type: dataset
+authors:
+  - name: "OneStack Data"
+    alias: "kristian-onestack"
+    affiliation: "Planetary Command / The Counter"
+version: "1.0.0-closure-2026-12-17"
+date-released: "2026-12-20"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/OneStack-Data/bagong-daungan-engineering-study"
+url: "https://onestack-data.github.io/bagong-daungan-engineering-study/"
+abstract: >-
+  Open multi-physics engineering and structural modeling digital twin of Bagong Daungan,
+  a 150,000-person spinning asteroid habitat set inside real Hilda-family asteroid
+  (39282) 2001 BM36 (~18.8 km across, ~4 AU). Includes 11-tier FreeCAD 26.3 OpenCASCADE
+  CAD reports and blueprints (73 top-level solids, 215.22 Mt, 0/207 clashes),
+  13 CalculiX 2.23 3D FEA decks (C3D20/CAX8/S8R + NLGEOM + buckling + *HEAT TRANSFER),
+  standalone zero-dependency Rust solvers (structural dynamics, coupled ECLSS/power ODEs,
+  1,000,000-history 3D CSG radiation Monte Carlo), and an interactive web prototype.
+  Physical qualification (internal issue #617) remains open pending real-world testing
+  of rubble-pile rock properties, cryo-grout bonding, bellows fatigue, and seamed Vectran.
+keywords:
+  - asteroid habitat
+  - rotating space station
+  - FreeCAD
+  - CalculiX
+  - finite element analysis
+  - Monte Carlo radiation shielding
+  - ECLSS
+  - hard sci-fi

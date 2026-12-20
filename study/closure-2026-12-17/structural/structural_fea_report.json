@@ -1,0 +1,470 @@
+{
+  "calculix_version": "2.23",
+  "benchmarks": {
+    "f09_ring_stiffened_bay": {
+      "u_rows": 513,
+      "s_rows": 3456,
+      "max_u_mag_mm": 90.9298,
+      "max_u_xyz_mm": [
+        90.921,
+        10.7011,
+        0.0
+      ],
+      "min_u_xyz_mm": [
+        0.0,
+        -0.2199,
+        0.0
+      ],
+      "max_vm_mpa": 153.577,
+      "min_normal_mpa": -22.96,
+      "max_normal_mpa": 181.52,
+      "buckling_modes": [],
+      "rust_cax8_ref_vm_mpa": 153.58,
+      "parity_err_pct": 0.002,
+      "status": "PASS"
+    },
+    "f13_endcap_g1_medium": {
+      "u_rows": 1221,
+      "s_rows": 8208,
+      "max_u_mag_mm": 757.8726,
+      "max_u_xyz_mm": [
+        129.11,
+        757.5072,
+        0.0
+      ],
+      "min_u_xyz_mm": [
+        -253.2135,
+        -86.2262,
+        0.0
+      ],
+      "max_vm_mpa": 615.805,
+      "min_normal_mpa": -520.296,
+      "max_normal_mpa": 320.557,
+      "buckling_modes": [],
+      "rust_cax8_ref_vm_mpa": 615.81,
+      "parity_err_pct": 0.0008,
+      "status": "PASS"
+    }
+  },
+  "decks": {
+    "g1_150_control": {
+      "u_rows": 4473,
+      "s_rows": 11520,
+      "max_u_mag_mm": 928.7869,
+      "max_u_xyz_mm": [
+        189.3114,
+        189.3115,
+        927.9892
+      ],
+      "min_u_xyz_mm": [
+        -236.0198,
+        -236.0198,
+        -90.5666
+      ],
+      "max_vm_mpa": 688.902,
+      "min_normal_mpa": -569.856,
+      "max_normal_mpa": 749.478,
+      "buckling_modes": [
+        {
+          "mode": 1,
+          "load_factor": 1.890361
+        },
+        {
+          "mode": 2,
+          "load_factor": 1.91412
+        },
+        {
+          "mode": 3,
+          "load_factor": 1.943806
+        },
+        {
+          "mode": 4,
+          "load_factor": 1.979048
+        },
+        {
+          "mode": 5,
+          "load_factor": 2.019591
+        },
+        {
+          "mode": 6,
+          "load_factor": 2.065313
+        }
+      ],
+      "nlgeom_max_vm_mpa": 528.974,
+      "nlgeom_max_u_mag_mm": 735.5328,
+      "gate_note": "Negative control: confirms 3D S8R captures G1 knuckle yielding/buckling",
+      "status": "PASS"
+    },
+    "g3_400_unstiffened": {
+      "u_rows": 4473,
+      "s_rows": 11520,
+      "max_u_mag_mm": 286.4939,
+      "max_u_xyz_mm": [
+        102.3041,
+        102.3041,
+        286.2175
+      ],
+      "min_u_xyz_mm": [
+        -67.3073,
+        -67.3073,
+        -9.9858
+      ],
+      "max_vm_mpa": 213.454,
+      "min_normal_mpa": -159.022,
+      "max_normal_mpa": 221.21,
+      "buckling_modes": [
+        {
+          "mode": 1,
+          "load_factor": 17.25635
+        },
+        {
+          "mode": 2,
+          "load_factor": 17.75288
+        },
+        {
+          "mode": 3,
+          "load_factor": 18.17599
+        },
+        {
+          "mode": 4,
+          "load_factor": 19.29394
+        },
+        {
+          "mode": 5,
+          "load_factor": 20.47564
+        },
+        {
+          "mode": 6,
+          "load_factor": 23.4268
+        }
+      ],
+      "nlgeom_max_vm_mpa": 205.126,
+      "nlgeom_max_u_mag_mm": 269.0837,
+      "gate_note": "Unstiffened G3_400 90-deg 3D S8R comparison",
+      "status": "PASS"
+    },
+    "g3_400_stiffened": {
+      "u_rows": 5133,
+      "s_rows": 13248,
+      "max_u_mag_mm": 264.5883,
+      "max_u_xyz_mm": [
+        98.363,
+        98.363,
+        264.289
+      ],
+      "min_u_xyz_mm": [
+        -57.1953,
+        -57.1953,
+        -6.7573
+      ],
+      "max_vm_mpa": 190.97,
+      "min_normal_mpa": -146.508,
+      "max_normal_mpa": 201.377,
+      "buckling_modes": [
+        {
+          "mode": 1,
+          "load_factor": 34.39353
+        },
+        {
+          "mode": 2,
+          "load_factor": 35.53271
+        },
+        {
+          "mode": 3,
+          "load_factor": 38.32698
+        },
+        {
+          "mode": 4,
+          "load_factor": 44.31051
+        },
+        {
+          "mode": 5,
+          "load_factor": 53.68751
+        },
+        {
+          "mode": 6,
+          "load_factor": 71.9313
+        }
+      ],
+      "nlgeom_max_vm_mpa": 183.612,
+      "nlgeom_max_u_mag_mm": 249.4158,
+      "gate_note": "Target: Static & NLGEOM VM < 236 MPa AND 3D buckling eigenvalue lambda_1 >= 2.0",
+      "status": "PASS"
+    },
+    "r84_hub_3d_cutouts": {
+      "u_rows": 2700,
+      "s_rows": 6720,
+      "max_u_mag_mm": 12.9391,
+      "max_u_xyz_mm": [
+        1.545,
+        1.5208,
+        12.8406
+      ],
+      "min_u_xyz_mm": [
+        -1.5724,
+        -1.5314,
+        0.0
+      ],
+      "max_vm_mpa": 44.388,
+      "min_normal_mpa": -63.411,
+      "max_normal_mpa": 71.597,
+      "buckling_modes": [],
+      "status": "PASS"
+    },
+    "phys11_bellows_carrier": {
+      "u_rows": 9236,
+      "s_rows": 62208,
+      "max_u_mag_mm": 343.9607,
+      "max_u_xyz_mm": [
+        8.8749,
+        343.9575,
+        0.0
+      ],
+      "min_u_xyz_mm": [
+        0.0,
+        -5.9575,
+        0.0
+      ],
+      "max_vm_mpa": 416.792,
+      "min_normal_mpa": -411.169,
+      "max_normal_mpa": 338.043,
+      "buckling_modes": [
+        {
+          "mode": 1,
+          "load_factor": 8.994516
+        },
+        {
+          "mode": 2,
+          "load_factor": 9.029657
+        },
+        {
+          "mode": 3,
+          "load_factor": 9.162058
+        },
+        {
+          "mode": 4,
+          "load_factor": 9.309376
+        }
+      ],
+      "dynamic_runout_alt_mpa": 12.33,
+      "inconel_718_allowable_mpa": 686.0,
+      "status": "PASS"
+    },
+    "f15_outer_lock_gate_3d": {
+      "u_rows": 1599,
+      "s_rows": 5328,
+      "max_u_mag_mm": 49.6582,
+      "max_u_xyz_mm": [
+        2.5009,
+        10.7536,
+        0.0
+      ],
+      "min_u_xyz_mm": [
+        -11.3181,
+        -10.7536,
+        -49.6529
+      ],
+      "max_vm_mpa": 89.358,
+      "min_normal_mpa": -104.055,
+      "max_normal_mpa": 40.256,
+      "buckling_modes": [
+        {
+          "mode": 1,
+          "load_factor": 143.5552
+        },
+        {
+          "mode": 2,
+          "load_factor": 145.2387
+        },
+        {
+          "mode": 3,
+          "load_factor": 148.0574
+        },
+        {
+          "mode": 4,
+          "load_factor": 155.9799
+        }
+      ],
+      "status": "PASS"
+    },
+    "f11_liner_0p1MPa": {
+      "u_rows": 5577,
+      "s_rows": 9720,
+      "max_u_mag_mm": 30.5758,
+      "max_u_xyz_mm": [
+        29.5145,
+        29.3685,
+        2.1784
+      ],
+      "min_u_xyz_mm": [
+        -30.5758,
+        -29.3685,
+        -1.4518
+      ],
+      "max_vm_mpa": 9.6,
+      "min_normal_mpa": -0.097,
+      "max_normal_mpa": 11.093,
+      "buckling_modes": [],
+      "e_rock_mpa": 0.1,
+      "buttress_piers_8x": true,
+      "status": "PASS"
+    },
+    "f11_liner_1MPa": {
+      "u_rows": 5577,
+      "s_rows": 9720,
+      "max_u_mag_mm": 30.4811,
+      "max_u_xyz_mm": [
+        29.4356,
+        29.2933,
+        2.1661
+      ],
+      "min_u_xyz_mm": [
+        -30.4811,
+        -29.2933,
+        -1.4458
+      ],
+      "max_vm_mpa": 9.599,
+      "min_normal_mpa": -0.097,
+      "max_normal_mpa": 11.092,
+      "buckling_modes": [],
+      "e_rock_mpa": 1.0,
+      "buttress_piers_8x": true,
+      "status": "PASS"
+    },
+    "f11_liner_10MPa": {
+      "u_rows": 5577,
+      "s_rows": 9720,
+      "max_u_mag_mm": 31.9222,
+      "max_u_xyz_mm": [
+        31.1263,
+        31.5411,
+        0.1759
+      ],
+      "min_u_xyz_mm": [
+        -24.9985,
+        -31.5411,
+        -0.264
+      ],
+      "max_vm_mpa": 8.943,
+      "min_normal_mpa": -0.184,
+      "max_normal_mpa": 10.291,
+      "buckling_modes": [],
+      "e_rock_mpa": 10.0,
+      "buttress_piers_8x": false,
+      "status": "PASS"
+    },
+    "f11_liner_50MPa": {
+      "u_rows": 5577,
+      "s_rows": 9720,
+      "max_u_mag_mm": 27.1296,
+      "max_u_xyz_mm": [
+        26.793,
+        27.1119,
+        0.1596
+      ],
+      "min_u_xyz_mm": [
+        -25.4768,
+        -27.1119,
+        -0.219
+      ],
+      "max_vm_mpa": 9.151,
+      "min_normal_mpa": -0.128,
+      "max_normal_mpa": 10.497,
+      "buckling_modes": [],
+      "e_rock_mpa": 50.0,
+      "buttress_piers_8x": false,
+      "status": "PASS"
+    },
+    "f11_harbour_101kpa_liner": {
+      "u_rows": 5577,
+      "s_rows": 9720,
+      "max_u_mag_mm": 13.7963,
+      "max_u_xyz_mm": [
+        12.7638,
+        12.6328,
+        1.1345
+      ],
+      "min_u_xyz_mm": [
+        -13.7963,
+        -12.6328,
+        -0.6963
+      ],
+      "max_vm_mpa": 11.01,
+      "min_normal_mpa": -0.125,
+      "max_normal_mpa": 11.427,
+      "buckling_modes": [],
+      "e_rock_mpa": 0.1,
+      "internal_pressure_kpa": 101.325,
+      "status": "PASS"
+    },
+    "f26_sphere_skirt_nozzle": {
+      "u_rows": 303,
+      "s_rows": 1944,
+      "max_u_mag_mm": 10.7948,
+      "max_u_xyz_mm": [
+        10.7727,
+        0.0,
+        0.0
+      ],
+      "min_u_xyz_mm": [
+        0.0,
+        -9.033,
+        0.0
+      ],
+      "max_vm_mpa": 198.665,
+      "min_normal_mpa": -38.745,
+      "max_normal_mpa": 181.256,
+      "buckling_modes": [],
+      "r_sphere_m": 20.0,
+      "t_wall_mm": 78.0,
+      "r_nozzle_m": 1.2,
+      "r_skirt_m": 12.0,
+      "design_pressure_mpa": 1.1,
+      "status": "PASS"
+    },
+    "l625_yard_tiewall_f14": {
+      "u_rows": 433,
+      "s_rows": 864,
+      "max_u_mag_mm": 4.8072,
+      "max_u_xyz_mm": [
+        0.1055,
+        4.8072,
+        0.0
+      ],
+      "min_u_xyz_mm": [
+        -0.1055,
+        0.0,
+        0.0
+      ],
+      "max_vm_mpa": 7.857,
+      "min_normal_mpa": -0.639,
+      "max_normal_mpa": 9.101,
+      "buckling_modes": [],
+      "status": "PASS"
+    }
+  },
+  "analytical": {
+    "f15_ice_door": {
+      "total_mass_t": 735000.0,
+      "twin_leaf_mass_t": 367500.0,
+      "bogie_contact_stress_mpa": 11.27,
+      "stroke_15min_drive_mw": 0.181,
+      "status": "PASS"
+    },
+    "phys11_parking_seal": {
+      "inflation_mpa": 0.35,
+      "kevlar_hoop_mpa": 7.0,
+      "safety_factor": 400.0,
+      "status": "PASS"
+    },
+    "f14_vectran_membrane": {
+      "n_theta_mn_m": 15.199,
+      "stress_19mm_nominal_mpa": 799.9,
+      "stress_24mm_seamed_mpa": 703.7,
+      "uts_mpa": 3200.0,
+      "safety_factor_seamed": 4.55,
+      "status": "PASS"
+    }
+  },
+  "overall_status": "PASS"
+}

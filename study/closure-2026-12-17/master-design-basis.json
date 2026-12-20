@@ -1,0 +1,215 @@
+{
+  "schema_version": "bagong-master-design-basis-2026-12-17",
+  "cad_schema_version": "bagong-cad-2026-12-17-v4",
+  "study_status": "PHASE_1_TO_6_VERIFIED_CANON_CLOSURE (Record 0042:120-123 & 143-149 adopted; 0042:32 k3/k5 parcel audit PASS; #555 hold release authorized; #617 OPEN)",
+  "phase1_structural_and_mechanisms": {
+    "calculix_version": "2.23",
+    "overall_status": "PASS",
+    "benchmarks": {
+      "f09_ring_stiffened_bay": {
+        "max_vm_mpa": 153.577,
+        "parity_err_pct": 0.002,
+        "status": "PASS"
+      },
+      "f13_endcap_g1_medium": {
+        "max_vm_mpa": 615.805,
+        "parity_err_pct": 0.0008,
+        "status": "PASS"
+      }
+    },
+    "decks_summary": {
+      "g1_150_control_neg": {
+        "vm_mpa": 688.902,
+        "lambda1": 1.890361
+      },
+      "g3_400_unstiffened": {
+        "vm_mpa": 213.454,
+        "lambda1": 17.25635
+      },
+      "g3_400_stiffened_4rings": {
+        "static_vm_mpa": 190.97,
+        "nlgeom_vm_mpa": 183.612,
+        "lambda1": 34.39353
+      },
+      "r84_hub_3d_cutouts": {
+        "vm_mpa": 44.388,
+        "u_max_mm": 12.9391
+      },
+      "phys11_bellows_24conv": {
+        "vm_mpa": 416.792,
+        "dyn_alt_mpa": 12.33,
+        "lambda1": 8.994516
+      },
+      "f15_outer_lock_gate_3d": {
+        "vm_mpa": 89.358,
+        "u_max_mm": 49.6582,
+        "lambda1": 143.5552
+      },
+      "f11_liner_0p1MPa": {
+        "vm_mpa": 9.6,
+        "u_max_mm": 30.5758
+      },
+      "f11_liner_1MPa": {
+        "vm_mpa": 9.599,
+        "u_max_mm": 30.4811
+      },
+      "f11_liner_10MPa": {
+        "vm_mpa": 8.943,
+        "u_max_mm": 31.9222
+      },
+      "f11_liner_50MPa": {
+        "vm_mpa": 9.151,
+        "u_max_mm": 27.1296
+      },
+      "f11_harbour_101kpa_liner": {
+        "vm_mpa": 11.01,
+        "u_max_mm": 13.7963
+      },
+      "f26_sphere_skirt_nozzle": {
+        "vm_mpa": 198.665,
+        "u_max_mm": 10.7948
+      },
+      "l625_yard_tiewall_f14": {
+        "vm_mpa": 7.857,
+        "u_max_mm": 4.8072
+      }
+    },
+    "analytical": {
+      "f15_ice_door": {
+        "total_mass_t": 735000.0,
+        "twin_leaf_mass_t": 367500.0,
+        "bogie_contact_stress_mpa": 11.27,
+        "stroke_15min_drive_mw": 0.181,
+        "status": "PASS"
+      },
+      "phys11_parking_seal": {
+        "inflation_mpa": 0.35,
+        "kevlar_hoop_mpa": 7.0,
+        "safety_factor": 400.0,
+        "status": "PASS"
+      },
+      "f14_vectran_membrane": {
+        "n_theta_mn_m": 15.199,
+        "stress_19mm_nominal_mpa": 799.9,
+        "stress_24mm_seamed_mpa": 703.7,
+        "uts_mpa": 3200.0,
+        "safety_factor_seamed": 4.55,
+        "status": "PASS"
+      }
+    },
+    "rust_solver": "engine-physics/physics/examples/bagong_closure_structural.rs"
+  },
+  "phase2_systems_engineering": {
+    "power_thermal": {
+      "installed_capacity_mwe": 3000.0,
+      "normal_demand_mwe": 2620.0,
+      "normal_mode_limit_mwe": 2700.0,
+      "peak_industrial_mwe": 2875.0,
+      "k3_k5_shrouded_fin_mw": 934.75,
+      "k3_k5_fin_outer_r_m": 119.42,
+      "space_radiator_f_deep_space": 0.37887,
+      "space_radiator_total_cap_mwth": 14665.2,
+      "cryo_rock_steady_k": 125.35,
+      "cryo_rock_30d_f08_k": 126.69,
+      "cryo_rock_f08_margin_days": 1227.3,
+      "l647_slip_ring_loss_pct": 0.0019
+    },
+    "eclss": {
+      "population": 150000,
+      "max_chon_residual_kg_day": 2.9103830456733704e-11,
+      "human_o2_consumed_kg_day": 104610.64,
+      "f22_water_recovery_pct": 99.29,
+      "f22_autonomous_makeup_days": 130.7,
+      "f23_180d_food_remaining_t": 7625.0,
+      "f23_180d_peak_co2_kpa": 0.0415,
+      "f24_total_n2_loss_kg_day": 65.67,
+      "f24_passive_buffer_years": 500.3
+    },
+    "lock_and_maintenance": {
+      "pumpdown_time_hr": 7.08,
+      "peak_compressor_power_mw": 420.0,
+      "blowdown_mass_loss_pct": 1.478,
+      "peak_pipe_mach": 0.311,
+      "f31_amb_campbell_ratio_during_swap": 4.3,
+      "f31_parking_seal_sf": 400.0
+    },
+    "rust_solver": "engine-physics/physics/examples/bagong_coupled_habitat_sim.rs"
+  },
+  "phase3_survival_excavation_control_radiation": {
+    "f20_cores_total": 80,
+    "f20_worst_walk_m": 217.97,
+    "f20_worst_walk_min": 2.79,
+    "f20_capacity_margin_ratio": 1.333,
+    "c5_hull_puncture_1s_kpa": 100.969,
+    "c6_seal_failure_1s_kpa": 101.278,
+    "excavation_wing_loss_kpa": 7.654,
+    "excavation_shoulder_vm_mpa": 0.411,
+    "excavation_rock_vm_mpa": 0.011,
+    "excavation_u_max_mm": 0.446,
+    "r82_peak_tracking_error_m": 0.441,
+    "r82_peak_boom_deflection_m": 0.0012,
+    "f32_annual_net_surplus_usd_b": 6.3,
+    "radiation_histories_release": 1000000,
+    "radiation_drum_msv_yr": 0.0,
+    "radiation_harbour_msv_yr": 0.048403,
+    "radiation_shipyard_msv_yr": 0.015538,
+    "radiation_fusion_cavern_leak_msv_yr": 1.133e-32
+  },
+  "phase4_freecad_v4": {
+    "master_document": "bagong-daungan-2026-12-17.FCStd",
+    "master_part_count": 73,
+    "master_total_solid_volume_m3": 91172385.68,
+    "master_total_mass_t": 215218389.16,
+    "spoil_utilization_pct": 4.59,
+    "pressurized_habitat_volume_m3": 1101156499.4,
+    "clash_pairs_checked": 207,
+    "clash_count": 0
+  },
+  "phase5_blender_r3": {
+    "native_file": "production/rocks/bagong-daungan/between-layers-r3/outputs/between-layers-r3.blend",
+    "native_bytes": 6874912,
+    "native_sha256": "4715b229fb5f4bfd7aea345a39d33ed22f207e0e5fc24d1136c64db4d46b076e",
+    "k0_native_sha256_unchanged": "4edbdb6e5f92376d15a2a42d74cd4fd8111d825ccf081b04e3a6c7a618282e36",
+    "r2_gate2_sha256_unchanged": "0d324e9fc4548a931e58236c3cd506386f4d1d295a36681b71a51035a559bb65",
+    "proposed_objects_remaining": 0,
+    "total_mesh_objects": 318,
+    "total_evaluated_triangles": 3584822,
+    "unique_local_meshes_audited": 103,
+    "mesh_qa_defects": 0,
+    "stills_count": 14,
+    "clips_count": 4,
+    "reopen_vs_v01_mean_abs": 7.936507273598181e-08,
+    "flip_mean_range": [
+      0.01065,
+      0.14003
+    ],
+    "cold_read_motion_verdict": "PASS (Pass 3 subagent fca8164b-677f-41f4-b049-16c380768e92)"
+  },
+  "phase6_governance_and_parcel_audit": {
+    "record_0042_decisions_adopted": [
+      "120A",
+      "121A",
+      "122A",
+      "123A",
+      "143A",
+      "144A",
+      "145A",
+      "146A",
+      "147A",
+      "148A",
+      "149A"
+    ],
+    "canonical_family_pair": [
+      "k3",
+      "k5"
+    ],
+    "hold_555_refuge_prerequisite": "SATISFIED",
+    "k3_surge_50k_m2_per_person_3fam": 24.76,
+    "k3_dry_food_vault_m3": 13138.6,
+    "k3_schools_surge_pupils": 16932,
+    "k5_surge_50k_m2_per_person_3fam": 24.95,
+    "k5_dry_food_vault_m3": 13033.5,
+    "k5_schools_surge_pupils": 16564,
+    "total_f20_refuge_seats": 200000
+  }
+}

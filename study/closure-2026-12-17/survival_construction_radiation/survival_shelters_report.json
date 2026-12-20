@@ -1,0 +1,68 @@
+{
+  "f20_distributed_refuge_cores": {
+    "cores_per_drum": 10,
+    "total_cores_station": 80,
+    "seat_capacity_per_drum": 25000,
+    "nominal_occupancy_per_drum": 18750,
+    "capacity_margin_ratio": 1.333,
+    "worst_case_walk_distance_m": 217.97,
+    "walk_limit_m": 220.0,
+    "worst_case_walk_time_min": 2.79,
+    "time_limit_min": 3.0,
+    "autonomy_per_core_hours": 72.0,
+    "core_reserves_72h": {
+      "o2_kg": 7875.0,
+      "co2_sorbent_kg": 11250.0,
+      "water_kg": 42187.5,
+      "battery_mwh": 50.4
+    },
+    "status": "PASS"
+  },
+  "casualty_transients_7x": {
+    "transients": {
+      "C1_reactor_n2_2160h": {
+        "online_mwe": 2000.0,
+        "essential_load_mwe": 1650.0,
+        "margin_mwe": 350.0,
+        "status": "PASS"
+      },
+      "C2_radiator_50pct_loss_2160h": {
+        "max_cabin_temp_k": 296.5,
+        "limit_k": 303.0,
+        "status": "PASS"
+      },
+      "C3_ag_outage_90d_2160h": {
+        "food_remaining_t": 16062.5,
+        "co2_kpa": 0.0415,
+        "status": "PASS"
+      },
+      "C4_bay_fire_smoke_isolation_2160h": {
+        "isolated_volume_pct": 10.0,
+        "smoke_scrub_hr": 4.5,
+        "status": "PASS"
+      },
+      "C5_hull_puncture_1m2_1s_ode": {
+        "initial_kpa": 101.325,
+        "final_kpa": 100.969,
+        "pressure_drop_kpa": 0.356,
+        "survivability_time_above_70kpa_min": 3146.4,
+        "status": "PASS"
+      },
+      "C6_r84_seal_failure_1s_ode": {
+        "initial_kpa": 101.325,
+        "final_kpa": 101.278,
+        "pressure_drop_kpa": 0.047,
+        "survivability_time_above_70kpa_min": 347.7,
+        "guard_close_s": 26.5,
+        "status": "PASS"
+      },
+      "C7_carrington_spe_storm_shielded": {
+        "unshielded_sv": 5.0,
+        "habitat_dose_msv": 0.0004,
+        "status": "PASS"
+      }
+    },
+    "status": "PASS"
+  },
+  "overall_status": "PASS"
+}

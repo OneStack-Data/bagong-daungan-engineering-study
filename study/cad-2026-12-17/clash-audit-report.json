@@ -1,0 +1,2078 @@
+{
+  "total_pairs_checked": 207,
+  "clash_count": 0,
+  "tolerance_m3": 0.001,
+  "status": "PASS",
+  "results": [
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_PressureBarrel_G3_90mm",
+        "k0_ExternalT_RingFrames_20mPitch"
+      ],
+      "description": "G3 skin vs 20 m T-section ring frames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_PressureBarrel_G3_90mm",
+        "k0_BearingStationFrames_11x"
+      ],
+      "description": "G3 skin vs 11 bearing station frames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_ExternalT_RingFrames_20mPitch",
+        "k0_BearingStationFrames_11x"
+      ],
+      "description": "20 m T-rings vs bearing frames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_BearingStationFrames_11x",
+        "k0_MagneticRotors_11x"
+      ],
+      "description": "Bearing frames vs magnetic rotors",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_MagneticRotors_11x",
+        "k0_MagneticStators_11x"
+      ],
+      "description": "0.20 m magnetic bearing air gap",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_MagneticStators_11x",
+        "k0_RadialStruts_11x24"
+      ],
+      "description": "Magnetic stators vs 24 radial struts",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_MagneticStators_11x",
+        "k0_BackupRollers_11x12"
+      ],
+      "description": "Magnetic stators vs backup rollers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_RadialStruts_11x24",
+        "k0_CryoCoolantHeaders_12x"
+      ],
+      "description": "Bearing struts vs 12 clocked coolant headers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_BearingPads_11x",
+        "k0_CryoCoolantHeaders_12x"
+      ],
+      "description": "Bearing pads vs 12 coolant headers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_ThermalShroud250K",
+        "k0_CryoCoolantHeaders_12x"
+      ],
+      "description": "250 K shroud vs 12 coolant headers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_ThermalShroud250K",
+        "k0_BearingPads_11x"
+      ],
+      "description": "250 K shroud vs bearing pads",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_ThermalShroud250K",
+        "k0_AerogelInsulation_0p5m"
+      ],
+      "description": "250 K shroud vs segmented aerogel",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_BearingPads_11x",
+        "k0_AerogelInsulation_0p5m"
+      ],
+      "description": "Bearing pads vs segmented 0.5 m aerogel",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_BearingPads_11x",
+        "k0_CastSpoilLiner"
+      ],
+      "description": "Bearing pads vs cast spoil liner",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_AerogelInsulation_0p5m",
+        "k0_CastSpoilLiner"
+      ],
+      "description": "Aerogel blanket vs cast spoil liner",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_HabitableFloorDeck_112m",
+        "k0_PressureBarrel_G3_90mm"
+      ],
+      "description": "112 m floor deck vs 118 m G3 hull",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_BearingStationFrames_11x",
+        "k0_NearEndcap_G3_400mm"
+      ],
+      "description": "Bearing station 0 frame vs near G3_400 endcap",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_MagneticRotors_11x",
+        "k0_NearEndcap_G3_400mm"
+      ],
+      "description": "Bearing station 0 rotor vs near G3_400 endcap",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_LiftShafts_4x",
+        "k0_NearEndcap_G3_400mm"
+      ],
+      "description": "4 radial lift shafts vs near G3_400 endcap",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_LiftShafts_4x",
+        "k0_R84_OffsetBearingBridges_NearFar"
+      ],
+      "description": "Lift shafts vs R84 offset bridges",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Harbour_HollowLiner_And_Dome",
+        "HarbourSpokes_DogLeg_8x"
+      ],
+      "description": "Harbour cast liner/dome vs 8 spokes",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Harbour_HollowLiner_And_Dome",
+        "Harbour_Berths_Shrines_And_Rails"
+      ],
+      "description": "Harbour membrane vs berths/shrines/rails",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Harbour_HollowLiner_And_Dome",
+        "F15_DoorRetractionPockets"
+      ],
+      "description": "Harbour wall vs F15 lateral pockets",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Harbour_Vectran_Membrane_24mm",
+        "Harbour_HollowLiner_And_Dome"
+      ],
+      "description": "24 mm Vectran pressure bladder vs cast-spoil wall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Harbour_Vectran_Membrane_24mm",
+        "F15_OuterLockGate_Y2_6"
+      ],
+      "description": "24 mm Vectran pressure bladder vs F15 arched outer lock gate",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Harbour_Vectran_Membrane_24mm",
+        "Harbour_Berths_Shrines_And_Rails"
+      ],
+      "description": "24 mm Vectran pressure bladder vs berths/shrines/rails",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "F15_InnerIceShieldDoor_10m_Y390",
+        "Harbour_HollowLiner_And_Dome"
+      ],
+      "description": "F15 inner ice door vs Harbour wall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "F15_OuterLockGate_Y2_6",
+        "Harbour_HollowLiner_And_Dome"
+      ],
+      "description": "Outer lock gate vs Harbour wall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "HubHalls_NearAndFar_16x",
+        "HarbourSpokes_DogLeg_8x"
+      ],
+      "description": "Hub halls vs 8 dog-leg spokes",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "HubHalls_NearAndFar_16x",
+        "RingTunnels_NearFar_And_Galleries"
+      ],
+      "description": "Hub halls vs ring tunnels/galleries",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "HubHalls_NearAndFar_16x",
+        "HubHall_DockingPorts_24x"
+      ],
+      "description": "Hub halls vs 24 docking port rings",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "HubDocks_8x",
+        "HubHalls_NearAndFar_16x"
+      ],
+      "description": "Airless docks vs near hub halls",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "HarbourSpokes_DogLeg_8x",
+        "F27_DogLegRadiationBaffles_16x"
+      ],
+      "description": "Dog-leg spokes vs hollow F27 baffles",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Drums_k1_to_k7_HollowLiners",
+        "Harbour_HollowLiner_And_Dome"
+      ],
+      "description": "k1..k7 liners vs Harbour wall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Drums_k1_to_k7_HollowLiners",
+        "k0_CastSpoilLiner"
+      ],
+      "description": "k1..k7 liners vs k0 liner",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Drums_k1_to_k7_HollowLiners",
+        "F15_DoorRetractionPockets"
+      ],
+      "description": "k2/k6 liners vs F15 door pockets",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Drums_k1_to_k7_G3_HullsAndTRings",
+        "Drums_k1_to_k7_BearingStations"
+      ],
+      "description": "k1..k7 G3 hulls/rings vs bearing stations",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Farms_k2_k6_FourTierCropDecks",
+        "Farms_k2_k6_SpiderTrusses_And_700MWMains"
+      ],
+      "description": "Farm 4-tier decks vs spider trusses & mains",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Farms_k2_k6_FourTierCropDecks",
+        "Drums_k1_to_k7_G3_HullsAndTRings"
+      ],
+      "description": "Farm 4-tier decks vs G3 hulls",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "F26_AirStorageFarm_100Spheres",
+        "Drums_k1_to_k7_HollowLiners"
+      ],
+      "description": "F26 air tank farm vs drum caverns",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "F26_AirStorageFarm_100Spheres",
+        "YardBay_1_HollowTwinVault"
+      ],
+      "description": "F26 air tank farm vs shipyard Bay 1",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "F26_AirStorageFarm_100Spheres",
+        "F26_ManifoldHeaders"
+      ],
+      "description": "F26 air spheres vs manifold headers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "F26_AirStorageFarm_100Spheres",
+        "F26_CompressorHall"
+      ],
+      "description": "F26 air spheres vs compressor hall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "YardAccessLine_Y520_Z1840",
+        "YardBay_2_HollowTwinVault"
+      ],
+      "description": "Yard access header vs Yard Bay 2 twin vault",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "YardAccessLine_Y520_Z1840",
+        "F26_CompressorHall"
+      ],
+      "description": "Yard access line vs F26 compressor hall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_NearEndcap_G3_400mm",
+        "k0_KnuckleStiffeningRings_4x"
+      ],
+      "description": "Endcap G3_400 vs 4 external knuckle rings",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Drums_k3_k5_ShroudedFinRadiators",
+        "Drums_k1_to_k7_HollowLiners"
+      ],
+      "description": "k3/k5 r<119.5m fin radiators vs liners",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Tier10_FusionCavern_3GW_Liner",
+        "Drums_k1_to_k7_HollowLiners"
+      ],
+      "description": "Tier 10 3 GW fusion cavern vs drum ring",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Tier10_Fusion35kV_Busway",
+        "Drums_k1_to_k7_HollowLiners"
+      ],
+      "description": "Fusion 35 kV busway vs drum ring",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Tier10_F20_RefugeCores_80x",
+        "Drums_k1_to_k7_G3_HullsAndTRings"
+      ],
+      "description": "80x F20 refuge cores vs G3 hulls",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Tier10_F20_RefugeCores_80x",
+        "k0_PressureBarrel_G3_90mm"
+      ],
+      "description": "k0 F20 refuge cores vs G3 hull",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "Tier10_F20_RefugeCores_80x",
+        "k0_HabitableFloorDeck_112m"
+      ],
+      "description": "k0 F20 refuge cores vs 112 m floor deck",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_J1_Guard_G_Y562",
+        "k0_J1_Guard_R_Y568"
+      ],
+      "description": "Dual G & R guards 6.0 m spacing",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_J1_Guard_R_Y568",
+        "k0_J1_RetractablePilot_Y571_578"
+      ],
+      "description": "J1 pilot 3.50 m clear aft of R guard",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-daungan-2026-12-17",
+      "pair": [
+        "k0_J1_RetractablePilot_Y571_578",
+        "k0_NearAxisCrossing_7p2m"
+      ],
+      "description": "J1 pilot inside 7.2 m bore",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_2Stage_LabyrinthSeal_9Teeth",
+        "k0_Neck_16m_Cylinder_Flanged"
+      ],
+      "description": "9-fin labyrinth vs 16 m flanged neck",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_2Stage_LabyrinthSeal_9Teeth",
+        "k0_ScavengePlenums_1kPa_100Pa_10Pa"
+      ],
+      "description": "Labyrinth fins/stator vs scavenge plenums",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_2Stage_LabyrinthSeal_9Teeth",
+        "k0_BellowsCarrier_24Conv_3p84m"
+      ],
+      "description": "Labyrinth seal vs 24-conv 3.84 m bellows",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_BellowsCarrier_24Conv_3p84m",
+        "k0_Neck_16m_Cylinder_Flanged"
+      ],
+      "description": "24-conv 3.84 m bellows vs 16 m neck & flange",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_VacuumExtractionNozzles_8x",
+        "k0_OffsetCollarHousing"
+      ],
+      "description": "8 vacuum nozzles vs offset collar housing",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_2Stage_LabyrinthSeal_9Teeth",
+        "k0_NearHubHall_Flange"
+      ],
+      "description": "Labyrinth seal vs near hub hall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_R84_UtilitySleeves_16x",
+        "k0_R84_ReactionSpokes_12x"
+      ],
+      "description": "R84 16 utility sleeves vs 12 re-clocked spokes",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_R84_UtilitySleeves_16x",
+        "k0_R84_TransferChambers_3x"
+      ],
+      "description": "Utility sleeves vs 3 transfer chambers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_R84_RibbedOffsetBridge_Y601_610",
+        "k0_HubRoom_28m"
+      ],
+      "description": "Ribbed R84 offset bridge vs hub room",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_R84_RibbedOffsetBridge_Y601_610",
+        "k0_LiftShafts_4x"
+      ],
+      "description": "Ribbed R84 offset bridge vs 4 lift shafts",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_R84_RibbedOffsetBridge_Y601_610",
+        "k0_R84_TransferChambers_3x"
+      ],
+      "description": "Ribbed R84 offset bridge vs transfer chambers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_OffsetCollarHousing",
+        "k0_2Stage_LabyrinthSeal_9Teeth"
+      ],
+      "description": "Static jacket housing vs seal cartridge",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_SlipRings_35kV_4x_And_Brushes",
+        "k0_OffsetCollarHousing"
+      ],
+      "description": "35 kV slip rings & brushes vs collar housing",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_SlipRings_35kV_4x_And_Brushes",
+        "k0_NearHubHall_Flange"
+      ],
+      "description": "35 kV slip rings & brushes vs near hub hall flange",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_NearEndcap_G3_400_Cutaway",
+        "k0_KnuckleStiffeningRings_4x"
+      ],
+      "description": "Near G3_400 endcap vs 4 knuckle rings",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_J1_Guard_G_Y562",
+        "k0_NearAxisCrossing_7p2m"
+      ],
+      "description": "J1 Guard G vs 7.2 m crossing bore",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_J1_Guard_R_Y568",
+        "k0_NearAxisCrossing_7p2m"
+      ],
+      "description": "J1 Guard R vs 7.2 m crossing bore",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_J1_RetractablePilot_Y571_578",
+        "k0_J1_Guard_R_Y568"
+      ],
+      "description": "J1 retractable pilot 3.50 m clear of R guard",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17",
+      "pair": [
+        "k0_J1_RetractablePilot_Y571_578",
+        "k0_NearAxisCrossing_7p2m"
+      ],
+      "description": "J1 retractable pilot inside 7.2 m bore",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17",
+      "pair": [
+        "BMP1_G3_Skin_90mm",
+        "BMP1_TRingFrame_Y840"
+      ],
+      "description": "BMP-1 90 mm skin vs T-ring frame Y=840",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17",
+      "pair": [
+        "BMP1_BearingFrame_Y820",
+        "BMP1_Rotor_48Poles"
+      ],
+      "description": "BMP-1 bearing frame vs 48 rotor pole shoes",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17",
+      "pair": [
+        "BMP1_Rotor_48Poles",
+        "BMP1_Stator_48Coils"
+      ],
+      "description": "BMP-1 0.20 m air gap: 48 rotor poles vs 48 stator coils",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17",
+      "pair": [
+        "BMP1_Stator_48Coils",
+        "BMP1_DualWheelBogies_12x"
+      ],
+      "description": "BMP-1 48 stator coils vs 12 dual-wheel bogies",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17",
+      "pair": [
+        "BMP1_Stator_48Coils",
+        "BMP1_Struts_24x_Clevis"
+      ],
+      "description": "BMP-1 stator coils vs 24 clevis struts",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17",
+      "pair": [
+        "BMP1_Struts_24x_Clevis",
+        "BMP1_CryoHeaders_12x"
+      ],
+      "description": "BMP-1 clevis struts vs 12 clocked cryo headers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17",
+      "pair": [
+        "BMP1_BearingPad_Y820",
+        "BMP1_Shroud250K_Bay"
+      ],
+      "description": "BMP-1 pad vs 250 K shroud panels",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17",
+      "pair": [
+        "BMP1_BearingPad_Y820",
+        "BMP1_Aerogel_Bay"
+      ],
+      "description": "BMP-1 pad vs segmented aerogel",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-harbour-and-shipyards-detail-2026-12-17",
+      "pair": [
+        "Harbour_HollowLiner_Cutaway",
+        "F15_OuterLockGates_Y2_6"
+      ],
+      "description": "Harbour cutaway vs sliding outer lock gates",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-harbour-and-shipyards-detail-2026-12-17",
+      "pair": [
+        "Harbour_Vectran_Membrane_24mm_Cutaway",
+        "Harbour_HollowLiner_Cutaway"
+      ],
+      "description": "24 mm Vectran cutaway bladder vs Harbour cast wall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-harbour-and-shipyards-detail-2026-12-17",
+      "pair": [
+        "Harbour_Vectran_Membrane_24mm_Cutaway",
+        "F15_OuterLockGates_Y2_6"
+      ],
+      "description": "24 mm Vectran cutaway bladder vs F15 outer lock gate",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-harbour-and-shipyards-detail-2026-12-17",
+      "pair": [
+        "Harbour_HollowLiner_Cutaway",
+        "F15_InnerIceShieldDoor_10m_Y390"
+      ],
+      "description": "Harbour cutaway vs 10 m ice shield door",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-harbour-and-shipyards-detail-2026-12-17",
+      "pair": [
+        "Harbour_ExternalHoopRibs",
+        "Harbour_HollowLiner_Cutaway"
+      ],
+      "description": "Harbour hoop ribs vs liner wall",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-harbour-and-shipyards-detail-2026-12-17",
+      "pair": [
+        "F26_AirSpheres_100x",
+        "F26_SupportSkirts_100x"
+      ],
+      "description": "F26 spheres vs support skirts",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-harbour-and-shipyards-detail-2026-12-17",
+      "pair": [
+        "F26_SupportSkirts_100x",
+        "F26_ManifoldHeaders"
+      ],
+      "description": "F26 support skirts vs manifold headers",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-farm-drum-detail-2026-12-17",
+      "pair": [
+        "k2_FourTierCropDecks_112_82m",
+        "k2_SpiderTrusses_12x10"
+      ],
+      "description": "k2 4-tier crop decks vs segmented spider trusses",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-farm-drum-detail-2026-12-17",
+      "pair": [
+        "k2_FourTierCropDecks_112_82m",
+        "k2_DualCoolingMains_700MW"
+      ],
+      "description": "k2 4-tier crop decks vs dual 700 MW mains",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-farm-drum-detail-2026-12-17",
+      "pair": [
+        "k2_SpiderTrusses_12x10",
+        "k2_DualCoolingMains_700MW"
+      ],
+      "description": "k2 spider trusses vs dual 700 MW mains",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "Fusion35kV_Busway",
+        "FusionBioShields_6x"
+      ],
+      "description": "Tier 10 pairwise Fusion35kV_Busway vs FusionBioShields_6x",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "Fusion35kV_Busway",
+        "FusionCavern_3GW_Liner"
+      ],
+      "description": "Tier 10 pairwise Fusion35kV_Busway vs FusionCavern_3GW_Liner",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "Fusion35kV_Busway",
+        "FusionReactors_6x500MWe"
+      ],
+      "description": "Tier 10 pairwise Fusion35kV_Busway vs FusionReactors_6x500MWe",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "Fusion35kV_Busway",
+        "k0_F20_RefugeCores_10x"
+      ],
+      "description": "Tier 10 pairwise Fusion35kV_Busway vs k0_F20_RefugeCores_10x",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "FusionBioShields_6x",
+        "FusionCavern_3GW_Liner"
+      ],
+      "description": "Tier 10 pairwise FusionBioShields_6x vs FusionCavern_3GW_Liner",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "FusionBioShields_6x",
+        "FusionReactors_6x500MWe"
+      ],
+      "description": "Tier 10 pairwise FusionBioShields_6x vs FusionReactors_6x500MWe",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "FusionBioShields_6x",
+        "k0_F20_RefugeCores_10x"
+      ],
+      "description": "Tier 10 pairwise FusionBioShields_6x vs k0_F20_RefugeCores_10x",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "FusionCavern_3GW_Liner",
+        "FusionReactors_6x500MWe"
+      ],
+      "description": "Tier 10 pairwise FusionCavern_3GW_Liner vs FusionReactors_6x500MWe",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "FusionCavern_3GW_Liner",
+        "k0_F20_RefugeCores_10x"
+      ],
+      "description": "Tier 10 pairwise FusionCavern_3GW_Liner vs k0_F20_RefugeCores_10x",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17",
+      "pair": [
+        "FusionReactors_6x500MWe",
+        "k0_F20_RefugeCores_10x"
+      ],
+      "description": "Tier 10 pairwise FusionReactors_6x500MWe vs k0_F20_RefugeCores_10x",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_BoulevardTrees"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_BoulevardTrees",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_CastSpoilLiner_2p2m"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_CastSpoilLiner_2p2m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_CellarBoxGirders_5p85m"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_CellarBoxGirders_5p85m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_CryoGroutedAsteroidRock"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_CryoGroutedAsteroidRock",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_ECLSS_35kV_Piping"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_ECLSS_35kV_Piping",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_ExternalT_RingFrames"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_ExternalT_RingFrames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_F20_CellarRefugeVault"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_F20_CellarRefugeVault",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_G3_SteelHull_90mm"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_G3_SteelHull_90mm",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_3Storey_Townhouse_Frame",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_3Storey_Townhouse_Frame vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_CastSpoilLiner_2p2m"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_CastSpoilLiner_2p2m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_CellarBoxGirders_5p85m"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_CellarBoxGirders_5p85m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_CryoGroutedAsteroidRock"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_CryoGroutedAsteroidRock",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_ECLSS_35kV_Piping"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_ECLSS_35kV_Piping",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_ExternalT_RingFrames"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_ExternalT_RingFrames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_F20_CellarRefugeVault"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_F20_CellarRefugeVault",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_G3_SteelHull_90mm"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_G3_SteelHull_90mm",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_BoulevardTrees",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_BoulevardTrees vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_CellarBoxGirders_5p85m"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_CellarBoxGirders_5p85m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_CryoGroutedAsteroidRock"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_CryoGroutedAsteroidRock",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_ECLSS_35kV_Piping"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_ECLSS_35kV_Piping",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_ExternalT_RingFrames"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_ExternalT_RingFrames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_F20_CellarRefugeVault"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_F20_CellarRefugeVault",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_G3_SteelHull_90mm"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_G3_SteelHull_90mm",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CastSpoilLiner_2p2m",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_CastSpoilLiner_2p2m vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_CryoGroutedAsteroidRock"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_CryoGroutedAsteroidRock",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_ECLSS_35kV_Piping"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_ECLSS_35kV_Piping",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_ExternalT_RingFrames"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_ExternalT_RingFrames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_F20_CellarRefugeVault"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_F20_CellarRefugeVault",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_G3_SteelHull_90mm"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_G3_SteelHull_90mm",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CellarBoxGirders_5p85m",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_CellarBoxGirders_5p85m vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_ECLSS_35kV_Piping"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_ECLSS_35kV_Piping",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_ExternalT_RingFrames"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_ExternalT_RingFrames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_F20_CellarRefugeVault"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_F20_CellarRefugeVault",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_G3_SteelHull_90mm"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_G3_SteelHull_90mm",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_CryoGroutedAsteroidRock",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_CryoGroutedAsteroidRock vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_ExternalT_RingFrames"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_ExternalT_RingFrames",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_F20_CellarRefugeVault"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_F20_CellarRefugeVault",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_G3_SteelHull_90mm"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_G3_SteelHull_90mm",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ECLSS_35kV_Piping",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_ECLSS_35kV_Piping vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ExternalT_RingFrames",
+        "T11_F20_CellarRefugeVault"
+      ],
+      "description": "Tier 11 pairwise T11_ExternalT_RingFrames vs T11_F20_CellarRefugeVault",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ExternalT_RingFrames",
+        "T11_G3_SteelHull_90mm"
+      ],
+      "description": "Tier 11 pairwise T11_ExternalT_RingFrames vs T11_G3_SteelHull_90mm",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ExternalT_RingFrames",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_ExternalT_RingFrames vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ExternalT_RingFrames",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_ExternalT_RingFrames vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ExternalT_RingFrames",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_ExternalT_RingFrames vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ExternalT_RingFrames",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_ExternalT_RingFrames vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ExternalT_RingFrames",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_ExternalT_RingFrames vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ExternalT_RingFrames",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_ExternalT_RingFrames vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_F20_CellarRefugeVault",
+        "T11_G3_SteelHull_90mm"
+      ],
+      "description": "Tier 11 pairwise T11_F20_CellarRefugeVault vs T11_G3_SteelHull_90mm",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_F20_CellarRefugeVault",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_F20_CellarRefugeVault vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_F20_CellarRefugeVault",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_F20_CellarRefugeVault vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_F20_CellarRefugeVault",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_F20_CellarRefugeVault vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_F20_CellarRefugeVault",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_F20_CellarRefugeVault vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_F20_CellarRefugeVault",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_F20_CellarRefugeVault vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_F20_CellarRefugeVault",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_F20_CellarRefugeVault vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_G3_SteelHull_90mm",
+        "T11_InterceptShield_200K_MLI"
+      ],
+      "description": "Tier 11 pairwise T11_G3_SteelHull_90mm vs T11_InterceptShield_200K_MLI",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_G3_SteelHull_90mm",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_G3_SteelHull_90mm vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_G3_SteelHull_90mm",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_G3_SteelHull_90mm vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_G3_SteelHull_90mm",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_G3_SteelHull_90mm vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_G3_SteelHull_90mm",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_G3_SteelHull_90mm vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_G3_SteelHull_90mm",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_G3_SteelHull_90mm vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_InterceptShield_200K_MLI",
+        "T11_ShroudedFinRadiators_119m"
+      ],
+      "description": "Tier 11 pairwise T11_InterceptShield_200K_MLI vs T11_ShroudedFinRadiators_119m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_InterceptShield_200K_MLI",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_InterceptShield_200K_MLI vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_InterceptShield_200K_MLI",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_InterceptShield_200K_MLI vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_InterceptShield_200K_MLI",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_InterceptShield_200K_MLI vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_InterceptShield_200K_MLI",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_InterceptShield_200K_MLI vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ShroudedFinRadiators_119m",
+        "T11_SoilTerrace_1p15m"
+      ],
+      "description": "Tier 11 pairwise T11_ShroudedFinRadiators_119m vs T11_SoilTerrace_1p15m",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ShroudedFinRadiators_119m",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_ShroudedFinRadiators_119m vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ShroudedFinRadiators_119m",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_ShroudedFinRadiators_119m vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_ShroudedFinRadiators_119m",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_ShroudedFinRadiators_119m vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_SoilTerrace_1p15m",
+        "T11_StreetDeck_Slab"
+      ],
+      "description": "Tier 11 pairwise T11_SoilTerrace_1p15m vs T11_StreetDeck_Slab",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_SoilTerrace_1p15m",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_SoilTerrace_1p15m vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_SoilTerrace_1p15m",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_SoilTerrace_1p15m vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_StreetDeck_Slab",
+        "T11_Streetcar_Tramway"
+      ],
+      "description": "Tier 11 pairwise T11_StreetDeck_Slab vs T11_Streetcar_Tramway",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_StreetDeck_Slab",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_StreetDeck_Slab vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17",
+      "pair": [
+        "T11_Streetcar_Tramway",
+        "T11_WaterCanal"
+      ],
+      "description": "Tier 11 pairwise T11_Streetcar_Tramway vs T11_WaterCanal",
+      "overlap_volume_m3": 0.0,
+      "status": "PASS"
+    }
+  ]
+}

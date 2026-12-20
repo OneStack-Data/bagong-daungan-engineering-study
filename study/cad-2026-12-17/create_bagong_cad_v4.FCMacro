@@ -1,0 +1,32 @@
+"""Parametric Bagong Daungan FreeCAD v4 Macro (2026-12-17 11-tier CAD generator).
+
+Important: `import FreeCAD as App` and `import Part` precede stdlib imports.
+"""
+
+import FreeCAD as App  # noqa: F401
+import Part  # noqa: F401
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
+
+from bagong_cad_lib import build_all_documents  # noqa: E402
+
+
+def main():
+    out_dir = HERE / "out"
+    stats = build_all_documents(out_dir)
+    print(
+        f"PASS: Built FreeCAD v4 11-tier assemblies in {out_dir}: "
+        f"whole={stats['whole_count']}, k0={stats['k0_count']}, f13={stats['f13_count']}, "
+        f"bmp1={stats['bmp1_count']}, harbour_yards={stats['harbour_yards_count']}, "
+        f"farm={stats['farm_count']}, tier10={stats['tier10_count']}, tier11={stats['tier11_count']} parts."
+    )
+
+
+if __name__ in ("__main__", "create_bagong_cad_v4"):
+    main()
+else:
+    main()

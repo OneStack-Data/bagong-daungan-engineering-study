@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bagong Daungan — Open Engineering Study &amp; Interactive Prototype</title>
+  <meta name="description" content="Multi-physics digital twin of a 150,000-person spinning asteroid city inside (39282) 2001 BM36: 215.22 Mt FreeCAD v4 CAD (0/207 clashes), 13/13 CalculiX 2.23 3D FEA decks, 1M-ray Rust Monte Carlo radiation shielding, coupled ECLSS, and interactive Coriolis/blueprint prototype." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bagong Daungan — 150,000-Person Asteroid City Digital Twin" />
+  <meta property="og:description" content="FreeCAD v4 (215.22 Mt, 0/207 clashes) · CalculiX 2.23 3D FEA (13/13 decks) · 1M-ray radiation MC · Coupled ECLSS · Live interactive blueprint &amp; Coriolis lab." />
+  <meta property="og:url" content="https://onestack-data.github.io/bagong-daungan-engineering-study/" />
+  <meta property="og:image" content="https://onestack-data.github.io/bagong-daungan-engineering-study/media/og-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bagong Daungan — 150,000-Person Asteroid City Digital Twin" />
+  <meta name="twitter:description" content="Explore the interactive blueprint, Coriolis gravity lab, 13 CalculiX FEA decks, and 2:14 engineering documentary." />
+  <meta name="twitter:image" content="https://onestack-data.github.io/bagong-daungan-engineering-study/media/og-preview.jpg" />
+  <style>
+    :root {
+      --bg: #080d16;
+      --card: #111a28;
+      --card2: #0c1420;
+      --border: #253449;
+      --fg: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --primary: #f59e0b;
+      --primary-ink: #0f172a;
+      --success: #10b981;
+      --warning: #fbbf24;
+      --error: #ef4444;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--sans); background: radial-gradient(circle at top right, #122035 0%, var(--bg) 52%); color: var(--fg); line-height: 1.5; }
+    .wrap { max-width: 1320px; margin: 0 auto; padding: 24px 20px 64px; display: flex; flex-direction: column; gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+    .subcard { background: var(--card2); border: 1px solid #1d2a3d; border-radius: 10px; padding: 14px; }
+    .eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; color: var(--accent); text-transform: uppercase; margin: 0 0 6px; }
+    h1 { font-size: clamp(28px, 4vw, 44px); margin: 0; letter-spacing: -0.02em; }
+    h2 { font-size: 19px; margin: 0 0 6px; }
+    h3 { font-size: 15px; margin: 0 0 6px; }
+    .lead { color: var(--muted); font-size: 15px; max-width: 780px; margin: 8px 0 0; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge { font-family: var(--mono); font-size: 11px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--card2); color: var(--fg); }
+    .badge.warn { border-color: var(--warning); color: var(--warning); }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .kpi b { display: block; font-size: 21px; font-variant-numeric: tabular-nums; }
+    .kpi span { font-size: 12px; color: var(--muted); }
+    .green { color: var(--success); }
+    .amber { color: var(--warning); }
+    .cyan { color: var(--accent); }
+    .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .video-wrap { border-radius: 12px; overflow: hidden; border: 1px solid var(--border); background: #000; }
+    video { width: 100%; display: block; max-height: 620px; }
+    .chapters { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+    button { font-family: inherit; cursor: pointer; }
+    .btn { background: var(--card2); color: var(--fg); border: 1px solid var(--border); border-radius: 8px; padding: 7px 12px; font-size: 12px; font-weight: 600; transition: 0.15s; }
+    .btn:hover { border-color: var(--accent); }
+    .btn.active { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
+    .tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+    .grid2 { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; }
+    .gridEven { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; }
+    @media (max-width: 960px) { .grid2, .gridEven { grid-template-columns: 1fr; } }
+    canvas { width: 100%; display: block; border-radius: 10px; border: 1px solid var(--border); background: var(--card2); }
+    .hidden { display: none !important; }
+    .spec-row { display: flex; justify-content: space-between; gap: 10px; font-family: var(--mono); font-size: 12px; padding: 5px 0; border-bottom: 1px dashed #1e293b; }
+    .spec-row:last-child { border-bottom: none; }
+    .spec-row span:first-child { color: var(--muted); }
+    .hs-img { width: 100%; border-radius: 8px; border: 1px solid var(--border); display: block; margin-top: 10px; aspect-ratio: 16/9; object-fit: cover; cursor: zoom-in; }
+    .bar-item { margin-bottom: 9px; font-size: 12px; }
+    .bar-head { display: flex; justify-content: space-between; font-family: var(--mono); margin-bottom: 4px; gap: 8px; }
+    .bar-bg { height: 9px; border-radius: 99px; background: #162235; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 99px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+    .gal-card { background: var(--card2); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; cursor: zoom-in; transition: transform 0.15s, border-color 0.15s; }
+    .gal-card:hover { transform: translateY(-2px); border-color: var(--primary); }
+    .gal-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+    .gal-card .cap { padding: 10px 12px; }
+    .gal-card .cap b { display: block; font-size: 13px; }
+    .gal-card .cap span { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #1e293b; }
+    th { font-family: var(--mono); color: var(--muted); }
+    input[type="text"], select { background: var(--card2); color: var(--fg); border: 1px solid var(--border); border-radius: 8px; padding: 7px 11px; font-size: 12px; }
+    .lightbox { position: fixed; inset: 0; background: rgba(4, 8, 15, 0.92); display: flex; align-items: center; justify-content: center; z-index: 99; padding: 24px; }
+    .lightbox-inner { max-width: 1220px; width: 100%; text-align: center; }
+    .lightbox img { max-width: 100%; max-height: 80vh; border-radius: 10px; border: 1px solid var(--border); }
+    .lightbox p { color: var(--fg); margin: 12px auto 0; max-width: 820px; font-size: 14px; }
+    .close-lb { position: fixed; top: 18px; right: 24px; font-size: 22px; background: var(--card); color: var(--fg); border: 1px solid var(--border); border-radius: 99px; width: 42px; height: 42px; }
+    .small { font-size: 12px; color: var(--muted); margin: 6px 0 0; }
+    .mono { font-family: var(--mono); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Hero Header -->
+    <header class="card">
+      <div class="row">
+        <div>
+          <p class="eyebrow">Open Engineering Study · (39282) 2001 BM36 · Built for The Counter / Planetary Command</p>
+          <h1>Bagong Daungan</h1>
+          <p class="lead">
+            A 150,000-person spinning asteroid harbour — engineered with real 3D CalculiX FEA, coupled life-support ODEs, 1M-history radiation Monte Carlo, zero-clash 11-tier CAD, and Blender Cycles OPTIX rendering.
+          </p>
+        </div>
+        <div class="badges">
+          <span class="badge">CalculiX 2.23</span>
+          <span class="badge">FreeCAD v4 · 73 Solids</span>
+          <span class="badge">Cycles OPTIX AgX</span>
+          <span class="badge warn">#617 Physical Tests Open</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;">
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study" target="_blank" rel="noopener" class="btn active" style="text-decoration:none;">GitHub Study, CAD &amp; Rust Solvers ↗</a>
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/releases/tag/v1.0-closure-2026-12-17" target="_blank" rel="noopener" class="btn" style="text-decoration:none;">Full 1080p Master Video &amp; Release Archive ↗</a>
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/blob/main/CITATION.cff" target="_blank" rel="noopener" class="btn" style="text-decoration:none;">Cite This Study (CITATION.cff) ↗</a>
+      </div>
+      <div class="kpi-grid">
+        <div class="subcard kpi"><b>215.22 Mt</b><span>CAD Mass (4.59% spoil used)</span></div>
+        <div class="subcard kpi"><b class="green">0 / 207</b><span>OCCT Solid Clashes</span></div>
+        <div class="subcard kpi"><b>150,000</b><span>Residents (8 Drums)</span></div>
+        <div class="subcard kpi"><b>14.67 GWth</b><span>Radiator Capacity</span></div>
+        <div class="subcard kpi"><b>99.29%</b><span>Water Recovery Loop</span></div>
+        <div class="subcard kpi"><b class="green">0.000 mSv</b><span>Annual Drum Rad Dose</span></div>
+      </div>
+    </header>
+
+    <!-- Featured Documentary Video Theater -->
+    <section class="card">
+      <div class="row" style="margin-bottom:10px;">
+        <div>
+          <p class="eyebrow">Full 1080p HD Engineering Documentary</p>
+          <h2>Watch the Tour</h2>
+        </div>
+        <span class="mono small" id="vid-meta">1920×1080 · 24 fps · 2:14 · 10 Chapters · H.264</span>
+      </div>
+      <div class="video-wrap">
+        <video id="doc-video" controls preload="metadata" poster="./media/traders-drum-city-sky.jpg">
+          <source src="./bagong-daungan-showcase-web.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="chapters" id="chapter-btns"></div>
+    </section>
+
+    <!-- Interactive Tabs -->
+    <nav class="tabs" id="tabs">
+      <button class="btn active" data-tab="blueprint">1. Interactive Blueprint</button>
+      <button class="btn" data-tab="gallery">2. Render, CAD &amp; Data Gallery (20)</button>
+      <button class="btn" data-tab="coriolis">3. Spin-Gravity &amp; Coriolis Lab</button>
+      <button class="btn" data-tab="thermal">4. Power &amp; Thermal Explorer</button>
+      <button class="btn" data-tab="survival">5. Survival &amp; Radiation Lab</button>
+      <button class="btn" data-tab="fea">6. FEA Stress &amp; BOM</button>
+      <button class="btn" data-tab="matrix">7. F01–F33 Matrix</button>
+    </nav>
+
+    <!-- Tab 1: Blueprint -->
+    <section id="panel-blueprint" class="panel grid2">
+      <div class="card">
+        <div class="row" style="margin-bottom:10px;">
+          <div style="display:flex;gap:8px;">
+            <button class="btn active" id="bp-front">Front Pit &amp; 8 Drums</button>
+            <button class="btn" id="bp-axial">2.6 km Axial Cutaway</button>
+          </div>
+          <label class="small mono" style="display:flex;align-items:center;gap:6px;margin:0;">
+            <input type="checkbox" id="bp-anim" checked /> Live Motion
+          </label>
+        </div>
+        <div id="slice-bar" class="subcard hidden" style="margin-bottom:10px;display:flex;align-items:center;gap:12px;">
+          <span class="mono small" style="margin:0;">Slice Y:</span>
+          <input type="range" id="bp-slice" min="-1320" max="2600" value="1200" step="20" style="flex:1;" />
+          <span class="mono small cyan" id="bp-slice-val" style="margin:0;">Y = +1200 m</span>
+        </div>
+        <canvas id="bp-canvas" width="840" height="470" style="cursor:crosshair;"></canvas>
+        <p class="small">Click any numbered beacon on the blueprint to inspect its real engineering specs, story rationale, and matching Cycles OPTIX render.</p>
+      </div>
+      <aside class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:12px;">
+        <div>
+          <div class="row">
+            <span class="badge cyan" id="hs-badge">HOTSPOT 01 / 11</span>
+            <span class="mono small" id="hs-zone" style="margin:0;">OUTER LOCK</span>
+          </div>
+          <h2 id="hs-title" style="margin-top:10px;"></h2>
+          <p id="hs-why" class="small" style="font-size:13.5px;color:#cbd5e1;margin-top:6px;"></p>
+          <img id="hs-img" class="hs-img" src="./media/hr2-v02-f15-shipyards.jpg" alt="Render preview" />
+          <div id="hs-specs" style="margin-top:10px;"></div>
+        </div>
+        <div>
+          <p class="small mono" style="margin-bottom:6px;">Jump to Subsystem:</p>
+          <div id="hs-pills" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Tab 2: Gallery -->
+    <section id="panel-gallery" class="panel card hidden">
+      <p class="eyebrow">Real Blender Cycles OPTIX &amp; Cutaway Renders</p>
+      <h2 style="margin-bottom:14px;">Click any frame to zoom full-screen</h2>
+      <div class="gallery" id="gallery-grid"></div>
+    </section>
+
+    <!-- Tab 3: Coriolis -->
+    <section id="panel-coriolis" class="panel gridEven hidden">
+      <div class="card">
+        <div class="row" style="margin-bottom:10px;">
+          <h2>Live Dropped-Ball Coriolis Simulator</h2>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn active gbtn" data-g="1.0">1.0 g (k3/k5)</button>
+            <button class="btn gbtn" data-g="0.5">0.5 g (6 drums)</button>
+            <button class="btn gbtn" data-g="0.0">0.0 g (Harbour)</button>
+          </div>
+        </div>
+        <div class="subcard row" style="margin-bottom:10px;">
+          <label class="small mono" style="margin:0;display:flex;align-items:center;gap:8px;">
+            Drop Height <input type="range" id="cor-h" min="1" max="15" value="2" step="0.5" />
+            <span id="cor-h-val" class="cyan">2.0 m</span>
+          </label>
+          <button class="btn active" id="cor-drop">Drop Ball Again</button>
+        </div>
+        <canvas id="cor-canvas" width="680" height="360"></canvas>
+        <p class="small">Inside a spinning cylinder, a falling ball flies straight through space while the floor rotates underneath — appearing mysteriously deflected sideways to anyone standing inside.</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px;">
+        <h3>Rotating Drum Telemetry</h3>
+        <div id="cor-metrics" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;"></div>
+        <div class="subcard">
+          <h3 class="amber">Why Counter-Rotating Pairs?</h3>
+          <p class="small" style="color:#cbd5e1;">Pairing k3 (+2.93 rpm) with k5 (−2.93 rpm) and matching all six 0.5 g drums in opposing pairs zeroes out net angular momentum — so spinning up or steering the asteroid fights zero gyroscopic lock.</p>
+        </div>
+        <div class="subcard">
+          <h3 class="cyan">Campbell Whirl Safety</h3>
+          <p class="small" style="color:#cbd5e1;">Even with 1 of 11 magnetic bearing stations shut off for hot-swap maintenance, the rotor sits safely at 4.3× (1.0 g) and 6.3× (0.5 g) away from harmonic resonance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 4: Thermal -->
+    <section id="panel-thermal" class="panel gridEven hidden">
+      <div class="card">
+        <div class="row" style="margin-bottom:10px;">
+          <h2>3.0 GWe Power Balance (7 Operating Modes)</h2>
+          <label class="small mono" style="margin:0;display:flex;align-items:center;gap:6px;">
+            <input type="checkbox" id="pwr-stag" checked /> Stagger Ag [0, 8, 16 h]
+          </label>
+        </div>
+        <div id="pwr-modes" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;"></div>
+        <div id="pwr-bars"></div>
+        <div id="pwr-sum" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--border);"></div>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px;">
+        <h2>Radiator &amp; Cryo-Rock Margin</h2>
+        <div class="subcard">
+          <div class="row mono" style="font-size:12px;"><span>1,000 K Rim Plant (0.34 km²)</span><b class="amber">9,511.4 MWth</b></div>
+          <p class="small">27,974.6 W/m² flux · F_space = 0.561 (240k-ray trace)</p>
+        </div>
+        <div class="subcard">
+          <div class="row mono" style="font-size:12px;"><span>325 K Pit Vanes (50.0 km²)</span><b class="cyan">5,153.8 MWth</b></div>
+          <p class="small">103.1 W/m² flux · F_space = 0.197 (pit-shielded)</p>
+        </div>
+        <div class="subcard">
+          <div class="row mono" style="font-size:12px;"><span>Total Cap vs Peak Load</span><b class="green">14.67 / 10.06 GWth</b></div>
+          <p class="small">k3/k5 annular shroud adds 934.75 MWth (+315.4% margin)</p>
+        </div>
+        <canvas id="cryo-canvas" width="460" height="175"></canvas>
+        <p class="small">Steady permafrost rock sits at <b>125.35 K</b>; a full 30-day cooling outage nudges it only to <b>126.69 K</b> — 1,227.3 days away from 180 K ice sublimation.</p>
+      </div>
+    </section>
+
+    <!-- Tab 5: Survival & Radiation -->
+    <section id="panel-survival" class="panel gridEven hidden">
+      <div class="card">
+        <h2>Casualty Stress-Tester &amp; Harbour Lock ODE</h2>
+        <div id="cas-btns" style="display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px;"></div>
+        <div id="cas-detail" class="subcard" style="margin-bottom:14px;"></div>
+        <div class="row mono" style="font-size:12px;margin-bottom:6px;">
+          <span>F25 Harbour Lock Pumpdown (28.27M m³ → 100 F26 Spheres)</span>
+          <span class="green">7.08 h (limit 12.5 h)</span>
+        </div>
+        <canvas id="lock-canvas" width="640" height="180"></canvas>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px;">
+        <h2>1,000,000-History 3D Radiation MC</h2>
+        <p class="small">Exact ray-traced gamma/proton shielding across BM36 rock, dog-leg spoke bends, and 735 kt ice doors.</p>
+        <div id="rad-bars"></div>
+        <button class="btn" style="margin-top:6px;align-self:flex-start;" onclick="openLB('./media/plate-03-radiation-eclss-survival.jpg','1M-Ray 3D CSG Radiation MC & 150k-Person ECLSS')">Open Full-Res Radiation &amp; ECLSS Plate ↗</button>
+        <div class="subcard" style="margin-top:6px;">
+          <h3 class="cyan">150,000-Person Closed-Loop ECLSS</h3>
+          <div class="spec-row"><span>O2 consumed / day</span><span>104,610.64 kg</span></div>
+          <div class="spec-row"><span>CO2 scrubbed / day</span><span>139,656.08 kg</span></div>
+          <div class="spec-row"><span>Max C-H-O-N residual</span><span class="green">2.91e-11 kg/d</span></div>
+          <div class="spec-row"><span>LN2 passive buffer</span><span>500.3 years</span></div>
+          <div class="spec-row"><span>Worst F20 shelter walk</span><span>217.97 m (2.79 min)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 6: FEA & BOM -->
+    <section id="panel-fea" class="panel gridEven hidden">
+      <div class="card">
+        <h2>CalculiX 2.23 FEA Peak Stresses vs Limits</h2>
+        <p class="small" style="margin-bottom:12px;">Solved in 3D C3D20 / CAX8 solid &amp; axisymmetric meshes with NLGEOM buckling and 0.1 MPa rubble voids.</p>
+        <div class="subcard" style="margin-bottom:12px;border-color:rgba(245,158,11,0.5);">
+          <div class="mono small amber" style="margin-bottom:4px;">FAILURE-DRIVEN ITERATION PROOF · F13 ENDCAP</div>
+          <div style="font-size:13px;color:#e2e8f0;"><b>G1_150 negative control</b> caught knuckle buckling (688.9 MPa, λ₁ = 1.89) → redesigned to stiffened <b>G3_400 + 4 rings</b> (191.0 MPa, <b class="green">λ₁ = 34.39</b>).</div>
+        </div>
+        <div id="fea-bars"></div>
+        <button class="btn" style="margin-top:10px;" onclick="openLB('./media/plate-02-calculix-fea-suite.jpg','CalculiX 2.23 3D FEA Scorecard (13/13 Decks)')">Open Full-Res FEA Scorecard Plate ↗</button>
+      </div>
+      <div class="card">
+        <h2>FreeCAD v4 Bill of Materials (215.22 Mt)</h2>
+        <p class="small" style="margin-bottom:12px;">73 OCCT solids across 11 engineering tiers · 0 / 207 clashes · 4.59% spoil rock utilization.</p>
+        <div id="bom-bars"></div>
+        <button class="btn" style="margin-top:10px;" onclick="openLB('./media/plate-01-bom-mass-budget.jpg','FreeCAD v4 Exact OpenCASCADE BOM (215.22 Mt)')">Open Full-Res BOM &amp; Spoil Plate ↗</button>
+      </div>
+    </section>
+
+    <!-- Tab 7: Matrix -->
+    <section id="panel-matrix" class="panel card hidden">
+      <div class="row" style="margin-bottom:12px;">
+        <h2>Closure Matrix (F01–F33)</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <input type="text" id="mx-q" placeholder="Search findings, metrics, FEA..." />
+          <select id="mx-f">
+            <option value="all">All Domains</option>
+            <option value="Power">Power &amp; Thermal</option>
+            <option value="Structural">Structural &amp; FEA</option>
+            <option value="ECLSS">Life Support &amp; Food</option>
+            <option value="Safety">Safety &amp; Radiation</option>
+            <option value="Ops">Operations &amp; Economy</option>
+          </select>
+        </div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>ID</th><th>Domain</th><th>Engineering Topic</th><th>Verified Metric</th><th>Status</th></tr></thead>
+          <tbody id="mx-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="card" style="text-align:center;font-size:12px;color:var(--muted);">
+      <b style="color:var(--fg);">Bagong Daungan Open Engineering Study</b> · Asteroid (39282) 2001 BM36 · Built for <b>Planetary Command</b> / <b>The Counter</b><br/>
+      <span class="amber">Status:</span> Computational &amp; CAD closure complete (<code>F01–F33</code>). Physical qualification (<code>#617</code>) remains <b>OPEN</b> pending real-world regolith, cryo-grout, bellows &amp; Vectran testing.<br/>
+      <div style="margin-top:8px;">
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study" style="color:var(--accent);" target="_blank" rel="noopener">GitHub Repo &amp; Solvers</a> ·
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/blob/main/LICENSE" style="color:var(--accent);" target="_blank" rel="noopener">MIT / CC-BY-4.0 License</a> ·
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/blob/main/CITATION.cff" style="color:var(--accent);" target="_blank" rel="noopener">CITATION.cff</a> ·
+        <a href="https://github.com/OneStack-Data/bagong-daungan-engineering-study/releases/tag/v1.0-closure-2026-12-17" style="color:var(--accent);" target="_blank" rel="noopener">Release v1.0-closure-2026-12-17</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lb" class="lightbox hidden">
+    <button class="close-lb" id="lb-close" aria-label="Close">×</button>
+    <div class="lightbox-inner">
+      <img id="lb-img" src="" alt="" />
+      <p id="lb-cap"></p>
+    </div>
+  </div>
+
+  <script>
+    const CHAPTERS = [
+      ["Intro", 0.0],
+      ["Ch. 01 · BM36 & Radiators", 4.5],
+      ["Ch. 02A · FreeCAD v4", 16.5],
+      ["Ch. 02B · 215 Mt BOM", 23.5],
+      ["Ch. 03 · Ice Lock & Harbour", 30.5],
+      ["Ch. 04A · 8 Drums", 45.0],
+      ["Ch. 04B · CalculiX FEA", 53.75],
+      ["Ch. 05 · Rotating Seal", 61.0],
+      ["Ch. 06 · Cryo-Rock Liner", 77.0],
+      ["Ch. 07 · 1M-Ray Rad & ECLSS", 89.5],
+      ["Ch. 08 · 4-Tier Farms", 98.0],
+      ["Ch. 09 · All City Drums", 111.0],
+      ["Scorecard", 128.5],
+    ];
+    const vid = document.getElementById('doc-video');
+    document.getElementById('chapter-btns').innerHTML = CHAPTERS.map(([lbl, t]) =>
+      `<button class="btn" data-t="${t}">${lbl} <span class="mono cyan">${t.toFixed(0)}s</span></button>`
+    ).join('');
+    document.querySelectorAll('#chapter-btns button').forEach(b => b.addEventListener('click', () => {
+      vid.currentTime = Number(b.dataset.t);
+      vid.play().catch(() => {});
+    }));
+
+    // Lightbox
+    const lb = document.getElementById('lb');
+    function openLB(src, cap) {
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lb-cap').textContent = cap;
+      lb.classList.remove('hidden');
+    }
+    document.getElementById('lb-close').onclick = () => lb.classList.add('hidden');
+    lb.onclick = e => { if (e.target === lb) lb.classList.add('hidden'); };
+
+    // Tabs
+    let activeTab = 'blueprint';
+    document.querySelectorAll('#tabs button').forEach(btn => btn.addEventListener('click', () => {
+      activeTab = btn.dataset.tab;
+      document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== `panel-${activeTab}`));
+      if (activeTab === 'thermal') drawCryo();
+      if (activeTab === 'survival') drawLock();
+    }));
+
+    // Gallery (12 real Cycles/cutaway renders)
+    const GALLERY = [
+      ["./media/hr2-v01-bm36.jpg", "BM36 Asteroid Exterior (Cycles OPTIX)", "Tri-axial [9.5, 11, 8] km carbonaceous asteroid with 5 stepped mining benches, 50 km² pit vanes, glowing 1,000 K rim array, and cyan F15 mouth beacon."],
+      ["./media/hr2-v02-f15-shipyards.jpg", "F15 Arch Gate & 3× L625 Shipyards", "Verbatim OCCT 50 m crowned cellular arch (89.4 MPa VM, λ1=143.6) overlooking three twin-vault drydocks."],
+      ["./media/hr2-v03-ice-doors-vectran.jpg", "735 kt Ice Doors & 24 mm Vectran Bore", "Twin 10 m-thick ice doors parted 136 m open into the 2.6 km bore lined in seamed Vectran LCP (SF = 4.55×)."],
+      ["./media/hr2-v04-mazu-sanctuary.jpg", "Minnan Mazu Sanctuary & Pier", "Curved swallowtail lacquer roofs, carved stone forecourt lanterns, bronze cauldron, and gimballed prayer halls hovering in the bore."],
+      ["./media/hr2-v05-prayer-halls.jpg", "Twin Gimballed Prayer Halls (L215)", "Motorized azimuth/elevation gimbals tracking Earth from zero-g with cyan tracking beacon collars and cylindrical trunnion bearings."],
+      ["./media/hr2-v06-rim-heat-plant.jpg", "1,000 K Rim Heat Plant (Bench 3)", "Twelve incandescent 100×70 m vanes radiating 9,511.4 MWth into deep space at 27,974.6 W/m²."],
+      ["./media/hr2-v08-promenade.jpg", "Central Zero-G Dockside Promenade", "Linked Daungan shop modules capped by local corrugated canopies under the amber gantry crane, aligned straight to the Mazu pailou."],
+      ["./media/blr3-v10-8drums.jpg", "Whole-Station 8-Drum Ring Overview", "Four counter-rotating pairs cancelling net gyroscopic torque across 1.10 billion m³ of pressurized habitat volume."],
+      ["./media/blr3-v14-tier11-rock.jpg", "Tier 11 Street-to-Cryo-Rock Cutaway", "From living street down through cellar box-ring girders, aerogel insulation, 2.2 m RC liner, and 26 m frozen grout."],
+      ["./media/hc-v01-rotary-seal.jpg", "hub-crossing-r1 & PHYS-11 Seal", "Zero-g approach hall crossing the 24-convolution bellows seal and retractable pilot into a spinning 28 m hub room."],
+      ["./media/k3-v01-traders.jpg", "k3 Traders' Arcade (1.0 g)", "Bustling Filipino-Southeast Asian commercial arcade drum spinning at +2.93 rpm for 25k normal / 50k surge residents."],
+      ["./media/k5-v01-sanctuary.jpg", "k5 Sanctuary Promenade (1.0 g)", "Nazarene church and twin mosques counter-rotating at −2.93 rpm beside 200k-seat distributed F20 refuge cores."],
+      ["./media/traders-drum-city-sky.jpg", "k3 Traders Drum — Full 2 km Axial Sky", "All 360 degrees of terracotta roofs, lit windows, green parks, and axial sun-line curving overhead inside the 1.0 g drum."],
+      ["./media/farm-drum-4tier-axial.jpg", "k2 4-Tier Concentric Vertical Farm Drum", "Stacked concentric decks from 0.50 g (R=112 m) down to 0.37 g (R=82 m) yielding 9.75 km² of crop area across k2 & k6."],
+      ["./media/farm-rice-paddy-bamboo.jpg", "k2 Tier 0 — Flooded Rice Paddies & Bamboo", "Electric cart crossing Tier 0 aquaculture, capiz ponds, and flanged-trough bamboo bays under staggered grow lighting."],
+      ["./media/freecad-v4-studio-cutaways.jpg", "FreeCAD v4 3D Studio Cutaway Sheet (8 Views)", "Master 11-tier assembly, k0 drum, exploded F13 rotating hub seal, BMP-1 bearing, Harbour/F26, 4-tier farm, fusion cavern & 1:1 townhouse."],
+      ["./media/freecad-v4-blueprints.jpg", "OpenCASCADE B-Rep Engineering Blueprints", "Exact cross-sections BP-01..BP-07: counter-rotating ring, 0.20 m magnetic air gaps, dog-leg radiation baffles & strata."],
+      ["./media/plate-01-bom-mass-budget.jpg", "Data Plate 01 — 215.22 Mt BOM & Spoil Balance", "Exact OCCT solid volumes and masses across 8 materials. Liners use only 4.59% of 1.41B m³ mined asteroid spoil."],
+      ["./media/plate-02-calculix-fea-suite.jpg", "Data Plate 02 — CalculiX 2.23 3D FEA Suite", "13/13 decks including G1_150 negative-control buckling (λ1=1.89) redesigned to stiffened G3_400 (λ1=34.39)."],
+      ["./media/plate-03-radiation-eclss-survival.jpg", "Data Plate 03 — 1M-Ray MC & ECLSS Survival", "3D CSG Monte Carlo radiation vs ALARA limits, 3.0 GWe power, 14.67 GWth heat rejection, 99.29% water & 80× F20 refuges."],
+    ];
+    document.getElementById('gallery-grid').innerHTML = GALLERY.map(([src, t, d]) =>
+      `<div class="gal-card" data-src="${src}" data-cap="${t} — ${d}"><img src="${src}" alt="${t}" loading="lazy" /><div class="cap"><b>${t}</b><span>${d}</span></div></div>`
+    ).join('');
+    document.querySelectorAll('.gal-card').forEach(c => c.addEventListener('click', () => openLB(c.dataset.src, c.dataset.cap)));
+
+    // Blueprint + Hotspots
+    const HOTSPOTS = [
+      { id: 1, mode: 'front', x: 0.50, y: 0.50, zone: 'OUTER LOCK', img: './media/hr2-v02-f15-shipyards.jpg', title: 'F15 Crowned Cellular Arch & 735 kt Ice Doors', why: 'A flat 300 m blast door across vacuum would bend like tin. A crowned 50 m-rise cellular arch throws pressure radially into solid rock, backed by twin 10 m water-ice doors doubling as cosmic-ray shielding.', specs: [['Outer Arch Stress', '89.36 MPa VM (λ1 = 143.6)'], ['Ice Door Mass', '735,000 t (twin 367.5 kt)'], ['Drive Power', '0.181 MW (15 min)'], ['Parted Gap', '136 m clear']] },
+      { id: 2, mode: 'front', x: 0.72, y: 0.25, zone: 'THERMAL', img: './media/hr2-v06-rim-heat-plant.jpg', title: '1,000 K Rim Heat Plant (0.34 km²)', why: 'In vacuum there is zero air convection — waste heat leaves only as infrared glow proportional to T⁴. Glowing 0.34 km² at 1,000 K rejects more heat than 50 km² at 325 K!', specs: [['Heat Rejected', '9,511.4 MWth'], ['Radiant Flux', '27,974.6 W/m²'], ['Space View Factor', '0.561 (240k-ray)'], ['Bunker Embed', '80 m on Bench 3']] },
+      { id: 3, mode: 'front', x: 0.33, y: 0.39, zone: 'THERMAL', img: './media/hr2-v01-bm36.jpg', title: '50.0 km² Pit-Floor Cool Radiator Vanes', why: 'Living quarters and farms operate near room temperature, needing an enormous louver array recessed inside the shaded asteroid pit to dump 5.15 GWth safely away from micrometeoroids.', specs: [['Vane Area', '50.0 km² recessed'], ['Heat Rejected', '5,153.8 MWth'], ['Space View Factor', '0.197'], ['Loop Temp', '325 K habitat']] },
+      { id: 4, mode: 'front', x: 0.50, y: 0.78, zone: 'INDUSTRY', img: './media/hr2-v02-f15-shipyards.jpg', title: '3× L625 Twin-Vault Shipyard Bays', why: 'Three cavernous twin-vault drydocks sit directly on the pit floor with 200 m-tall central tie walls anchoring the 24 mm Vectran harbour liner membrane.', specs: [['L625 Tie-Wall VM', '7.86 MPa (4.81 mm)'], ['Clear Vault Span', '244 × 388 m'], ['Doors', 'Westmost half-closed'], ['F26 Drops', 'Copper headers']] },
+      { id: 5, mode: 'front', x: 0.65, y: 0.35, zone: 'HABITAT 1g', img: './media/k3-v01-traders.jpg', title: 'k3 Traders’ & k5 Sanctuary 1.0 g Drums', why: 'Children and families live in full Earth gravity inside k3 (+2.93 rpm) and k5 (−2.93 rpm). Counter-rotation cancels gyroscopic torque completely.', specs: [['Spin & Gravity', '±2.93 rpm · 1.0 g'], ['Population', '25k each / 50k surge'], ['Annual Rad Dose', '0.000 mSv/yr'], ['Audited Area', '24.76 / 24.95 m²/p']] },
+      { id: 6, mode: 'front', x: 0.28, y: 0.50, zone: 'HABITAT 0.5g', img: './media/blr3-v10-8drums.jpg', title: 'Six 0.5 g Drums (k0, k1, k2, k4, k6, k7)', why: 'Vertical farming, logistics, crew berths, and heavy shipworks thrive in half-gravity (±2.00 rpm) — lighter lifting, lower hull stress, and gentler bearing loads.', specs: [['Spin & Gravity', '±2.00 rpm · 0.5 g'], ['Farm Canopy', '9.75 km² (k2 & k6)'], ['Campbell Ratio', '6.3× whirl margin'], ['Total Volume', '1.10 billion m³']] },
+      { id: 7, mode: 'axial', x: 0.22, y: 0.50, zone: 'HARBOUR BORE', img: './media/hr2-v03-ice-doors-vectran.jpg', title: '24 mm Seamed Vectran Membrane Liner', why: 'High-tensile woven Vectran LCP holds the full 101.3 kPa harbour atmosphere across a 300 m-wide rubble-rock cavern at a 4.55× safety factor.', specs: [['Hoop Tension', '15.20 MN/m'], ['Seamed Stress', '703.7 / 3,200 MPa'], ['Safety Factor', '4.55×'], ['CAD Mass', '79,707 t']] },
+      { id: 8, mode: 'axial', x: 0.48, y: 0.66, zone: 'CULTURE', img: './media/hr2-v04-mazu-sanctuary.jpg', title: 'Minnan Mazu Sanctuary & >1 km Pier', why: 'Anchored flush to the bore ribs, a sweeping curved swallowtail Mazu sanctuary greets arriving crews beside the 90 m Walang Angkla hull and dockside shops.', specs: [['Pier Deck', 'Z = −104.0 m flush'], ['Shrine Style', 'Minnan swallowtail'], ['Linked Assets', '8 shops · 12 trans · 44 props'], ['Zero-G Fleet', '10 anchored craft']] },
+      { id: 9, mode: 'axial', x: 0.65, y: 0.36, zone: 'CULTURE', img: './media/hr2-v05-prayer-halls.jpg', title: 'Twin Gimballed Prayer Halls (L215)', why: 'Motorized dual azimuth/elevation gimbal rings keep worshippers oriented smoothly toward Earth even as the asteroid tumbles and orbits.', specs: [['Mounting', '4-arm bore trusses'], ['Bearings', 'Cylindrical trunnions'], ['Umbilical', 'Pier deck Z=−104 m'], ['Beacons', 'Cyan 0°→90° collars']] },
+      { id: 10, mode: 'axial', x: 0.84, y: 0.50, zone: 'ROTARY SEAL', img: './media/hc-v01-rotary-seal.jpg', title: 'hub-crossing-r1 & PHYS-11 Seal', why: 'People and trains step from zero-g rock straight into a 2.93 rpm drum without losing air. A 24-conv bellows flexes with motion, and an inflated parking seal enables 14 h hot-swaps.', specs: [['Bellows Stress', '416.8 MPa (λ1 = 8.995)'], ['J1–J3 Clear', '3.50 m aft park'], ['Parking Seal SF', '400.0× @ 0.35 MPa'], ['Guard Close', '26.5 s faulted']] },
+      { id: 11, mode: 'axial', x: 0.78, y: 0.80, zone: 'CRYOGENIC', img: './media/blr3-v14-tier11-rock.jpg', title: 'F11 Cryo-Grout Liner & F26 Air Spheres', why: 'Freezing wet grout 26 m deep turns loose 0.1 MPa rubble into bedrock beneath a 2.2 m RC liner; 100 steel spheres bank harbour air during lock pumpdown.', specs: [['Liner (0.1 MPa)', '9.60 MPa / 30.6 mm'], ['Rock Steady', '125.35 K'], ['F26 Farm', '100 × R=20 m @ 1 MPa'], ['Pumpdown', '7.08 h (Mach 0.311)']] },
+    ];
+    let bpMode = 'front', selectedHs = 1, bpTime = 0;
+    function selectHs(id) {
+      selectedHs = id;
+      const h = HOTSPOTS.find(x => x.id === id) || HOTSPOTS[0];
+      if (h.mode !== bpMode) setBpMode(h.mode, false);
+      document.getElementById('hs-badge').textContent = `HOTSPOT ${String(h.id).padStart(2, '0')} / 11`;
+      document.getElementById('hs-zone').textContent = h.zone;
+      document.getElementById('hs-title').textContent = h.title;
+      document.getElementById('hs-why').textContent = h.why;
+      const hi = document.getElementById('hs-img');
+      hi.src = h.img; hi.onclick = () => openLB(h.img, h.title);
+      document.getElementById('hs-specs').innerHTML = h.specs.map(([k, v]) => `<div class="spec-row"><span>${k}</span><b>${v}</b></div>`).join('');
+      document.querySelectorAll('.hsp').forEach(p => p.classList.toggle('active', Number(p.dataset.id) === id));
+    }
+    function setBpMode(m, pick = true) {
+      bpMode = m;
+      document.getElementById('bp-front').classList.toggle('active', m === 'front');
+      document.getElementById('bp-axial').classList.toggle('active', m === 'axial');
+      document.getElementById('slice-bar').classList.toggle('hidden', m !== 'axial');
+      if (pick) selectHs(HOTSPOTS.find(h => h.mode === m).id);
+    }
+    document.getElementById('bp-front').onclick = () => setBpMode('front');
+    document.getElementById('bp-axial').onclick = () => setBpMode('axial');
+    document.getElementById('bp-slice').oninput = e => { const v = +e.target.value; document.getElementById('bp-slice-val').textContent = `Y = ${v >= 0 ? '+' : ''}${v} m`; };
+    document.getElementById('hs-pills').innerHTML = HOTSPOTS.map(h => `<button class="btn hsp" style="padding:4px 9px;font-family:var(--mono);" data-id="${h.id}">${String(h.id).padStart(2, '0')}</button>`).join('');
+    document.querySelectorAll('.hsp').forEach(p => p.onclick = () => selectHs(+p.dataset.id));
+
+    const bpC = document.getElementById('bp-canvas'), bpX = bpC.getContext('2d');
+    bpC.onclick = e => {
+      const r = bpC.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width, ny = (e.clientY - r.top) / r.height;
+      let best = null, bd = 0.08;
+      HOTSPOTS.filter(h => h.mode === bpMode).forEach(h => { const d = Math.hypot(h.x - nx, h.y - ny); if (d < bd) { bd = d; best = h; } });
+      if (best) selectHs(best.id);
+    };
+    function drawBP() {
+      const w = bpC.width, h = bpC.height;
+      bpX.clearRect(0, 0, w, h); bpX.fillStyle = '#0c1420'; bpX.fillRect(0, 0, w, h);
+      bpX.strokeStyle = 'rgba(148,163,184,0.06)';
+      for (let x = 0; x < w; x += 40) { bpX.beginPath(); bpX.moveTo(x, 0); bpX.lineTo(x, h); bpX.stroke(); }
+      for (let y = 0; y < h; y += 40) { bpX.beginPath(); bpX.moveTo(0, y); bpX.lineTo(w, y); bpX.stroke(); }
+      if (bpMode === 'front') {
+        const cx = w * 0.5, cy = h * 0.5;
+        bpX.beginPath();
+        for (let i = 0; i <= 96; i++) {
+          const a = i / 96 * Math.PI * 2, r = 215 + 14 * Math.sin(3 * a + 0.5) + 8 * Math.cos(7 * a);
+          i ? bpX.lineTo(cx + r * 1.18 * Math.cos(a), cy + r * 0.94 * Math.sin(a)) : bpX.moveTo(cx + r * 1.18 * Math.cos(a), cy + r * 0.94 * Math.sin(a));
+        }
+        bpX.closePath(); bpX.fillStyle = '#182230'; bpX.fill(); bpX.strokeStyle = '#64748b'; bpX.lineWidth = 2; bpX.stroke();
+        [190, 174, 158, 142].forEach(r => { bpX.beginPath(); bpX.arc(cx, cy, r, 0, Math.PI * 2); bpX.strokeStyle = 'rgba(148,163,184,0.22)'; bpX.stroke(); });
+        bpX.strokeStyle = 'rgba(56,189,248,0.4)';
+        for (let i = 0; i < 36; i++) {
+          const a = i / 36 * Math.PI * 2;
+          if (Math.sin(a) > 0.62 && Math.abs(Math.cos(a)) < 0.55) continue;
+          bpX.beginPath(); bpX.moveTo(cx + 112 * Math.cos(a), cy + 112 * Math.sin(a)); bpX.lineTo(cx + 136 * Math.cos(a), cy + 136 * Math.sin(a)); bpX.stroke();
+        }
+        bpX.save(); bpX.translate(cx + 150, cy - 115); bpX.rotate(0.65);
+        for (let k = -2; k <= 2; k++) { bpX.fillStyle = '#f97316'; bpX.fillRect(k * 12 - 3, -12, 6, 24); }
+        bpX.restore();
+        [-70, 0, 70].forEach(sx => {
+          bpX.fillStyle = '#0f172a'; bpX.strokeStyle = '#f59e0b'; bpX.lineWidth = 2;
+          bpX.fillRect(cx + sx - 20, cy + 124, 40, 22); bpX.strokeRect(cx + sx - 20, cy + 124, 40, 22);
+          bpX.beginPath(); bpX.moveTo(cx + sx, cy + 124); bpX.lineTo(cx + sx, cy + 146); bpX.stroke();
+        });
+        [['k0',90,-1,0],['k1',45,1,0],['k2',0,-1,0],['k3',-45,1,1],['k4',-90,-1,0],['k5',-135,-1,1],['k6',180,1,0],['k7',135,-1,0]].forEach(([nm,deg,dir,fam]) => {
+          const rad = deg * Math.PI / 180, dx = cx + 82 * Math.cos(rad), dy = cy + 82 * Math.sin(rad);
+          bpX.save(); bpX.translate(dx, dy); bpX.rotate(bpTime * dir * (fam ? 2.93 : 2.00) * 0.65);
+          bpX.beginPath(); bpX.arc(0, 0, fam ? 23 : 20, 0, Math.PI * 2);
+          bpX.fillStyle = fam ? 'rgba(56,189,248,0.22)' : 'rgba(148,163,184,0.16)'; bpX.fill();
+          bpX.strokeStyle = fam ? '#38bdf8' : '#94a3b8'; bpX.lineWidth = fam ? 2.5 : 1.6; bpX.stroke();
+          for (let s = 0; s < 4; s++) { const a = s * Math.PI / 2; bpX.beginPath(); bpX.moveTo(0, 0); bpX.lineTo(Math.cos(a) * 16, Math.sin(a) * 16); bpX.stroke(); }
+          bpX.restore();
+          bpX.fillStyle = '#f1f5f9'; bpX.font = 'bold 12px monospace'; bpX.textAlign = 'center'; bpX.fillText(nm, dx, dy + (fam ? 36 : 33));
+        });
+        bpX.beginPath(); bpX.arc(cx, cy, 26, 0, Math.PI * 2); bpX.fillStyle = '#0c4a6e'; bpX.fill(); bpX.strokeStyle = '#f59e0b'; bpX.lineWidth = 3; bpX.stroke();
+        bpX.fillStyle = '#94a3b8'; bpX.font = '12px monospace'; bpX.textAlign = 'left'; bpX.fillText('FRONT PIT VIEW · [9.5, 11, 8] km BM36 · COUNTER-ROTATING PAIRS', 18, 24);
+      } else {
+        const y0 = 110, y1 = h - 75, mid = (y0 + y1) / 2, xM = 110, xH = w - 120;
+        const slX = xM + ((+document.getElementById('bp-slice').value + 1320) / 3920) * (xH - xM);
+        bpX.fillStyle = '#1b2430'; bpX.fillRect(xM + 20, 48, w - xM - 40, h - 96);
+        bpX.fillStyle = '#0d131c'; bpX.fillRect(xM + 55, y0, xH - xM - 55, y1 - y0);
+        bpX.strokeStyle = '#f59e0b'; bpX.lineWidth = 3; bpX.strokeRect(xM + 55, y0, xH - xM - 55, y1 - y0);
+        bpX.beginPath(); bpX.arc(xM + 55, mid, (y1 - y0) / 2, Math.PI * 0.5, Math.PI * 1.5); bpX.strokeStyle = '#38bdf8'; bpX.lineWidth = 5; bpX.stroke();
+        const gap = 28 + 18 * Math.abs(Math.sin(bpTime * 0.45));
+        bpX.fillStyle = '#7dd3fc'; bpX.fillRect(xM + 115, y0 + 2, 16, mid - y0 - gap); bpX.fillRect(xM + 115, mid + gap, 16, y1 - mid - gap);
+        bpX.fillStyle = '#64748b'; bpX.fillRect(xM + 145, mid + 66, xH - xM - 150, 14);
+        bpX.fillStyle = '#dc2626'; bpX.fillRect(xM + 250, mid + 38, 66, 28);
+        bpX.strokeStyle = '#f59e0b'; bpX.lineWidth = 2; bpX.beginPath(); bpX.moveTo(xM + 238, mid + 38); bpX.quadraticCurveTo(xM + 283, mid + 18, xM + 328, mid + 38); bpX.stroke();
+        [xM + 405, xM + 485].forEach((gx, idx) => {
+          bpX.save(); bpX.translate(gx, mid - 26); bpX.strokeStyle = '#38bdf8'; bpX.lineWidth = 2;
+          bpX.beginPath(); bpX.arc(0, 0, 28, 0, Math.PI * 2); bpX.stroke();
+          bpX.rotate(bpTime * (idx ? -0.45 : 0.55)); bpX.strokeStyle = '#f59e0b';
+          bpX.beginPath(); bpX.ellipse(0, 0, 22, 10, 0, 0, Math.PI * 2); bpX.stroke();
+          bpX.fillStyle = '#14b8a6'; bpX.beginPath(); bpX.arc(0, 0, 9, 0, Math.PI * 2); bpX.fill(); bpX.restore();
+        });
+        bpX.fillStyle = '#475569'; bpX.fillRect(xH - 10, y0 - 8, 22, y1 - y0 + 16);
+        bpX.fillStyle = '#38bdf8'; bpX.fillRect(xH - 24, mid - 34, 14, 68);
+        for (let i = 0; i < 6; i++) { bpX.beginPath(); bpX.arc(xH - 160 + i * 24, h - 72, 9, 0, Math.PI * 2); bpX.fillStyle = '#38bdf8'; bpX.fill(); }
+        bpX.setLineDash([6, 4]); bpX.strokeStyle = '#fbbf24'; bpX.lineWidth = 1.5; bpX.beginPath(); bpX.moveTo(slX, 40); bpX.lineTo(slX, h - 30); bpX.stroke(); bpX.setLineDash([]);
+        bpX.fillStyle = '#94a3b8'; bpX.font = '12px monospace'; bpX.textAlign = 'left'; bpX.fillText('AXIAL CUTAWAY · Y = −1,320 m (PIT) → +2,600 m (HUB-CROSSING-R1)', 18, 24);
+      }
+      HOTSPOTS.filter(hs => hs.mode === bpMode).forEach(hs => {
+        const px = hs.x * w, py = hs.y * h, on = hs.id === selectedHs;
+        if (on) { bpX.beginPath(); bpX.arc(px, py, 16 + 3 * Math.sin(bpTime * 4), 0, Math.PI * 2); bpX.strokeStyle = '#f59e0b'; bpX.lineWidth = 2; bpX.stroke(); }
+        bpX.beginPath(); bpX.arc(px, py, 12, 0, Math.PI * 2); bpX.fillStyle = on ? '#f59e0b' : '#111a28'; bpX.fill();
+        bpX.strokeStyle = on ? '#0c1420' : '#38bdf8'; bpX.lineWidth = 2; bpX.stroke();
+        bpX.fillStyle = on ? '#0f172a' : '#f1f5f9'; bpX.font = 'bold 12px monospace'; bpX.textAlign = 'center'; bpX.textBaseline = 'middle'; bpX.fillText(String(hs.id), px, py + 0.5);
+      });
+      bpX.textBaseline = 'alphabetic';
+    }
+
+    // Coriolis
+    let corG = 1.0, corT = 0;
+    const corC = document.getElementById('cor-canvas'), corX = corC.getContext('2d');
+    function setG(g) {
+      corG = g; corT = 0;
+      document.querySelectorAll('.gbtn').forEach(b => b.classList.toggle('active', +b.dataset.g === g));
+      const rpm = g === 1 ? 2.93 : g === 0.5 ? 2.00 : 0, w = rpm * Math.PI / 30, h = +document.getElementById('cor-h').value;
+      const tf = g > 0 ? Math.sqrt(2 * h / (g * 9.81)) : 0, drift = g > 0 ? (2/3) * w * g * 9.81 * Math.pow(tf, 3) : 0;
+      document.getElementById('cor-metrics').innerHTML = [
+        ['Gravity', `${g.toFixed(1)} g`], ['Spin Rate', `${rpm.toFixed(2)} rpm`], ['Rim Speed', `${(w * 104).toFixed(1)} m/s`],
+        ['Coriolis Drift', g > 0 ? `${(drift * 100).toFixed(1)} cm` : '0 g Float'], ['Fall Time', g > 0 ? `${tf.toFixed(2)} s` : '∞'], ['Campbell', g === 1 ? '4.3×' : g === 0.5 ? '6.3×' : 'N/A'],
+      ].map(([k, v]) => `<div class="subcard"><div class="small" style="margin:0;">${k}</div><b class="mono" style="font-size:15px;">${v}</b></div>`).join('');
+    }
+    document.querySelectorAll('.gbtn').forEach(b => b.onclick = () => setG(+b.dataset.g));
+    document.getElementById('cor-h').oninput = e => { document.getElementById('cor-h-val').textContent = `${(+e.target.value).toFixed(1)} m`; setG(corG); };
+    document.getElementById('cor-drop').onclick = () => { corT = 0; };
+    function drawCor(dt) {
+      const w = corC.width, h = corC.height, dh = +document.getElementById('cor-h').value;
+      const om = (corG === 1 ? 2.93 : corG === 0.5 ? 2.00 : 0) * Math.PI / 30, tM = corG > 0 ? Math.sqrt(2 * dh / (corG * 9.81)) : 2.5;
+      corT = Math.min(tM, corT + dt);
+      corX.clearRect(0, 0, w, h); corX.fillStyle = '#0c1420'; corX.fillRect(0, 0, w, h);
+      const lx = w * 0.30, ly = h * 0.84, yt = 58, pxH = ly - yt;
+      corX.strokeStyle = '#64748b'; corX.lineWidth = 2; corX.beginPath(); corX.moveTo(40, ly); corX.lineTo(w * 0.54, ly); corX.stroke();
+      corX.setLineDash([4, 4]); corX.strokeStyle = '#334155'; corX.beginPath(); corX.moveTo(lx, yt); corX.lineTo(lx, ly); corX.stroke(); corX.setLineDash([]);
+      corX.strokeStyle = '#f59e0b'; corX.lineWidth = 3; corX.beginPath();
+      for (let i = 0; i <= 40; i++) {
+        const t = i / 40 * corT, z = corG > 0 ? 0.5 * corG * 9.81 * t * t : 0, xo = corG > 0 ? (2/3) * om * corG * 9.81 * t * t * t : 0;
+        i ? corX.lineTo(lx - xo * 55, yt + z / dh * pxH) : corX.moveTo(lx - xo * 55, yt + z / dh * pxH);
+      }
+      corX.stroke();
+      const zn = corG > 0 ? 0.5 * corG * 9.81 * corT * corT : 0, xn = corG > 0 ? (2/3) * om * corG * 9.81 * Math.pow(corT, 3) : 0;
+      corX.beginPath(); corX.arc(lx - xn * 55, yt + zn / dh * pxH, 8, 0, Math.PI * 2); corX.fillStyle = '#f59e0b'; corX.fill();
+      corX.save(); corX.translate(w * 0.76, h * 0.50);
+      corX.strokeStyle = '#38bdf8'; corX.lineWidth = 2; corX.beginPath(); corX.arc(0, 0, 114, 0, Math.PI * 2); corX.stroke();
+      const a = om * corT * 2.5 + Math.PI / 2; corX.beginPath(); corX.arc(Math.cos(a) * 114, Math.sin(a) * 114, 5, 0, Math.PI * 2); corX.fillStyle = '#38bdf8'; corX.fill();
+      const pr = corT / Math.max(0.1, tM), bx = -20 + pr * 48, by = 52 + pr * 54;
+      corX.setLineDash([4, 4]); corX.strokeStyle = '#f59e0b'; corX.beginPath(); corX.moveTo(-20, 52); corX.lineTo(bx, by); corX.stroke(); corX.setLineDash([]);
+      corX.beginPath(); corX.arc(bx, by, 7, 0, Math.PI * 2); corX.fillStyle = '#f59e0b'; corX.fill(); corX.restore();
+      corX.fillStyle = '#f1f5f9'; corX.font = 'bold 12px monospace'; corX.textAlign = 'left';
+      corX.fillText('INSIDE DRUM (CORIOLIS, 55× X-ZOOM)', 22, 28); corX.fillText('FROM SPACE (STRAIGHT LINE)', w * 0.59, 28);
+    }
+
+    // Power
+    const MODES = {
+      Normal: { cap: 3000, city: 385, ag: 1075, eclss: 265, amb: 88, lock: 110, industry: 540, aux: 157 },
+      Docking_Lock: { cap: 3000, city: 380, ag: 1075, eclss: 265, amb: 88, lock: 445, industry: 210, aux: 165 },
+      Peak_Industrial: { cap: 3000, city: 385, ag: 1075, eclss: 265, amb: 88, lock: 110, industry: 780, aux: 172 },
+      Refuel: { cap: 2500, city: 370, ag: 1075, eclss: 260, amb: 88, lock: 220, industry: 310, aux: 145 },
+      Spin_Up: { cap: 3000, city: 320, ag: 1075, eclss: 240, amb: 610, lock: 65, industry: 180, aux: 160 },
+      Single_Fault: { cap: 2500, city: 355, ag: 1075, eclss: 260, amb: 88, lock: 220, industry: 280, aux: 142 },
+      Shelter_Emerg: { cap: 500, city: 118, ag: 0, eclss: 48, amb: 18, lock: 0, industry: 0, aux: 8 },
+    };
+    let curM = 'Normal';
+    function renderPwr() {
+      const m = MODES[curM], ag = document.getElementById('pwr-stag').checked ? m.ag : Math.round(m.ag * 2.15);
+      const tot = m.city + ag + m.eclss + m.amb + m.lock + m.industry + m.aux, mar = m.cap - tot;
+      document.getElementById('pwr-modes').innerHTML = Object.keys(MODES).map(k => `<button class="btn pmb ${k === curM ? 'active' : ''}" data-m="${k}">${k.replace('_', ' ')}</button>`).join('');
+      document.querySelectorAll('.pmb').forEach(b => b.onclick = () => { curM = b.dataset.m; renderPwr(); });
+      document.getElementById('pwr-bars').innerHTML = [
+        ['Agriculture Lighting', ag, '#10b981'], ['Industry & Yards', m.industry, '#f59e0b'], ['City & Transit', m.city, '#38bdf8'],
+        ['ECLSS', m.eclss, '#06b6d4'], ['Harbour Lock', m.lock, '#8b5cf6'], ['AMB Bearings', m.amb, '#ec4899'], ['Aux', m.aux, '#64748b'],
+      ].map(([l, v, c]) => `<div class="bar-item"><div class="bar-head"><span>${l}</span><span>${v} MWe</span></div><div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100, v / Math.max(m.cap, tot) * 100)}%;background:${c}"></div></div></div>`).join('');
+      document.getElementById('pwr-sum').innerHTML = [
+        ['Demand / Cap', `${tot} / ${m.cap} MWe`, mar < 0 ? 'amber' : ''], ['Margin', `${mar >= 0 ? '+' : ''}${mar} MWe`, mar < 0 ? 'amber' : 'green'], ['Thermal Reject', `${(tot * 3.5 / 1000).toFixed(2)} GWth`, 'cyan'],
+      ].map(([k, v, cls]) => `<div class="subcard"><div class="small" style="margin:0;">${k}</div><b class="mono ${cls}" style="font-size:15px;">${v}</b></div>`).join('');
+    }
+    document.getElementById('pwr-stag').onchange = renderPwr;
+    function drawCryo() {
+      const c = document.getElementById('cryo-canvas'), x = c.getContext('2d'), yF = k => c.height - 24 - ((k - 120) / 68) * (c.height - 46);
+      x.clearRect(0, 0, c.width, c.height); x.fillStyle = '#0c1420'; x.fillRect(0, 0, c.width, c.height);
+      x.setLineDash([4, 4]); x.strokeStyle = '#fbbf24'; x.beginPath(); x.moveTo(42, yF(145)); x.lineTo(c.width - 14, yF(145)); x.stroke();
+      x.strokeStyle = '#ef4444'; x.beginPath(); x.moveTo(42, yF(180)); x.lineTo(c.width - 14, yF(180)); x.stroke(); x.setLineDash([]);
+      x.strokeStyle = '#38bdf8'; x.lineWidth = 3; x.beginPath();
+      for (let d = 0; d <= 30; d++) { const px = 42 + d / 30 * (c.width - 56), k = 125.35 + 1.34 * d / 30; d ? x.lineTo(px, yF(k)) : x.moveTo(px, yF(k)); }
+      x.stroke();
+      x.fillStyle = '#94a3b8'; x.font = '11px monospace'; x.fillText('180 K sublimation', 50, yF(180) - 5); x.fillText('145 K steady limit', 50, yF(145) - 5);
+      x.fillText('125.35 → 126.69 K (30 d outage)', 50, yF(125.35) - 8);
+    }
+
+    // Survival
+    const CAS = [
+      ['C1', 'N-2 Reactors Out', '+350.0 MWe Margin', 'Losing 2 of 6 reactors leaves 2,000 MWe online; shedding heavy smelters holds essential loads at 1,650 MWe for 2,160 hours.'],
+      ['C2', '50% Radiator Loss', '296.5 K Peak (<303 K)', 'Losing half of deep-space radiators simultaneously peaks cabin air at 23.4 °C — warm, never dangerous.'],
+      ['C3', '180 d Farm Blackout', '7,625 t Food Left', 'The 24,500 t dry vault sustains 150,000 residents with 81.3 days remaining; Bosch/OGA runs on 480 MW reclaimed from dark grow lamps.'],
+      ['C5', '1 m² Hull Puncture', '100.97 kPa @ 1 s', '1.10 billion m³ of drum air drops only 0.356 kPa in 1 s — giving 3,146 minutes above 70 kPa.'],
+      ['C6', 'R84 Seal Fault', '26.5 s Guard Close', 'Sliding guard door seals the hub throat in 26.5 s under single-motor fault while pressure holds 101.28 kPa.'],
+      ['C7', 'Carrington SPE Storm', '0.0004 mSv Habitat', 'Unshielded astronauts take 5.0 Sv (fatal). Inside BM36 rock and the 735 kt ice door: less than a dental X-ray.'],
+    ];
+    let curC = 'C5';
+    function renderCas() {
+      document.getElementById('cas-btns').innerHTML = CAS.map(([id, l]) => `<button class="btn csb ${id === curC ? 'active' : ''}" data-c="${id}">${id}: ${l}</button>`).join('');
+      document.querySelectorAll('.csb').forEach(b => b.onclick = () => { curC = b.dataset.c; renderCas(); });
+      const cs = CAS.find(x => x[0] === curC);
+      document.getElementById('cas-detail').innerHTML = `<div class="row"><b>${cs[0]} — ${cs[1]}</b><span class="badge" style="border-color:var(--success);color:var(--success);">${cs[2]} · PASS</span></div><p class="small" style="color:#cbd5e1;margin-top:8px;">${cs[3]}</p>`;
+    }
+    function drawLock() {
+      const c = document.getElementById('lock-canvas'), x = c.getContext('2d');
+      x.clearRect(0, 0, c.width, c.height); x.fillStyle = '#0c1420'; x.fillRect(0, 0, c.width, c.height);
+      const pts = [[0, 101.33, 10], [2, 43.4, 521.85], [4, 17.5, 750.68], [6, 3.66, 872.96], [7.08, 0.2, 892.05]];
+      const xf = t => 44 + t / 7.5 * (c.width - 64), yl = p => c.height - 26 - p / 110 * (c.height - 52), yf = p => c.height - 26 - p / 1000 * (c.height - 52);
+      x.strokeStyle = '#38bdf8'; x.lineWidth = 2.5; x.beginPath(); pts.forEach(([t, p], i) => i ? x.lineTo(xf(t), yl(p)) : x.moveTo(xf(t), yl(p))); x.stroke();
+      x.strokeStyle = '#f59e0b'; x.beginPath(); pts.forEach(([t, , f], i) => i ? x.lineTo(xf(t), yf(f)) : x.moveTo(xf(t), yf(f))); x.stroke();
+      x.font = '11px monospace'; x.fillStyle = '#38bdf8'; x.fillText('Lock: 101.3 → 0.2 kPa', 50, 20);
+      x.fillStyle = '#f59e0b'; x.fillText('F26 Farm: 10 → 892.05 kPa (<1,000 kPa)', 240, 20);
+      x.fillStyle = '#94a3b8'; x.fillText('0 h', 42, c.height - 8); x.fillText('7.08 h (Mach 0.311, 420 MW peak)', xf(4.0), c.height - 8);
+    }
+    document.getElementById('rad-bars').innerHTML = [
+      ['1.0 g Drums (k3/k5)', 0.0, 50, '#10b981', 'PASS (<0.30)'], ['Shipyard Bays', 0.0155, 50, '#38bdf8', 'PASS (<5.0)'],
+      ['Dog-Leg Spoke Exit', 0.0418, 50, '#38bdf8', 'PASS (<2.0)'], ['Harbour Bore', 0.0484, 50, '#38bdf8', 'PASS (<5.0)'],
+      ['Earth Background', 2.4, 50, '#94a3b8', 'Ref avg'], ['Worker Limit', 50.0, 50, '#f59e0b', 'Annual cap'],
+    ].map(([l, v, m, c, n]) => {
+      const p = v === 0 ? 1.5 : Math.max(2, Math.log10(1 + v * 10) / Math.log10(1 + m * 10) * 100);
+      return `<div class="bar-item"><div class="bar-head"><span>${l}</span><span>${v < 0.1 ? v.toFixed(4) : v.toFixed(1)} mSv/yr · ${n}</span></div><div class="bar-bg"><div class="bar-fill" style="width:${p}%;background:${c}"></div></div></div>`;
+    }).join('');
+
+    // FEA & BOM
+    document.getElementById('fea-bars').innerHTML = [
+      ['PHYS-11 24-conv Bellows', 416.8, 686, 'λ1=8.995'], ['F26 Air Sphere & Nozzle', 198.7, 355, '10.79 mm'], ['G3_400 Endcap (NLGEOM)', 183.6, 355, 'λ1=34.39'],
+      ['F09 Stiffened Bay Benchmark', 153.6, 355, '0.002% err'], ['F15 50 m Cellular Arch', 89.4, 355, 'λ1=143.6'], ['R84 Hub 3D Cutouts', 44.4, 355, '12.94 mm'],
+      ['F11 Liner @ 0.1 MPa Rubble', 9.6, 30, '30.58 mm'], ['L625 Yard Tie-Wall', 7.9, 30, '4.81 mm'],
+    ].map(([l, v, m, n]) => `<div class="bar-item"><div class="bar-head"><span>${l}</span><span>${v} / ${m} MPa (${n})</span></div><div class="bar-bg"><div class="bar-fill" style="width:${Math.min(100, v / m * 100)}%;background:${v/m < 0.4 ? '#10b981' : v/m < 0.65 ? '#38bdf8' : '#f59e0b'}"></div></div></div>`).join('');
+    document.getElementById('bom-bars').innerHTML = [
+      ['Cast-Spoil Concrete', 142.15, '#94a3b8'], ['Steel S355 (39 parts)', 43.28, '#38bdf8'], ['Composite Deck', 20.62, '#14b8a6'],
+      ['Aluminium Truss', 6.19, '#60a5fa'], ['Cryo Aerogel', 1.10, '#a78bfa'], ['Copper Alloy', 1.06, '#f97316'], ['Ice Shield Core', 0.73, '#7dd3fc'], ['Vectran LCP', 0.08, '#f59e0b'],
+    ].map(([l, v, c]) => `<div class="bar-item"><div class="bar-head"><span>${l}</span><span>${v.toFixed(2)} Mt</span></div><div class="bar-bg"><div class="bar-fill" style="width:${Math.max(1.5, v / 142.15 * 100)}%;background:${c}"></div></div></div>`).join('');
+
+    // Matrix
+    const MX = [
+      ['F01','Power','Plant recirculation & heat balance','9,170 / 10,062.5 MWth · 0.00 MW err','PASS'],
+      ['F02','Power','7-mode forced electricity balance','Normal 2,620 <= 2,700 MWe','PASS'],
+      ['F03','Power','Staggered [0/8/16 h] Ag lighting','1,075 MWe constant','PASS'],
+      ['F04','Ops','Single unified design basis','master-design-basis + CAD v4 + r3','PASS'],
+      ['F05','Power','k3/k5 internal cooling margin','934.75 MWth (+315.4%)','PASS'],
+      ['F06','Power','Finite ΔT radiator loop solve','14,665.2 >= 10,062.5 MWth','PASS'],
+      ['F07','Power','240k-ray asteroid view factors','F_space avg 0.3789','PASS'],
+      ['F08','Power','30-day cryo rock outage (FEA)','125.35 → 126.69 K (1,227 d margin)','PASS'],
+      ['F09','Structural','Ring-stiffened family hull margin','153.58 MPa (0.002% err)','PASS'],
+      ['F10','Structural','Inhabited drum + 5 Mt urban load','5.85 m cellar box-ring girders','PASS'],
+      ['F11','Structural','3D C3D20 liner on 0.1 MPa rubble','9.60 MPa / 30.58 mm','OPEN #617'],
+      ['F12','Structural','AMB rotor & Campbell harmonics','4.3× @ 2.93 rpm · SF=21.2','PASS'],
+      ['F13','Structural','Endcap, PHYS-11 bellows & J1-J3','416.8 MPa · 3.50 m clear','PASS'],
+      ['F14','Structural','24 mm Vectran harbour membrane','703.7 MPa · SF = 4.55×','PASS'],
+      ['F15','Structural','Cellular arch & 735 kt ice door','89.36 MPa (λ1=143.6) · 0.181 MW','PASS'],
+      ['F16','Safety','Indefinite isolated casualties','7 transients C1–C7 (2,160 h)','PASS'],
+      ['F17','Safety','Shelter emergency blackout mode','192 <= 500 MWe · 50.4 MWh/core','PASS'],
+      ['F18','ECLSS','Family refuge & k3/k5 audit','200k seats · 24.76/24.95 m²/p','PASS'],
+      ['F19','ECLSS','Continuous family provision','24,500 t vault + 595 MW reclaim','PASS'],
+      ['F20','Safety','Evacuation & decompression ODE','217.97 m walk · 100.97 kPa @ 1 s','PASS'],
+      ['F21','ECLSS','C-H-O-N metabolic stoichiometry','2.91e-11 kg/d residual','PASS'],
+      ['F22','ECLSS','Water recovery & cellar reserve','99.29% · 130.7 d reserve','PASS'],
+      ['F23','ECLSS','90 d & 180 d farm outage vault','7,625 t left · 0.0415 kPa CO2','PASS'],
+      ['F24','ECLSS','N2 rotary seal leakage buffer','65.67 kg/d · 500.3 yr LN2','PASS'],
+      ['F25','Ops','24h Harbour lock pumpdown ODE','7.08 h · 420 MW · Mach 0.311','PASS'],
+      ['F26','Structural','100 × R=20 m 10-bar air spheres','198.67 MPa · 892.05 kPa peak','OPEN #617'],
+      ['F27','Safety','1M-history 3D radiation CSG MC','0.000 mSv Drum · 0.0484 Harbour','PASS'],
+      ['F28','Structural','8-bank cavern excavation shoulder','7.65 kPa · 0.411 MPa VM','PASS'],
+      ['F29','Structural','Unified ground-property envelope','0.1–50 MPa rock + 2 GPa grout','OPEN #617'],
+      ['F30','Ops','300-yr 4-wave founding model','520 Mt mined · 4.59% spoil','PASS'],
+      ['F31','Ops','Occupied hot-swap maintenance','4 h AMB / 14 h seal (SF=400)','PASS'],
+      ['F32','Ops','Steady-state Belt port economy','$18.4B rev · $6.3B/yr net','PASS'],
+      ['F33','Ops','Coupled system proof & CI gate','FEA + Rust + CAD v4 + Cycles r3','PASS'],
+    ];
+    function renderMx() {
+      const q = document.getElementById('mx-q').value.toLowerCase(), f = document.getElementById('mx-f').value;
+      document.getElementById('mx-body').innerHTML = MX.filter(r => (f === 'all' || r[1] === f) && r.join(' ').toLowerCase().includes(q)).map(([id, d, t, m, s]) =>
+        `<tr><td class="mono cyan"><b>${id}</b></td><td style="color:var(--muted)">${d}</td><td>${t}</td><td class="mono" style="color:var(--muted)">${m}</td><td class="mono ${s.startsWith('OPEN') ? 'amber' : 'green'}"><b>${s}</b></td></tr>`
+      ).join('');
+    }
+    document.getElementById('mx-q').oninput = renderMx;
+    document.getElementById('mx-f').onchange = renderMx;
+
+    let last = 0;
+    function loop(ts) {
+      const dt = Math.min(0.05, (ts - last) / 1000 || 0.016); last = ts;
+      if (document.getElementById('bp-anim').checked) bpTime += dt;
+      if (activeTab === 'blueprint') drawBP();
+      if (activeTab === 'coriolis') drawCor(dt);
+      requestAnimationFrame(loop);
+    }
+    selectHs(1); setG(1.0); renderPwr(); renderCas(); renderMx();
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>

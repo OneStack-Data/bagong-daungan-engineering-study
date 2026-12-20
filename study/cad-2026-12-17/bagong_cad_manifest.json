@@ -1,0 +1,719 @@
+{
+  "schema_version": "bagong-cad-2026-12-17-v4",
+  "status": "Verified closure-2026-12-17 11-tier B-Rep CAD baseline (zero proposed envelopes, 0/207 OCCT clashes; Canon under Record 0042:120-123, 143-149; #555 hold release authorized; #617 open)",
+  "materials_kg_m3": {
+    "steel_s355": 7850.0,
+    "cast_spoil": 2200.0,
+    "vectran_lcp": 1410.0,
+    "aerogel_cryo": 120.0,
+    "ice_shield_core": 920.0,
+    "copper_alloy": 8960.0,
+    "composite_deck": 2400.0,
+    "aluminium_truss": 2700.0
+  },
+  "coordinate_frame": {
+    "description": "Harbour entrance face at y = 0; +Y runs along drum/Harbour axes into 2001 BM36; (x, z) cross-section in metres",
+    "unit": "m",
+    "harbour_axis_xz_m": [
+      0.0,
+      0.0
+    ],
+    "drum_ring_radius_m": 480.0,
+    "drum_count": 8,
+    "drum_slot_spacing_deg": 45.0,
+    "drum_slots": [
+      {
+        "slot": 0,
+        "id_evidence": "k0",
+        "name": "Harbour",
+        "kind": "city",
+        "rpm": 2.0,
+        "spin_sign": 1,
+        "gravity_g": 0.5,
+        "mate": "k1",
+        "family_pair": false,
+        "xz_m": [
+          0.0,
+          -480.0
+        ]
+      },
+      {
+        "slot": 1,
+        "id_evidence": "k1",
+        "name": "OldYard",
+        "kind": "city",
+        "rpm": 2.0,
+        "spin_sign": -1,
+        "gravity_g": 0.5,
+        "mate": "k0",
+        "family_pair": false,
+        "xz_m": [
+          339.411255,
+          -339.411255
+        ]
+      },
+      {
+        "slot": 2,
+        "id_evidence": "k2",
+        "name": "FarmN",
+        "kind": "farm",
+        "rpm": 2.0,
+        "spin_sign": 1,
+        "gravity_g": 0.5,
+        "mate": "k6",
+        "family_pair": false,
+        "xz_m": [
+          480.0,
+          0.0
+        ]
+      },
+      {
+        "slot": 3,
+        "id_evidence": "k3",
+        "name": "Traders",
+        "kind": "city",
+        "rpm": 2.93,
+        "spin_sign": 1,
+        "gravity_g": 1.0,
+        "mate": "k5",
+        "family_pair": true,
+        "xz_m": [
+          339.411255,
+          339.411255
+        ]
+      },
+      {
+        "slot": 4,
+        "id_evidence": "k4",
+        "name": "Crews",
+        "kind": "city",
+        "rpm": 2.0,
+        "spin_sign": -1,
+        "gravity_g": 0.5,
+        "mate": "k7",
+        "family_pair": false,
+        "xz_m": [
+          0.0,
+          480.0
+        ]
+      },
+      {
+        "slot": 5,
+        "id_evidence": "k5",
+        "name": "ChurchMosque",
+        "kind": "city",
+        "rpm": 2.93,
+        "spin_sign": -1,
+        "gravity_g": 1.0,
+        "mate": "k3",
+        "family_pair": true,
+        "xz_m": [
+          -339.411255,
+          339.411255
+        ]
+      },
+      {
+        "slot": 6,
+        "id_evidence": "k6",
+        "name": "FarmS",
+        "kind": "farm",
+        "rpm": 2.0,
+        "spin_sign": -1,
+        "gravity_g": 0.5,
+        "mate": "k2",
+        "family_pair": false,
+        "xz_m": [
+          -480.0,
+          0.0
+        ]
+      },
+      {
+        "slot": 7,
+        "id_evidence": "k7",
+        "name": "NewYard",
+        "kind": "city",
+        "rpm": 2.0,
+        "spin_sign": 1,
+        "gravity_g": 0.5,
+        "mate": "k4",
+        "family_pair": false,
+        "xz_m": [
+          -339.411255,
+          -339.411255
+        ]
+      }
+    ]
+  },
+  "backed_fea": {
+    "barrel": {
+      "evidence_status": "BACKED_FEA",
+      "source_ref": "R02-2026-10-19 (CalculiX 2.23 CAX8 211.388 MPa / 122.799 mm) & endcap-fea-2026-12-16",
+      "inner_radius_m": 118.0,
+      "length_m": 2000.0,
+      "depth_interval_m": [
+        620.0,
+        2620.0
+      ],
+      "wall_thickness_baseline_g1_m": 0.05,
+      "wall_thickness_heavy_g2_m": 0.06,
+      "internal_pressure_pa": 101325.0,
+      "spin_rpm_city": 2.0,
+      "spin_rpm_family": 2.93
+    },
+    "endcap_40m_torispherical": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "closure-2026-12-17/structural/run_calculix_structural_suite.py (Deck 1c: G3_400 240mm flare + 4 knuckle rings)",
+      "nominal_rise_m": 40.0,
+      "near_barrel_tangent_y_m": 620.0,
+      "near_virtual_apex_y_m": 580.0,
+      "far_barrel_tangent_y_m": 2620.0,
+      "far_virtual_apex_y_m": 2660.0,
+      "knuckle_radius_m": 20.0,
+      "crown_radius_m": 270.1,
+      "nozzle_flare_fillet_radius_m": 2.0,
+      "neck_inner_radius_m": 16.0,
+      "neck_flare_end_y_near_m": 578.59602,
+      "neck_cylinder_y_interval_near_m": [
+        562.0,
+        578.59602
+      ],
+      "schedules_m": {
+        "G1": {
+          "barrel": 0.05,
+          "knuckle": 0.15,
+          "crown": 0.1,
+          "neck": 0.2,
+          "peak_knuckle_vm_mpa": 630.6
+        },
+        "G2": {
+          "barrel": 0.06,
+          "knuckle": 0.2,
+          "crown": 0.12,
+          "neck": 0.25,
+          "peak_knuckle_vm_mpa": 454.19
+        }
+      },
+      "collar_pressurization_stroke_mm": {
+        "G1_uz": 735.92,
+        "G1_ur": 0.06,
+        "G2_uz": 546.8,
+        "G2_ur": -0.14
+      }
+    },
+    "cavern_liner_and_bearing_pads": {
+      "evidence_status": "BACKED_FEA",
+      "source_ref": "BMP-1 (CalculiX 2.23 bearing pads, 0038:158), LIN-03 (Winkler buckling liner, 0038:159) & between-layers-r1/layers.py",
+      "cavern_panel_inner_radius_m": 135.0,
+      "aerogel_insulation_r_m": [
+        135.0,
+        135.5
+      ],
+      "liner_inner_radius_m": 135.5,
+      "liner_outer_radius_m": 136.5,
+      "liner_nominal_thickness_m": 1.0,
+      "cavern_depth_interval_m": [
+        563.0,
+        2677.0
+      ],
+      "bearing_station_count": 11,
+      "bearing_station_pitch_m": 200.0,
+      "bearing_first_y_m": 620.0,
+      "pad_axial_width_m": 10.0,
+      "pad_inner_radius_m": 134.5,
+      "pad_outer_radius_m": 135.5,
+      "rotor_r_m": [
+        118.09,
+        120.0
+      ],
+      "stator_r_m": [
+        120.2,
+        121.5
+      ],
+      "ring_width_m": 8.0,
+      "radial_struts_per_station": 24,
+      "strut_radius_m": 0.45,
+      "backup_rollers_per_station": 12,
+      "rotor_pole_count": 48,
+      "stator_coil_count": 48,
+      "shroud_panel_r_m": [
+        134.8,
+        135.0
+      ],
+      "coolant_header_count": 12,
+      "coolant_header_orbit_r_m": 133.2,
+      "coolant_header_clock_offset_deg": 7.5,
+      "coolant_header_radius_m": 0.3,
+      "cryo_grout_halo_depth_m": 26.0,
+      "cryo_grout_e_mpa": 250.0,
+      "thrust_shoulder_width_m": 3.2,
+      "thrust_design_mn": 1145.1
+    },
+    "harbour_membrane": {
+      "evidence_status": "BACKED_FEA",
+      "source_ref": "LIN-02 (Vectran membrane & staged cryostat, L624) & hull-frames-2026-12-16",
+      "inner_radius_m": 150.0,
+      "cast_wall_outer_radius_m": 151.5,
+      "depth_interval_m": [
+        0.0,
+        2500.0
+      ],
+      "cylinder_length_m": 2350.0,
+      "hemisphere_dome_centre_y_m": 2350.0,
+      "hemisphere_dome_radius_m": 150.0,
+      "ship_lock_depth_interval_m": [
+        0.0,
+        400.0
+      ],
+      "outer_lock_gate_depth_interval_m": [
+        2.0,
+        6.0
+      ],
+      "membrane_equivalent_fibre_thickness_m": 0.019,
+      "membrane_seamed_jacket_thickness_m": 0.024,
+      "hoop_tension_mn_m": 15.199,
+      "axial_tension_mn_m": 7.599
+    },
+    "twin_vault_yards": {
+      "evidence_status": "BACKED_FEA",
+      "source_ref": "LIN-02 (L625 twin-vault yards), between-layers-r1/layers.py & hull-frames-2026-12-16",
+      "bay_count": 3,
+      "bay_centres_xz_m": [
+        [
+          -1400.0,
+          -2000.0
+        ],
+        [
+          0.0,
+          -2000.0
+        ],
+        [
+          1400.0,
+          -2000.0
+        ]
+      ],
+      "bay_depth_interval_m": [
+        0.0,
+        1000.0
+      ],
+      "vault_separation_axis": "X",
+      "bay_box_xyz_m": [
+        520.0,
+        1000.0,
+        300.0
+      ],
+      "vault_arch_radius_m": 110.0,
+      "vault_centre_x_offsets_m": [
+        -110.0,
+        110.0
+      ],
+      "tie_wall_thickness_m": 8.0,
+      "yard_line_gallery_z_m": -1840.0,
+      "centre_tie_wall_tension_mn_m": 22.29,
+      "mouth_door_force_gn": 15.8
+    }
+  },
+  "backed_fea_candidates": {
+    "g3_ring_stiffened_hull": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "hull-frames-2026-12-16 (F09/F10/F12 100 m half-bay CAX8 + 5.0 Mt R05 mass bound)",
+      "skin_thickness_m": 0.09,
+      "ring_frame_pitch_m": 20.0,
+      "ring_frame_width_m": 0.5,
+      "ring_frame_radial_height_m": 0.8,
+      "t_frame_flange_width_m": 1.0,
+      "t_frame_flange_thick_m": 0.15,
+      "bearing_frame_width_m": 2.0,
+      "bearing_frame_radial_height_m": 1.5,
+      "peak_vm_293rpm_5mt_mpa": 175.45,
+      "skin_max_ur_mm": 104.9,
+      "bearing_station_ur_mm": 22.9,
+      "equiv_2km_steel_mass_t": 1410880.0,
+      "cellar_box_ring_pitch_m": 50.0,
+      "cellar_box_ring_depth_m": 5.85,
+      "campbell_min_ratio_293rpm": 4.3
+    },
+    "g3_400_buckling_safe_endcap": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "closure-2026-12-17/structural/structural_fea_report.json (Deck 1c)",
+      "barrel_thickness_m": 0.09,
+      "knuckle_thickness_m": 0.4,
+      "crown_thickness_m": 0.24,
+      "neck_thickness_m": 0.28,
+      "peak_vm_293rpm_mpa": 205.39,
+      "knuckle_sigma_theta_min_mpa": -159.34,
+      "local_sigma_cr_mpa": 247.0,
+      "hoop_buckling_sf_293rpm": 1.55,
+      "asme_collapse_sf": 6.22,
+      "collar_uz_293rpm_mm": 317.01,
+      "collar_ur_293rpm_mm": -0.17,
+      "endcap_mass_t": 159329.0,
+      "external_knuckle_rings": 4,
+      "knuckle_ring_web_thick_m": 0.4,
+      "knuckle_ring_flange_radial_m": 1.15,
+      "calculix_3d_s8r_nlgeom_vm_mpa": 183.612,
+      "calculix_3d_buckling_lambda1": 34.394
+    },
+    "f26_compressed_air_tank_farm": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "0042:36, F26, hull-frames-2026-12-16 (100-sphere Lam\u00e9 sizing)",
+      "sphere_count": 100,
+      "inner_radius_m": 20.0,
+      "wall_thickness_m": 0.078,
+      "operating_pressure_pa": 1000000.0,
+      "design_pressure_pa": 1100000.0,
+      "lame_inner_hoop_mpa": 128.21,
+      "usable_volume_m3": 3200000.0,
+      "geometric_volume_m3": 3351032.2,
+      "cavern_centre_xz_m": [
+        -700.0,
+        -1450.0
+      ],
+      "cavern_depth_interval_m": [
+        400.0,
+        1200.0
+      ],
+      "grid_nx_ny_nz": [
+        5,
+        10,
+        2
+      ],
+      "sphere_pitch_m": 70.0,
+      "manifold_pipe_radius_m": 1.2,
+      "compressor_hall_xyz_m": [
+        120.0,
+        60.0,
+        40.0
+      ],
+      "compressor_hall_center_xyz_m": [
+        -700.0,
+        320.0,
+        -1450.0
+      ],
+      "pipe_length_y_m": 320.0
+    },
+    "r84_offset_bearing_return_bridge": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "endcap-buckling-offset-2026-12-16 (R84 collision resolution, open #617)",
+      "near_depth_interval_m": [
+        601.0,
+        610.0
+      ],
+      "far_depth_interval_m": [
+        2630.0,
+        2639.0
+      ],
+      "inner_radius_m": 12.2,
+      "outer_radius_m": 13.8,
+      "box_skin_thick_m": 0.12,
+      "radial_web_count": 24,
+      "spoke_utility_min_clearance_mm": 136.5,
+      "radial_clearance_to_chambers_mm": 200.0,
+      "radial_clearance_to_hub_room_mm": 200.0,
+      "axial_clearance_to_hub_room_mm": 1000.0,
+      "axial_clearance_to_lifts_mm": 2000.0,
+      "combined_vm_mpa": 0.65
+    }
+  },
+  "backed_solver": {
+    "rotary_hub_seal_cartridge": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "closure-2026-12-17/structural/ (Deck 3 24-conv + Rust J1 hub)",
+      "architecture": "2-stage active scavenge non-contacting labyrinth (1 kPa inner + 100 Pa / 10 Pa outer guard) on compliant bellows carrier + static inflatable parking seal",
+      "seal_radius_m": 16.0,
+      "cartridge_outer_radius_m": 18.0,
+      "near_depth_interval_m": [
+        555.0,
+        562.0
+      ],
+      "far_depth_interval_m": [
+        2678.0,
+        2685.0
+      ],
+      "tooth_count_total": 9,
+      "tooth_land_length_m": 0.002,
+      "bellows_convolutions": 24,
+      "scavenge_port_count": 8,
+      "nominal_operating_clearance_m": 5e-05,
+      "bellows_axial_stroke_allowance_m": 1.0,
+      "pump_plus_windage_50um_2rpm_kw": 278.1,
+      "pump_plus_windage_50um_293rpm_kw": 280.2,
+      "bellows_length_m": 3.84,
+      "bellows_conv_height_m": 0.35,
+      "bellows_ply_mm": 4.0,
+      "g_guard_y_m": 562.0,
+      "r_guard_y_m": 568.0,
+      "retractable_pilot_park_y_interval_m": [
+        571.5,
+        578.1
+      ],
+      "pilot_clearance_to_r_m": 3.5,
+      "single_fault_guard_close_s": 26.5
+    },
+    "f27_spoke_dogleg_shielding": {
+      "evidence_status": "BACKED_SOLVER",
+      "source_ref": "endcap-buckling-offset-2026-12-16, R05 (0.3 mSv/yr bore-streaming allocation)",
+      "jog_offset_m": 20.0,
+      "leg1_length_m": 35.0,
+      "leg2_length_m": 155.0,
+      "tunnel_radius_m": 4.0,
+      "attenuation_factor": 2.783e-10,
+      "downstream_dose_msv_yr": 7.794e-08
+    }
+  },
+  "settled_canon": {
+    "drum_interior_street": {
+      "evidence_status": "SETTLED_CANON",
+      "source_ref": "between-layers-r1/layers.py & L211",
+      "floor_radius_m": 112.0,
+      "depth_interval_m": [
+        620.0,
+        2620.0
+      ],
+      "farm_canon_tier_count": 4,
+      "farm_tier_radii_m": [
+        112.0,
+        102.0,
+        92.0,
+        82.0
+      ],
+      "farm_spider_truss_count": 12,
+      "farm_coolant_main_radius_m": 0.85,
+      "farm_coolant_paths_per_drum": 2,
+      "farm_study_seven_tier_note": "7-tier variant remains R04/R05 conditional study direction, not adopted over 4-tier canon"
+    },
+    "hub_docks_and_halls": {
+      "evidence_status": "SETTLED_CANON",
+      "source_ref": "L595-L603, L647, 0038:157/163, between-layers-r1/layers.py, r84-2026-11-14",
+      "dock_radius_m": 25.0,
+      "dock_depth_interval_m": [
+        0.0,
+        500.0
+      ],
+      "near_hall_radius_m": 30.0,
+      "near_hall_depth_interval_m": [
+        500.0,
+        540.0
+      ],
+      "far_hall_radius_m": 30.0,
+      "far_hall_depth_interval_m": [
+        2700.0,
+        2740.0
+      ],
+      "ring_tunnel_radius_m": 4.0,
+      "cooled_service_gallery_radius_m": 1.5,
+      "service_gallery_depth_offset_m": 8.0,
+      "spoke_dogleg_jog_m": 20.0,
+      "spoke_dogleg_radius_m": 190.0,
+      "hub_room_r_m": 14.0,
+      "hub_room_depth_interval_m": [
+        581.0,
+        600.0
+      ],
+      "near_axis_crossing_r_m": 3.6,
+      "lift_shaft_count": 4,
+      "lift_shaft_wh_m": [
+        5.0,
+        6.0
+      ],
+      "lift_depth_interval_m": [
+        612.0,
+        618.0
+      ],
+      "utility_sleeve_count": 16,
+      "utility_sleeve_od_m": 1.8,
+      "reaction_spoke_count": 12
+    },
+    "harbour_berths_and_shrines": {
+      "evidence_status": "SETTLED_CANON",
+      "source_ref": "geometry-evidence.json & art/concepts/rocks/bagong-daungan/daungan.py",
+      "berth_count": 7,
+      "berth_depth_interval_m": [
+        500.0,
+        2100.0
+      ],
+      "bus_substation_xyz_m": [
+        12.0,
+        12.0,
+        6.0
+      ],
+      "rail_tunnel_count": 4
+    },
+    "radiators": {
+      "evidence_status": "SETTLED_CANON",
+      "source_ref": "0042:42-43 (R06), daungan.py",
+      "main_cold_array_area_km2": 30.0,
+      "main_sector_count": 5,
+      "dedicated_family_reserve_area_km2": 20.0,
+      "family_array_count": 4,
+      "hot_array_panel_count": 12,
+      "hot_array_panel_xy_m": [
+        100.0,
+        70.0
+      ]
+    },
+    "asteroid_body_bm36": {
+      "evidence_status": "SETTLED_CANON",
+      "source_ref": "L221, L623, daungan.py",
+      "semi_axes_xyz_m": [
+        9500.0,
+        11000.0,
+        8000.0
+      ],
+      "face_y_m": -10000.0,
+      "pit_floor_r_m": 2600.0
+    }
+  },
+  "tiers": 11,
+  "closed_engineered": {
+    "ice_shield_door_inner": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "closure-2026-12-17/structural/structural_fea_report.json (Deck 4 + analytical)",
+      "radius_m": 150.0,
+      "thickness_m": 10.0,
+      "depth_interval_m": [
+        390.0,
+        400.0
+      ],
+      "f15_outer_gate_crown_rise_m": 50.0,
+      "f15_outer_gate_box_depth_m": 16.0,
+      "f15_outer_gate_skin_m": 0.14,
+      "f15_outer_gate_web_m": 0.08,
+      "f15_outer_gate_vm_mpa": 89.358,
+      "f15_outer_gate_lambda1": 143.555,
+      "inner_ice_total_mass_t": 735000.0
+    },
+    "offset_bearing_and_collar_keepout": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "R84 (x ~ -36 m offset load path & F13 open hardware)",
+      "inner_radius_m": 18.0,
+      "outer_radius_m": 24.0,
+      "near_depth_interval_m": [
+        540.6,
+        562.0
+      ]
+    },
+    "k0_slip_rings": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "closure-2026-12-17/systems/power_thermal_report.json (L647)",
+      "inner_radius_m": 7.6,
+      "outer_radius_m": 8.4,
+      "depth_interval_m": [
+        541.0,
+        554.0
+      ],
+      "set_count": 4,
+      "voltage_kv": 35.0,
+      "power_per_hub_mw": 250.0,
+      "loss_pct": 0.0019
+    },
+    "r84_chamber_annulus": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "source_ref": "closure-2026-12-17/structural/bagong_closure_structural.rs (J1/R90)",
+      "inner_radius_m": 6.1,
+      "outer_radius_m": 10.06,
+      "depth_interval_m": [
+        555.0,
+        575.0
+      ],
+      "freight_carrier_outer_r_m": 3.42,
+      "hub_clear_bore_r_m": 3.6,
+      "radial_clearance_mm": 180.0
+    },
+    "family_pair_canonical_k3_k5": {
+      "evidence_status": "SETTLED_CANON",
+      "source_ref": "0042:120-122 / L626 / parcel_refuge_audit/k3_k5_refuge_audit_report.json",
+      "drums": [
+        "k3",
+        "k5"
+      ],
+      "rpm": 2.93,
+      "gravity_g_range": [
+        1.0,
+        1.08
+      ],
+      "note": "Canonical counter-rotating 1.00-1.08 g three-storey family pair (k3 Traders +2.93 rpm, k5 Church-and-Mosque -2.93 rpm; 0042:32 parcel refuge audit PASS)"
+    },
+    "k3_k5_shrouded_fin_radiators": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "fin_base_r_m": 118.1,
+      "fin_outer_r_m": 119.42,
+      "envelope_limit_r_m": 119.5,
+      "finite_t_capacity_mw": 934.75,
+      "source_ref": "closure-2026-12-17/systems/power_thermal_report.json"
+    },
+    "tier10_fusion_power_cavern_3gw": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "cavern_center_xz_m": [
+        -1120.0,
+        920.0
+      ],
+      "depth_y_interval_m": [
+        1100.0,
+        1750.0
+      ],
+      "cavern_xyz_m": [
+        140.0,
+        650.0,
+        90.0
+      ],
+      "reactor_count": 6,
+      "unit_net_mwe": 500.0,
+      "bio_shield_thickness_m": 3.5,
+      "bus_voltage_kv": 35.0,
+      "source_ref": "closure-2026-12-17/systems/ + survival_construction_radiation/"
+    },
+    "tier10_f20_distributed_refuge_cores": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "cores_per_drum": 10,
+      "total_cores_station": 80,
+      "axial_pitch_m": 200.0,
+      "first_axial_y_m": 720.0,
+      "cellar_radial_band_m": [
+        112.2,
+        117.2
+      ],
+      "core_dims_lwh_m": [
+        14.0,
+        10.0,
+        5.0
+      ],
+      "max_walk_m": 217.97,
+      "max_walk_time_min": 2.79,
+      "autonomy_hours": 72.0,
+      "source_ref": "closure-2026-12-17/survival_construction_radiation/survival_shelters_report.json"
+    },
+    "tier11_street_to_rock_townhouse_slice": {
+      "evidence_status": "CLOSED_ENGINEERED",
+      "slice_width_circumferential_m": 24.0,
+      "slice_axial_depth_m": 36.0,
+      "inner_soil_r_m": [
+        110.8,
+        112.0
+      ],
+      "townhouse_storeys": 3,
+      "townhouse_height_m": 10.5,
+      "street_tram_width_m": 4.2,
+      "cellar_depth_r_m": [
+        112.1,
+        117.95
+      ],
+      "hull_r_m": [
+        118.0,
+        118.09
+      ],
+      "vacuum_shield_r_m": [
+        118.1,
+        134.25
+      ],
+      "liner_rib_r_m": [
+        134.3,
+        136.5
+      ],
+      "cryo_grout_r_m": [
+        136.5,
+        162.5
+      ],
+      "source_ref": "closure-2026-12-17/ CAD Tier-11 Architectural-Structural Synthesis"
+    }
+  }
+}

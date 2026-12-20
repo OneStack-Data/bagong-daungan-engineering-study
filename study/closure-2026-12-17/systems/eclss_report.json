@@ -1,0 +1,73 @@
+{
+  "chon_stoichiometry": {
+    "population": 150000,
+    "ag_loop_fraction": 0.92,
+    "physicochemical_bosch_fraction": 0.08,
+    "daily_rates_kg_day": {
+      "human_o2_consumed": 104610.64,
+      "human_co2_produced": 139656.08,
+      "human_food_dry_mass": 93750.0,
+      "ag_o2_generated": 97960.82,
+      "bosch_oga_o2_generated": 6649.82,
+      "bosch_graphite_carbon_sink": 2496.12,
+      "metabolic_co2_balance_err": 0.0,
+      "o2_balance_err": 0.0
+    },
+    "residuals_kg_day": {
+      "human": 2.9103830456733704e-11,
+      "agriculture": 2.9103830456733704e-11,
+      "bosch_oga": 9.094947017729282e-13,
+      "global_chon": 3.183231456205249e-12,
+      "max_residual": 2.9103830456733704e-11
+    },
+    "status": "PASS"
+  },
+  "water_recovery_f22": {
+    "total_turnover_m3_day": 59250.0,
+    "recovered_m3_day": 58829.2,
+    "recovery_efficiency_pct": 99.29,
+    "net_ice_makeup_m3_day": 420.75,
+    "cellar_potable_reserve_m3": 55000.0,
+    "autonomous_makeup_days": 130.7,
+    "status": "PASS"
+  },
+  "farm_outage_f23": {
+    "transients": {
+      "90_day_outage": {
+        "food_vault_initial_t": 24500.0,
+        "food_consumed_t": 8437.5,
+        "food_remaining_t": 16062.5,
+        "reserve_days_remaining": 171.3,
+        "peak_co2_kpa": 0.0415,
+        "min_o2_kpa": 21.1,
+        "emergency_bosch_oga_power_mw": 480.0,
+        "reclaimed_lamp_power_margin_mw": 595.0,
+        "status": "PASS"
+      },
+      "180_day_outage": {
+        "food_vault_initial_t": 24500.0,
+        "food_consumed_t": 16875.0,
+        "food_remaining_t": 7625.0,
+        "reserve_days_remaining": 81.3,
+        "peak_co2_kpa": 0.0415,
+        "min_o2_kpa": 21.1,
+        "emergency_bosch_oga_power_mw": 480.0,
+        "reclaimed_lamp_power_margin_mw": 595.0,
+        "status": "PASS"
+      }
+    },
+    "status": "PASS"
+  },
+  "n2_leakage_f24": {
+    "n_rotary_seals": 16,
+    "net_seal_n2_leak_kg_day": 15.97,
+    "hull_diffusion_n2_kg_day": 8.5,
+    "lock_residual_n2_kg_day": 41.2,
+    "total_n2_loss_kg_day": 65.67,
+    "cryo_ln2_reserve_t": 12000.0,
+    "passive_buffer_years": 500.3,
+    "isru_n2_replenish_kg_day": 250.0,
+    "status": "PASS"
+  },
+  "overall_status": "PASS"
+}

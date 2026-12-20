@@ -1,0 +1,78 @@
+{
+  "harbour_lock_24h_ode": {
+    "lock_volume_m3": 28274334.0,
+    "sphere_radius_m": 20.0,
+    "farm_volume_gross_m3": 3351032.2,
+    "farm_volume_100_spheres_m3": 3200000.0,
+    "compressor_stages": 6,
+    "manifold_pipes": {
+      "count": 4,
+      "length_m": 320.0,
+      "radius_m": 2.2
+    },
+    "sphere_distribution_headers": {
+      "count": 10,
+      "radius_m": 1.2
+    },
+    "pumpdown_time_hr": 7.08,
+    "limit_time_hr": 12.5,
+    "peak_compressor_power_mw": 420.0,
+    "limit_power_mw": 450.0,
+    "blowdown_mass_loss_pct": 1.478,
+    "limit_loss_pct": 2.0,
+    "peak_pipe_mach": 0.311,
+    "peak_pipe_darcy_dp_kpa": 6.365,
+    "peak_farm_pressure_kpa": 892.05,
+    "samples": [
+      {
+        "t_hr": 0.0,
+        "p_lock_kpa": 101.33,
+        "p_farm_kpa": 10.0,
+        "power_mw": 2.0,
+        "pipe_mach": 0.139
+      },
+      {
+        "t_hr": 2.0,
+        "p_lock_kpa": 43.4,
+        "p_farm_kpa": 521.85,
+        "power_mw": 420.0,
+        "pipe_mach": 0.141
+      },
+      {
+        "t_hr": 4.0,
+        "p_lock_kpa": 17.5,
+        "p_farm_kpa": 750.68,
+        "power_mw": 420.0,
+        "pipe_mach": 0.224
+      },
+      {
+        "t_hr": 6.0,
+        "p_lock_kpa": 3.66,
+        "p_farm_kpa": 872.96,
+        "power_mw": 185.91,
+        "pipe_mach": 0.311
+      }
+    ],
+    "status": "PASS"
+  },
+  "occupied_maintenance_f31": {
+    "amb_coil_hot_swap": {
+      "stations_total": 11,
+      "isolated_for_service": 1,
+      "remaining_active": 10,
+      "drum_depressurization_required": false,
+      "campbell_ratio_during_service_293rpm": 4.3,
+      "service_window_hr": 4.0
+    },
+    "phys11_seal_changeout": {
+      "inter_guard_pocket": "G(Y=562m) / R(Y=568m) with retractable pilot parked aft at Y=571.5..578.1m (3.50 m clear)",
+      "parking_seal_pressure_mpa": 0.35,
+      "parking_seal_safety_factor": 400.0,
+      "drum_pressure_held_kpa": 101.325,
+      "service_window_hr": 14.0,
+      "red_tag_isolation_verified": true
+    },
+    "status": "PASS"
+  },
+  "overall_status": "PASS"
+}

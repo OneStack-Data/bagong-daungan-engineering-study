@@ -1,0 +1,1923 @@
+{
+  "master_document": "bagong-daungan-2026-12-17.FCStd",
+  "master_part_count": 73,
+  "master_total_solid_volume_m3": 91172385.68,
+  "master_total_mass_t": 215218389.16,
+  "excavation_total_m3": 1407366205.7,
+  "cast_spoil_liner_used_m3": 64615526.7,
+  "spoil_utilization_pct": 4.59,
+  "pressurized_habitat_volume_m3": 1101156499.4,
+  "est_sea_level_air_inventory_t": 1348917.0,
+  "city_floor_area_6drums_km2": 8.445,
+  "farm_4tier_canopy_area_2drums_km2": 9.752,
+  "documents": [
+    {
+      "document": "bagong-daungan-2026-12-17.FCStd",
+      "part_count": 73,
+      "total_volume_m3": 91172385.68,
+      "total_mass_t": 215218389.16,
+      "by_material": {
+        "cast_spoil": {
+          "volume_m3": 64615526.71737749,
+          "mass_t": 142154158.7782305,
+          "part_count": 15
+        },
+        "aerogel_cryo": {
+          "volume_m3": 9190034.639109144,
+          "mass_t": 1102804.1566930972,
+          "part_count": 2
+        },
+        "aluminium_truss": {
+          "volume_m3": 2293669.7958210846,
+          "mass_t": 6192908.448716928,
+          "part_count": 7
+        },
+        "steel_s355": {
+          "volume_m3": 5513031.340073255,
+          "mass_t": 43277296.019575074,
+          "part_count": 39
+        },
+        "copper_alloy": {
+          "volume_m3": 118621.37520360063,
+          "mass_t": 1062847.5218242616,
+          "part_count": 3
+        },
+        "composite_deck": {
+          "volume_m3": 8590873.606800456,
+          "mass_t": 20618096.656321097,
+          "part_count": 3
+        },
+        "vectran_lcp": {
+          "volume_m3": 56529.852376331764,
+          "mass_t": 79707.0918506278,
+          "part_count": 1
+        },
+        "ice_shield_core": {
+          "volume_m3": 794098.3527828751,
+          "mass_t": 730570.4845602451,
+          "part_count": 3
+        }
+      },
+      "by_evidence_status": {
+        "BACKED_FEA": {
+          "volume_m3": 47796703.833341956,
+          "mass_t": 98953753.23954879,
+          "part_count": 19
+        },
+        "CLOSED_ENGINEERED": {
+          "volume_m3": 4281475.027621077,
+          "mass_t": 20879721.543768167,
+          "part_count": 32
+        },
+        "SETTLED_CANON": {
+          "volume_m3": 39081208.67571268,
+          "mass_t": 95372956.08301581,
+          "part_count": 21
+        },
+        "BACKED_SOLVER": {
+          "volume_m3": 12998.142868521036,
+          "mass_t": 11958.291439039353,
+          "part_count": 1
+        }
+      },
+      "parts": [
+        {
+          "name": "k0_CastSpoilLiner",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 1806440.909,
+          "surface_area_m2": 3614590.84,
+          "mass_t": 3974170.0
+        },
+        {
+          "name": "k0_AerogelInsulation_0p5m",
+          "evidence_status": "BACKED_FEA",
+          "material": "aerogel_cryo",
+          "density_kg_m3": 120.0,
+          "volume_m3": 851500.414,
+          "surface_area_m2": 3416199.27,
+          "mass_t": 102180.05
+        },
+        {
+          "name": "k0_ThermalShroud250K",
+          "evidence_status": "BACKED_FEA",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 339718.761,
+          "surface_area_m2": 3401256.09,
+          "mass_t": 917240.65
+        },
+        {
+          "name": "k0_CryoCoolantHeaders_12x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 7172.633,
+          "surface_area_m2": 47824.34,
+          "mass_t": 56305.17
+        },
+        {
+          "name": "k0_BearingPads_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 93305.302,
+          "surface_area_m2": 205271.66,
+          "mass_t": 732446.62
+        },
+        {
+          "name": "k0_BearingStationFrames_11x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 18755.444,
+          "surface_area_m2": 51659.73,
+          "mass_t": 147230.23
+        },
+        {
+          "name": "k0_MagneticRotors_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 83069.014,
+          "surface_area_m2": 189717.88,
+          "mass_t": 652091.76
+        },
+        {
+          "name": "k0_MagneticStators_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "copper_alloy",
+          "density_kg_m3": 8960.0,
+          "volume_m3": 86866.545,
+          "surface_area_m2": 155357.47,
+          "mass_t": 778324.24
+        },
+        {
+          "name": "k0_RadialStruts_11x24",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 2176.626,
+          "surface_area_m2": 10009.79,
+          "mass_t": 17086.51
+        },
+        {
+          "name": "k0_BackupRollers_11x12",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 277.2,
+          "surface_area_m2": 1301.52,
+          "mass_t": 2176.02
+        },
+        {
+          "name": "k0_PressureBarrel_G3_90mm",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 133505.75,
+          "surface_area_m2": 2966927.94,
+          "mass_t": 1048020.14
+        },
+        {
+          "name": "k0_ExternalT_RingFrames_20mPitch",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 31840.929,
+          "surface_area_m2": 241400.04,
+          "mass_t": 249951.29
+        },
+        {
+          "name": "k0_NearEndcap_G3_400mm",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 16214.938,
+          "surface_area_m2": 109416.69,
+          "mass_t": 127287.26
+        },
+        {
+          "name": "k0_FarEndcap_G3_400mm",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 16214.938,
+          "surface_area_m2": 109416.69,
+          "mass_t": 127287.26
+        },
+        {
+          "name": "k0_LabyrinthSeals_NearFar",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 2096.178,
+          "surface_area_m2": 7313.66,
+          "mass_t": 16455.0
+        },
+        {
+          "name": "k0_ScavengePlenums_1kPa_100Pa_10Pa",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 405.97,
+          "surface_area_m2": 2127.96,
+          "mass_t": 3186.86
+        },
+        {
+          "name": "k0_BellowsCarriers_NearFar",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 206.386,
+          "surface_area_m2": 1695.08,
+          "mass_t": 1620.13
+        },
+        {
+          "name": "k0_R84_OffsetBearingBridges_NearFar",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 2352.425,
+          "surface_area_m2": 3463.29,
+          "mass_t": 18466.53
+        },
+        {
+          "name": "k0_HabitableFloorDeck_112m",
+          "evidence_status": "SETTLED_CANON",
+          "material": "composite_deck",
+          "density_kg_m3": 2400.0,
+          "volume_m3": 702145.958,
+          "surface_area_m2": 2809285.98,
+          "mass_t": 1685150.3
+        },
+        {
+          "name": "k0_HubRoom_28m",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 249.356,
+          "surface_area_m2": 3351.0,
+          "mass_t": 1957.45
+        },
+        {
+          "name": "k0_NearAxisCrossing_7p2m",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 443.412,
+          "surface_area_m2": 1992.35,
+          "mass_t": 3480.79
+        },
+        {
+          "name": "k0_LiftShafts_4x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 14025.6,
+          "surface_area_m2": 9638.4,
+          "mass_t": 110100.96
+        },
+        {
+          "name": "k0_KnuckleStiffeningRings_4x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 2400.127,
+          "surface_area_m2": 16174.77,
+          "mass_t": 18841.0
+        },
+        {
+          "name": "k0_OffsetCollarHousing",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 16941.981,
+          "surface_area_m2": 7230.69,
+          "mass_t": 132994.55
+        },
+        {
+          "name": "k0_SlipRings_35kV_4x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "copper_alloy",
+          "density_kg_m3": 8960.0,
+          "volume_m3": 353.869,
+          "surface_area_m2": 1206.37,
+          "mass_t": 3170.67
+        },
+        {
+          "name": "k0_R84_UtilitySleeves_16x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 895.731,
+          "surface_area_m2": 2071.94,
+          "mass_t": 7031.49
+        },
+        {
+          "name": "k0_R84_ReactionSpokes_12x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 349.92,
+          "surface_area_m2": 1205.28,
+          "mass_t": 2746.87
+        },
+        {
+          "name": "k0_R84_TransferChambers_3x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 256.354,
+          "surface_area_m2": 1307.41,
+          "mass_t": 2012.38
+        },
+        {
+          "name": "k0_J1_Guard_G_Y562",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 19.514,
+          "surface_area_m2": 84.08,
+          "mass_t": 153.18
+        },
+        {
+          "name": "k0_J1_Guard_R_Y568",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 19.514,
+          "surface_area_m2": 84.08,
+          "mass_t": 153.18
+        },
+        {
+          "name": "k0_J1_RetractablePilot_Y571_578",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 41.054,
+          "surface_area_m2": 286.14,
+          "mass_t": 322.28
+        },
+        {
+          "name": "Drums_k1_to_k7_HollowLiners",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 12645086.36,
+          "surface_area_m2": 25302135.9,
+          "mass_t": 27819189.99
+        },
+        {
+          "name": "Drums_k1_to_k7_AerogelAndShroud",
+          "evidence_status": "BACKED_FEA",
+          "material": "aerogel_cryo",
+          "density_kg_m3": 120.0,
+          "volume_m3": 8338534.225,
+          "surface_area_m2": 47722187.53,
+          "mass_t": 1000624.11
+        },
+        {
+          "name": "Drums_k1_to_k7_BearingStations",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 1973974.131,
+          "surface_area_m2": 4214047.23,
+          "mass_t": 15495696.93
+        },
+        {
+          "name": "Drums_k1_to_k7_G3_HullsAndTRings",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 1157426.751,
+          "surface_area_m2": 22458295.9,
+          "mass_t": 9085800.0
+        },
+        {
+          "name": "Drums_k1_to_k7_Endcaps_G3_400",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 227009.13,
+          "surface_area_m2": 1531833.65,
+          "mass_t": 1782021.67
+        },
+        {
+          "name": "Drums_k1_to_k7_LabyrinthSeals_R84Bridges",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 31140.219,
+          "surface_area_m2": 75438.65,
+          "mass_t": 244450.72
+        },
+        {
+          "name": "Drums_k1_k3_k4_k5_k7_CityDecks",
+          "evidence_status": "SETTLED_CANON",
+          "material": "composite_deck",
+          "density_kg_m3": 2400.0,
+          "volume_m3": 3510729.79,
+          "surface_area_m2": 14046429.89,
+          "mass_t": 8425751.5
+        },
+        {
+          "name": "Farms_k2_k6_FourTierCropDecks",
+          "evidence_status": "SETTLED_CANON",
+          "material": "composite_deck",
+          "density_kg_m3": 2400.0,
+          "volume_m3": 4377997.858,
+          "surface_area_m2": 19462146.26,
+          "mass_t": 10507194.86
+        },
+        {
+          "name": "Farms_k2_k6_SpiderTrusses_And_700MWMains",
+          "evidence_status": "SETTLED_CANON",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 29278.086,
+          "surface_area_m2": 105556.62,
+          "mass_t": 79050.83
+        },
+        {
+          "name": "Drums_k3_k5_ShroudedFinRadiators",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 3024.0,
+          "surface_area_m2": 156074.4,
+          "mass_t": 8164.8
+        },
+        {
+          "name": "Harbour_HollowLiner_And_Dome",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 3552801.257,
+          "surface_area_m2": 4738646.66,
+          "mass_t": 7816162.76
+        },
+        {
+          "name": "Harbour_Vectran_Membrane_24mm",
+          "evidence_status": "BACKED_FEA",
+          "material": "vectran_lcp",
+          "density_kg_m3": 1410.0,
+          "volume_m3": 56529.852,
+          "surface_area_m2": 4710994.87,
+          "mass_t": 79707.09
+        },
+        {
+          "name": "Harbour_ExternalHoopRibs",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 115644.028,
+          "surface_area_m2": 209260.62,
+          "mass_t": 254416.86
+        },
+        {
+          "name": "F15_OuterLockGate_Y2_6",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 40846.546,
+          "surface_area_m2": 451212.43,
+          "mass_t": 320645.38
+        },
+        {
+          "name": "F15_InnerIceShieldDoor_10m_Y390",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "ice_shield_core",
+          "density_kg_m3": 920.0,
+          "volume_m3": 664525.131,
+          "surface_area_m2": 147374.45,
+          "mass_t": 611363.12
+        },
+        {
+          "name": "F15_DoorRetractionPockets",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 357483.0,
+          "surface_area_m2": 394139.0,
+          "mass_t": 786462.6
+        },
+        {
+          "name": "Harbour_Berths_Shrines_And_Rails",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 749108.183,
+          "surface_area_m2": 201203.32,
+          "mass_t": 5880499.24
+        },
+        {
+          "name": "YardBay_1_HollowTwinVault",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 5871175.025,
+          "surface_area_m2": 3228275.05,
+          "mass_t": 12916585.06
+        },
+        {
+          "name": "YardBay_2_HollowTwinVault",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 5892872.121,
+          "surface_area_m2": 3265821.86,
+          "mass_t": 12964318.67
+        },
+        {
+          "name": "YardBay_3_HollowTwinVault",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 5871175.025,
+          "surface_area_m2": 3228275.05,
+          "mass_t": 12916585.06
+        },
+        {
+          "name": "F26_AirStorageFarm_100Spheres",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 39360.183,
+          "surface_area_m2": 1009238.0,
+          "mass_t": 308977.43
+        },
+        {
+          "name": "F26_SupportSkirts_100x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 14886.437,
+          "surface_area_m2": 103823.35,
+          "mass_t": 116858.53
+        },
+        {
+          "name": "F26_ManifoldHeaders",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 35195.891,
+          "surface_area_m2": 58759.34,
+          "mass_t": 276287.74
+        },
+        {
+          "name": "F26_CompressorHall",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 288000.0,
+          "surface_area_m2": 28800.0,
+          "mass_t": 2260800.0
+        },
+        {
+          "name": "HubDocks_8x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 494612.347,
+          "surface_area_m2": 1238509.32,
+          "mass_t": 1088147.16
+        },
+        {
+          "name": "HubHalls_NearAndFar_16x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 118626.539,
+          "surface_area_m2": 243184.4,
+          "mass_t": 260978.38
+        },
+        {
+          "name": "HubHall_DockingPorts_24x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 885.1,
+          "surface_area_m2": 2982.75,
+          "mass_t": 6948.03
+        },
+        {
+          "name": "HarbourSpokes_DogLeg_8x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 132060.307,
+          "surface_area_m2": 66724.53,
+          "mass_t": 290532.68
+        },
+        {
+          "name": "F27_DogLegRadiationBaffles_16x",
+          "evidence_status": "BACKED_SOLVER",
+          "material": "ice_shield_core",
+          "density_kg_m3": 920.0,
+          "volume_m3": 12998.143,
+          "surface_area_m2": 12485.39,
+          "mass_t": 11958.29
+        },
+        {
+          "name": "RingTunnels_NearFar_And_Galleries",
+          "evidence_status": "SETTLED_CANON",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 269038.731,
+          "surface_area_m2": 150968.89,
+          "mass_t": 591885.21
+        },
+        {
+          "name": "YardAccessLine_Y520_Z1840",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 208384.407,
+          "surface_area_m2": 104291.18,
+          "mass_t": 458445.7
+        },
+        {
+          "name": "ExternalCoolVanes_5Sectors",
+          "evidence_status": "SETTLED_CANON",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 720000.0,
+          "surface_area_m2": 283200.0,
+          "mass_t": 1944000.0
+        },
+        {
+          "name": "FamilyReserveRadiators_4Wings",
+          "evidence_status": "SETTLED_CANON",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 480000.0,
+          "surface_area_m2": 175840.0,
+          "mass_t": 1296000.0
+        },
+        {
+          "name": "ExternalHotArray_1000K_12x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 420000.0,
+          "surface_area_m2": 188400.0,
+          "mass_t": 3297000.0
+        },
+        {
+          "name": "ExternalCryoFields_140K_200K",
+          "evidence_status": "SETTLED_CANON",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 512000.0,
+          "surface_area_m2": 224000.0,
+          "mass_t": 1382400.0
+        },
+        {
+          "name": "BM36_HarbourPitCollar_2600m",
+          "evidence_status": "SETTLED_CANON",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 26339112.808,
+          "surface_area_m2": 2633911.28,
+          "mass_t": 57946048.18
+        },
+        {
+          "name": "SurfaceCommsDishes_4x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 209648.95,
+          "surface_area_m2": 54444.33,
+          "mass_t": 566052.16
+        },
+        {
+          "name": "Tier10_FusionCavern_3GW_Liner",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 941013.855,
+          "surface_area_m2": 627482.43,
+          "mass_t": 2070230.48
+        },
+        {
+          "name": "Tier10_FusionReactors_6x500MW",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 38202.475,
+          "surface_area_m2": 15917.7,
+          "mass_t": 299889.43
+        },
+        {
+          "name": "Tier10_FusionBioShields_6x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "ice_shield_core",
+          "density_kg_m3": 920.0,
+          "volume_m3": 116575.079,
+          "surface_area_m2": 72749.86,
+          "mass_t": 107249.07
+        },
+        {
+          "name": "Tier10_Fusion35kV_Busway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "copper_alloy",
+          "density_kg_m3": 8960.0,
+          "volume_m3": 31400.961,
+          "surface_area_m2": 21384.67,
+          "mass_t": 281352.61
+        },
+        {
+          "name": "Tier10_F20_RefugeCores_80x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 53760.0,
+          "surface_area_m2": 40832.0,
+          "mass_t": 422016.0
+        }
+      ]
+    },
+    {
+      "document": "bagong-k0-drum-detail-2026-12-17.FCStd",
+      "part_count": 20,
+      "total_volume_m3": 2702238.213,
+      "total_mass_t": 7548483.38,
+      "by_material": {
+        "cast_spoil": {
+          "volume_m3": 1053757.1966572828,
+          "mass_t": 2318265.8326460226,
+          "part_count": 1
+        },
+        "aerogel_cryo": {
+          "volume_m3": 496708.57507926936,
+          "mass_t": 59605.02900951232,
+          "part_count": 1
+        },
+        "aluminium_truss": {
+          "volume_m3": 208368.14336866327,
+          "mass_t": 562593.9870953908,
+          "part_count": 2
+        },
+        "steel_s355": {
+          "volume_m3": 351644.92087947327,
+          "mass_t": 2760412.628903865,
+          "part_count": 14
+        },
+        "composite_deck": {
+          "volume_m3": 526609.468557976,
+          "mass_t": 1263862.7245391423,
+          "part_count": 1
+        },
+        "copper_alloy": {
+          "volume_m3": 65149.90862716436,
+          "mass_t": 583743.1812993927,
+          "part_count": 1
+        }
+      },
+      "by_evidence_status": {
+        "BACKED_FEA": {
+          "volume_m3": 1955192.4894352339,
+          "mass_t": 4606720.217729386,
+          "part_count": 9
+        },
+        "CLOSED_ENGINEERED": {
+          "volume_m3": 151837.80179067946,
+          "mass_t": 1191926.7440568337,
+          "part_count": 7
+        },
+        "SETTLED_CANON": {
+          "volume_m3": 595207.9219439153,
+          "mass_t": 1749836.421707105,
+          "part_count": 4
+        }
+      },
+      "parts": [
+        {
+          "name": "k0_CastLiner_Cutaway",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 1053757.197,
+          "surface_area_m2": 2112739.33,
+          "mass_t": 2318265.83
+        },
+        {
+          "name": "k0_Aerogel_Cutaway",
+          "evidence_status": "BACKED_FEA",
+          "material": "aerogel_cryo",
+          "density_kg_m3": 120.0,
+          "volume_m3": 496708.575,
+          "surface_area_m2": 1994786.91,
+          "mass_t": 59605.03
+        },
+        {
+          "name": "k0_ThermalShroud250K_Cutaway",
+          "evidence_status": "BACKED_FEA",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 198169.277,
+          "surface_area_m2": 1984867.65,
+          "mass_t": 535057.05
+        },
+        {
+          "name": "k0_PressureBarrel_G3_Cutaway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 89003.833,
+          "surface_area_m2": 1978311.96,
+          "mass_t": 698680.09
+        },
+        {
+          "name": "k0_T_RingFrames_20m_Cutaway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 21227.286,
+          "surface_area_m2": 161018.86,
+          "mass_t": 166634.2
+        },
+        {
+          "name": "k0_StreetDeck_112m_Cutaway",
+          "evidence_status": "SETTLED_CANON",
+          "material": "composite_deck",
+          "density_kg_m3": 2400.0,
+          "volume_m3": 526609.469,
+          "surface_area_m2": 2108964.48,
+          "mass_t": 1263862.72
+        },
+        {
+          "name": "k0_CellarRingGirders",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 44373.987,
+          "surface_area_m2": 142117.21,
+          "mass_t": 348335.8
+        },
+        {
+          "name": "k0_ZeroG_TransitRail",
+          "evidence_status": "SETTLED_CANON",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 10198.866,
+          "surface_area_m2": 51004.39,
+          "mass_t": 27536.94
+        },
+        {
+          "name": "k0_BearingPads_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 69978.976,
+          "surface_area_m2": 154173.75,
+          "mass_t": 549334.96
+        },
+        {
+          "name": "k0_BearingStationFrames_11x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 14066.583,
+          "surface_area_m2": 38794.96,
+          "mass_t": 110422.68
+        },
+        {
+          "name": "k0_MagneticRotors_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 62301.76,
+          "surface_area_m2": 142510.1,
+          "mass_t": 489068.82
+        },
+        {
+          "name": "k0_MagneticStators_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "copper_alloy",
+          "density_kg_m3": 8960.0,
+          "volume_m3": 65149.909,
+          "surface_area_m2": 116746.91,
+          "mass_t": 583743.18
+        },
+        {
+          "name": "k0_RadialStruts_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 1723.162,
+          "surface_area_m2": 7924.42,
+          "mass_t": 13526.82
+        },
+        {
+          "name": "k0_BackupRollers_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 231.0,
+          "surface_area_m2": 1084.6,
+          "mass_t": 1813.35
+        },
+        {
+          "name": "k0_CryoCoolantHeaders_12x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 7172.633,
+          "surface_area_m2": 47824.34,
+          "mass_t": 56305.17
+        },
+        {
+          "name": "k0_NearEndcap_G3_400_Cutaway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 11807.771,
+          "surface_area_m2": 79560.74,
+          "mass_t": 92691.0
+        },
+        {
+          "name": "k0_FarEndcap_G3_400_Cutaway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 11807.771,
+          "surface_area_m2": 79560.74,
+          "mass_t": 92691.0
+        },
+        {
+          "name": "k0_LabyrinthSeals",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 1572.134,
+          "surface_area_m2": 5524.14,
+          "mass_t": 12341.25
+        },
+        {
+          "name": "k0_R84_OffsetBridges",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 2352.425,
+          "surface_area_m2": 3463.29,
+          "mass_t": 18466.53
+        },
+        {
+          "name": "k0_LiftShafts_4x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 14025.6,
+          "surface_area_m2": 9638.4,
+          "mass_t": 110100.96
+        }
+      ]
+    },
+    {
+      "document": "bagong-f13-hub-seal-detail-2026-12-17.FCStd",
+      "part_count": 20,
+      "total_volume_m3": 41721.873,
+      "total_mass_t": 327847.26,
+      "by_material": {
+        "steel_s355": {
+          "volume_m3": 41424.070832443555,
+          "mass_t": 325178.9560346819,
+          "part_count": 19
+        },
+        "copper_alloy": {
+          "volume_m3": 297.8017473752731,
+          "mass_t": 2668.3036564824474,
+          "part_count": 1
+        }
+      },
+      "by_evidence_status": {
+        "CLOSED_ENGINEERED": {
+          "volume_m3": 25235.968079815793,
+          "mass_t": 198432.9093661405,
+          "part_count": 14
+        },
+        "SETTLED_CANON": {
+          "volume_m3": 16485.90450000304,
+          "mass_t": 129414.35032502387,
+          "part_count": 6
+        }
+      },
+      "parts": [
+        {
+          "name": "k0_NearEndcap_G3_400_Cutaway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 11807.771,
+          "surface_area_m2": 79560.74,
+          "mass_t": 92691.0
+        },
+        {
+          "name": "k0_KnuckleStiffeningRings_4x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 1800.095,
+          "surface_area_m2": 12138.44,
+          "mass_t": 14130.75
+        },
+        {
+          "name": "k0_Neck_16m_Cylinder_Flanged",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 375.684,
+          "surface_area_m2": 2746.58,
+          "mass_t": 2949.12
+        },
+        {
+          "name": "k0_2Stage_LabyrinthSeal_9Teeth",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 1613.524,
+          "surface_area_m2": 6693.66,
+          "mass_t": 12666.16
+        },
+        {
+          "name": "k0_ScavengePlenums_1kPa_100Pa_10Pa",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 304.477,
+          "surface_area_m2": 1603.62,
+          "mass_t": 2390.15
+        },
+        {
+          "name": "k0_BellowsCarrier_24Conv_3p84m",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 23.825,
+          "surface_area_m2": 2878.15,
+          "mass_t": 187.02
+        },
+        {
+          "name": "k0_VacuumExtractionNozzles_8x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 5.63,
+          "surface_area_m2": 39.69,
+          "mass_t": 44.19
+        },
+        {
+          "name": "k0_NearHubHall_Flange",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 695.077,
+          "surface_area_m2": 1678.19,
+          "mass_t": 5456.36
+        },
+        {
+          "name": "k0_SlipRings_35kV_4x_And_Brushes",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "copper_alloy",
+          "density_kg_m3": 8960.0,
+          "volume_m3": 297.802,
+          "surface_area_m2": 1176.26,
+          "mass_t": 2668.3
+        },
+        {
+          "name": "k0_OffsetCollarHousing",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 8520.471,
+          "surface_area_m2": 4199.88,
+          "mass_t": 66885.69
+        },
+        {
+          "name": "k0_NearAxisCrossing_7p2m",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 332.559,
+          "surface_area_m2": 1531.16,
+          "mass_t": 2610.59
+        },
+        {
+          "name": "k0_J1_Guard_G_Y562",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 14.636,
+          "surface_area_m2": 65.52,
+          "mass_t": 114.89
+        },
+        {
+          "name": "k0_J1_Guard_R_Y568",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 14.636,
+          "surface_area_m2": 65.52,
+          "mass_t": 114.89
+        },
+        {
+          "name": "k0_J1_RetractablePilot_Y571_578",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 30.791,
+          "surface_area_m2": 218.56,
+          "mass_t": 241.71
+        },
+        {
+          "name": "k0_R84_UtilitySleeves_16x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 895.731,
+          "surface_area_m2": 2071.94,
+          "mass_t": 7031.49
+        },
+        {
+          "name": "k0_R84_ReactionSpokes_12x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 349.92,
+          "surface_area_m2": 1205.28,
+          "mass_t": 2746.87
+        },
+        {
+          "name": "k0_R84_TransferChambers_3x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 256.354,
+          "surface_area_m2": 1307.41,
+          "mass_t": 2012.38
+        },
+        {
+          "name": "k0_HubRoom_28m",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 187.017,
+          "surface_area_m2": 2518.95,
+          "mass_t": 1468.08
+        },
+        {
+          "name": "k0_R84_RibbedOffsetBridge_Y601_610",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 170.274,
+          "surface_area_m2": 3082.02,
+          "mass_t": 1336.65
+        },
+        {
+          "name": "k0_LiftShafts_4x",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 14025.6,
+          "surface_area_m2": 9638.4,
+          "mass_t": 110100.96
+        }
+      ]
+    },
+    {
+      "document": "bagong-bearing-station-detail-2026-12-17.FCStd",
+      "part_count": 13,
+      "total_volume_m3": 54176.603,
+      "total_mass_t": 220447.94,
+      "by_material": {
+        "cast_spoil": {
+          "volume_m3": 17446.31120293504,
+          "mass_t": 38381.88464645709,
+          "part_count": 1
+        },
+        "aerogel_cryo": {
+          "volume_m3": 6196.4642599712715,
+          "mass_t": 743.5757111965526,
+          "part_count": 1
+        },
+        "aluminium_truss": {
+          "volume_m3": 2472.171618987292,
+          "mass_t": 6674.863371265688,
+          "part_count": 1
+        },
+        "steel_s355": {
+          "volume_m3": 14711.760334524728,
+          "mass_t": 115487.31862601911,
+          "part_count": 8
+        },
+        "copper_alloy": {
+          "volume_m3": 4134.2298693382145,
+          "mass_t": 37042.699629270406,
+          "part_count": 1
+        },
+        "composite_deck": {
+          "volume_m3": 9215.665699764624,
+          "mass_t": 22117.597679435097,
+          "part_count": 1
+        }
+      },
+      "by_evidence_status": {
+        "BACKED_FEA": {
+          "volume_m3": 41674.12398815566,
+          "mass_t": 172528.85759804188,
+          "part_count": 9
+        },
+        "CLOSED_ENGINEERED": {
+          "volume_m3": 3286.8132976008887,
+          "mass_t": 25801.484386166976,
+          "part_count": 3
+        },
+        "SETTLED_CANON": {
+          "volume_m3": 9215.665699764624,
+          "mass_t": 22117.597679435097,
+          "part_count": 1
+        }
+      },
+      "parts": [
+        {
+          "name": "BMP1_CastLiner_Bay",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 17446.311,
+          "surface_area_m2": 35959.55,
+          "mass_t": 38381.88
+        },
+        {
+          "name": "BMP1_Aerogel_Bay",
+          "evidence_status": "BACKED_FEA",
+          "material": "aerogel_cryo",
+          "density_kg_m3": 120.0,
+          "volume_m3": 6196.464,
+          "surface_area_m2": 25802.29,
+          "mass_t": 743.58
+        },
+        {
+          "name": "BMP1_Shroud250K_Bay",
+          "evidence_status": "BACKED_FEA",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 2472.172,
+          "surface_area_m2": 25127.26,
+          "mass_t": 6674.86
+        },
+        {
+          "name": "BMP1_BearingPad_Y820",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 5654.867,
+          "surface_area_m2": 12460.71,
+          "mass_t": 44390.7
+        },
+        {
+          "name": "BMP1_BearingFrame_Y820",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 1493.387,
+          "surface_area_m2": 3490.57,
+          "mass_t": 11723.09
+        },
+        {
+          "name": "BMP1_Rotor_48Poles",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 5471.665,
+          "surface_area_m2": 16270.16,
+          "mass_t": 42952.57
+        },
+        {
+          "name": "BMP1_Stator_48Coils",
+          "evidence_status": "BACKED_FEA",
+          "material": "copper_alloy",
+          "density_kg_m3": 8960.0,
+          "volume_m3": 4134.23,
+          "surface_area_m2": 15639.66,
+          "mass_t": 37042.7
+        },
+        {
+          "name": "BMP1_Struts_24x_Clevis",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 153.659,
+          "surface_area_m2": 735.13,
+          "mass_t": 1206.22
+        },
+        {
+          "name": "BMP1_DualWheelBogies_12x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 26.004,
+          "surface_area_m2": 125.21,
+          "mass_t": 204.13
+        },
+        {
+          "name": "BMP1_CryoHeaders_12x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 118.752,
+          "surface_area_m2": 798.47,
+          "mass_t": 932.2
+        },
+        {
+          "name": "BMP1_G3_Skin_90mm",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 1557.567,
+          "surface_area_m2": 34707.91,
+          "mass_t": 12226.9
+        },
+        {
+          "name": "BMP1_TRingFrame_Y840",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 235.859,
+          "surface_area_m2": 1789.1,
+          "mass_t": 1851.49
+        },
+        {
+          "name": "BMP1_StreetDeck_112m",
+          "evidence_status": "SETTLED_CANON",
+          "material": "composite_deck",
+          "density_kg_m3": 2400.0,
+          "volume_m3": 9215.666,
+          "surface_area_m2": 37424.27,
+          "mass_t": 22117.6
+        }
+      ]
+    },
+    {
+      "document": "bagong-harbour-and-shipyards-detail-2026-12-17.FCStd",
+      "part_count": 14,
+      "total_volume_m3": 21952543.23,
+      "total_mass_t": 53926792.24,
+      "by_material": {
+        "cast_spoil": {
+          "volume_m3": 20103782.0448866,
+          "mass_t": 44228320.49875051,
+          "part_count": 6
+        },
+        "vectran_lcp": {
+          "volume_m3": 32475.83874088832,
+          "mass_t": 45790.93262465254,
+          "part_count": 1
+        },
+        "steel_s355": {
+          "volume_m3": 1151760.2154565053,
+          "mass_t": 9041317.691333568,
+          "part_count": 6
+        },
+        "ice_shield_core": {
+          "volume_m3": 664525.1313175979,
+          "mass_t": 611363.12081219,
+          "part_count": 1
+        }
+      },
+      "by_evidence_status": {
+        "BACKED_FEA": {
+          "volume_m3": 19778774.883627485,
+          "mass_t": 43487648.83137517,
+          "part_count": 6
+        },
+        "CLOSED_ENGINEERED": {
+          "volume_m3": 1424660.1635208447,
+          "mass_t": 4558644.173607677,
+          "part_count": 7
+        },
+        "SETTLED_CANON": {
+          "volume_m3": 749108.1832532586,
+          "mass_t": 5880499.23853808,
+          "part_count": 1
+        }
+      },
+      "parts": [
+        {
+          "name": "Harbour_HollowLiner_Cutaway",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 2040405.524,
+          "surface_area_m2": 2729327.21,
+          "mass_t": 4488892.15
+        },
+        {
+          "name": "Harbour_Vectran_Membrane_24mm_Cutaway",
+          "evidence_status": "BACKED_FEA",
+          "material": "vectran_lcp",
+          "density_kg_m3": 1410.0,
+          "volume_m3": 32475.839,
+          "surface_area_m2": 2706460.33,
+          "mass_t": 45790.93
+        },
+        {
+          "name": "Harbour_ExternalHoopRibs",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 70671.351,
+          "surface_area_m2": 128122.99,
+          "mass_t": 155476.97
+        },
+        {
+          "name": "F15_OuterLockGates_Y2_6",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 25209.522,
+          "surface_area_m2": 279000.71,
+          "mass_t": 197894.75
+        },
+        {
+          "name": "F15_InnerIceShieldDoor_10m_Y390",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "ice_shield_core",
+          "density_kg_m3": 920.0,
+          "volume_m3": 664525.131,
+          "surface_area_m2": 147374.45,
+          "mass_t": 611363.12
+        },
+        {
+          "name": "F15_DoorRetractionPockets",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 357483.0,
+          "surface_area_m2": 394139.0,
+          "mass_t": 786462.6
+        },
+        {
+          "name": "Harbour_Berths_Lighters_Shrines_Rails",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 749108.183,
+          "surface_area_m2": 201203.32,
+          "mass_t": 5880499.24
+        },
+        {
+          "name": "YardBay_1_DetailedTwinVault",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 5871175.025,
+          "surface_area_m2": 3228275.05,
+          "mass_t": 12916585.06
+        },
+        {
+          "name": "YardBay_2_DetailedTwinVault",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 5892872.121,
+          "surface_area_m2": 3265821.86,
+          "mass_t": 12964318.67
+        },
+        {
+          "name": "YardBay_3_DetailedTwinVault",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 5871175.025,
+          "surface_area_m2": 3228275.05,
+          "mass_t": 12916585.06
+        },
+        {
+          "name": "F26_AirSpheres_100x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 39360.183,
+          "surface_area_m2": 1009238.0,
+          "mass_t": 308977.43
+        },
+        {
+          "name": "F26_SupportSkirts_100x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 14886.437,
+          "surface_area_m2": 103823.35,
+          "mass_t": 116858.53
+        },
+        {
+          "name": "F26_ManifoldHeaders",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 35195.891,
+          "surface_area_m2": 58759.34,
+          "mass_t": 276287.74
+        },
+        {
+          "name": "F26_CompressorHall",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 288000.0,
+          "surface_area_m2": 28800.0,
+          "mass_t": 2260800.0
+        }
+      ]
+    },
+    {
+      "document": "bagong-farm-drum-detail-2026-12-17.FCStd",
+      "part_count": 8,
+      "total_volume_m3": 2710314.685,
+      "total_mass_t": 7347404.45,
+      "by_material": {
+        "cast_spoil": {
+          "volume_m3": 1053757.1966572667,
+          "mass_t": 2318265.8326459867,
+          "part_count": 1
+        },
+        "steel_s355": {
+          "volume_m3": 193054.98845158322,
+          "mass_t": 1515481.6593449283,
+          "part_count": 5
+        },
+        "composite_deck": {
+          "volume_m3": 1459332.6194455205,
+          "mass_t": 3502398.286669249,
+          "part_count": 1
+        },
+        "aluminium_truss": {
+          "volume_m3": 4169.879999999966,
+          "mass_t": 11258.675999999907,
+          "part_count": 1
+        }
+      },
+      "by_evidence_status": {
+        "BACKED_FEA": {
+          "volume_m3": 1112073.0102895314,
+          "mass_t": 2776044.9696592647,
+          "part_count": 2
+        },
+        "CLOSED_ENGINEERED": {
+          "volume_m3": 125659.97205044393,
+          "mass_t": 986430.7805959848,
+          "part_count": 3
+        },
+        "SETTLED_CANON": {
+          "volume_m3": 1472581.702214395,
+          "mass_t": 3584928.7044049143,
+          "part_count": 3
+        }
+      },
+      "parts": [
+        {
+          "name": "k2_CastLiner_Cutaway",
+          "evidence_status": "BACKED_FEA",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 1053757.197,
+          "surface_area_m2": 2112739.33,
+          "mass_t": 2318265.83
+        },
+        {
+          "name": "k2_BearingPads_11x",
+          "evidence_status": "BACKED_FEA",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 58315.814,
+          "surface_area_m2": 128514.79,
+          "mass_t": 457779.14
+        },
+        {
+          "name": "k2_G3_Hull_Cutaway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 83441.094,
+          "surface_area_m2": 1854689.97,
+          "mass_t": 655012.58
+        },
+        {
+          "name": "k2_T_RingFrames_20m",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 21227.286,
+          "surface_area_m2": 161018.86,
+          "mass_t": 166634.2
+        },
+        {
+          "name": "k2_Endcaps_G3_400_Cutaway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 20991.592,
+          "surface_area_m2": 141455.84,
+          "mass_t": 164784.0
+        },
+        {
+          "name": "k2_FourTierCropDecks_112_82m",
+          "evidence_status": "SETTLED_CANON",
+          "material": "composite_deck",
+          "density_kg_m3": 2400.0,
+          "volume_m3": 1459332.619,
+          "surface_area_m2": 6494582.09,
+          "mass_t": 3502398.29
+        },
+        {
+          "name": "k2_SpiderTrusses_12x10",
+          "evidence_status": "SETTLED_CANON",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 4169.88,
+          "surface_area_m2": 23554.8,
+          "mass_t": 11258.68
+        },
+        {
+          "name": "k2_DualCoolingMains_700MW",
+          "evidence_status": "SETTLED_CANON",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 9079.203,
+          "surface_area_m2": 21371.91,
+          "mass_t": 71271.74
+        }
+      ]
+    },
+    {
+      "document": "bagong-power-and-refuge-cavern-2026-12-17.FCStd",
+      "part_count": 5,
+      "total_volume_m3": 1133912.37,
+      "total_mass_t": 2811473.6,
+      "by_material": {
+        "cast_spoil": {
+          "volume_m3": 941013.8548776272,
+          "mass_t": 2070230.48073078,
+          "part_count": 1
+        },
+        "steel_s355": {
+          "volume_m3": 44922.4751473846,
+          "mass_t": 352641.4299069691,
+          "part_count": 2
+        },
+        "ice_shield_core": {
+          "volume_m3": 116575.07859675612,
+          "mass_t": 107249.07230901564,
+          "part_count": 1
+        },
+        "copper_alloy": {
+          "volume_m3": 31400.96137086628,
+          "mass_t": 281352.61388296186,
+          "part_count": 1
+        }
+      },
+      "by_evidence_status": {
+        "CLOSED_ENGINEERED": {
+          "volume_m3": 1133912.3699926343,
+          "mass_t": 2811473.5968297264,
+          "part_count": 5
+        }
+      },
+      "parts": [
+        {
+          "name": "FusionCavern_3GW_Liner",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 941013.855,
+          "surface_area_m2": 627482.43,
+          "mass_t": 2070230.48
+        },
+        {
+          "name": "FusionReactors_6x500MWe",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 38202.475,
+          "surface_area_m2": 15917.7,
+          "mass_t": 299889.43
+        },
+        {
+          "name": "FusionBioShields_6x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "ice_shield_core",
+          "density_kg_m3": 920.0,
+          "volume_m3": 116575.079,
+          "surface_area_m2": 72749.86,
+          "mass_t": 107249.07
+        },
+        {
+          "name": "Fusion35kV_Busway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "copper_alloy",
+          "density_kg_m3": 8960.0,
+          "volume_m3": 31400.961,
+          "surface_area_m2": 21384.67,
+          "mass_t": 281352.61
+        },
+        {
+          "name": "k0_F20_RefugeCores_10x",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 6720.0,
+          "surface_area_m2": 5104.0,
+          "mass_t": 52752.0
+        }
+      ]
+    },
+    {
+      "document": "bagong-street-to-rock-townhouse-1to1-2026-12-17.FCStd",
+      "part_count": 15,
+      "total_volume_m3": 12384.453,
+      "total_mass_t": 26162.01,
+      "by_material": {
+        "cast_spoil": {
+          "volume_m3": 10954.086,
+          "mass_t": 19447.4247,
+          "part_count": 3
+        },
+        "aluminium_truss": {
+          "volume_m3": 231.78096000000042,
+          "mass_t": 625.8085920000012,
+          "part_count": 2
+        },
+        "steel_s355": {
+          "volume_m3": 622.8752000000001,
+          "mass_t": 4889.57032,
+          "part_count": 5
+        },
+        "copper_alloy": {
+          "volume_m3": 55.983181086970106,
+          "mass_t": 501.60930253925216,
+          "part_count": 1
+        },
+        "composite_deck": {
+          "volume_m3": 489.62765053973396,
+          "mass_t": 667.4971993508268,
+          "part_count": 3
+        },
+        "ice_shield_core": {
+          "volume_m3": 30.1,
+          "mass_t": 30.1,
+          "part_count": 1
+        }
+      },
+      "by_evidence_status": {
+        "CLOSED_ENGINEERED": {
+          "volume_m3": 12384.452991626704,
+          "mass_t": 26162.01011389008,
+          "part_count": 15
+        }
+      },
+      "parts": [
+        {
+          "name": "T11_CryoGroutedAsteroidRock",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "cast_spoil",
+          "density_kg_m3": 1700.0,
+          "volume_m3": 8553.6,
+          "surface_area_m2": 2916.0,
+          "mass_t": 14541.12
+        },
+        {
+          "name": "T11_CastSpoilLiner_2p2m",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "cast_spoil",
+          "density_kg_m3": 2200.0,
+          "volume_m3": 1900.8,
+          "surface_area_m2": 1992.0,
+          "mass_t": 4181.76
+        },
+        {
+          "name": "T11_InterceptShield_200K_MLI",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 172.8,
+          "surface_area_m2": 1752.0,
+          "mass_t": 466.56
+        },
+        {
+          "name": "T11_ShroudedFinRadiators_119m",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "aluminium_truss",
+          "density_kg_m3": 2700.0,
+          "volume_m3": 58.981,
+          "surface_area_m2": 2069.02,
+          "mass_t": 159.25
+        },
+        {
+          "name": "T11_G3_SteelHull_90mm",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 77.76,
+          "surface_area_m2": 1738.8,
+          "mass_t": 610.42
+        },
+        {
+          "name": "T11_ExternalT_RingFrames",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 16.704,
+          "surface_area_m2": 159.31,
+          "mass_t": 131.13
+        },
+        {
+          "name": "T11_CellarBoxGirders_5p85m",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 240.45,
+          "surface_area_m2": 1093.95,
+          "mass_t": 1887.53
+        },
+        {
+          "name": "T11_ECLSS_35kV_Piping",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "copper_alloy",
+          "density_kg_m3": 8960.0,
+          "volume_m3": 55.983,
+          "surface_area_m2": 274.54,
+          "mass_t": 501.61
+        },
+        {
+          "name": "T11_F20_CellarRefugeVault",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 227.59,
+          "surface_area_m2": 912.36,
+          "mass_t": 1786.58
+        },
+        {
+          "name": "T11_StreetDeck_Slab",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "composite_deck",
+          "density_kg_m3": 1900.0,
+          "volume_m3": 172.8,
+          "surface_area_m2": 1752.0,
+          "mass_t": 328.32
+        },
+        {
+          "name": "T11_SoilTerrace_1p15m",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "cast_spoil",
+          "density_kg_m3": 1450.0,
+          "volume_m3": 499.686,
+          "surface_area_m2": 989.26,
+          "mass_t": 724.54
+        },
+        {
+          "name": "T11_Streetcar_Tramway",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "steel_s355",
+          "density_kg_m3": 7850.0,
+          "volume_m3": 60.371,
+          "surface_area_m2": 154.42,
+          "mass_t": 473.91
+        },
+        {
+          "name": "T11_3Storey_Townhouse_Frame",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "composite_deck",
+          "density_kg_m3": 1100.0,
+          "volume_m3": 296.087,
+          "surface_area_m2": 2773.29,
+          "mass_t": 325.7
+        },
+        {
+          "name": "T11_WaterCanal",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "ice_shield_core",
+          "density_kg_m3": 1000.0,
+          "volume_m3": 30.1,
+          "surface_area_m2": 171.82,
+          "mass_t": 30.1
+        },
+        {
+          "name": "T11_BoulevardTrees",
+          "evidence_status": "CLOSED_ENGINEERED",
+          "material": "composite_deck",
+          "density_kg_m3": 650.0,
+          "volume_m3": 20.74,
+          "surface_area_m2": 64.51,
+          "mass_t": 13.48
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[package]
+name = "bagong-daungan-solvers"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Standalone zero-dependency physics, structural, ECLSS, and 1M-history 3D CSG radiation Monte Carlo solvers for the Bagong Daungan asteroid habitat study ((39282) 2001 BM36)."
+repository = "https://github.com/OneStack-Data/bagong-daungan-engineering-study"
+homepage = "https://onestack-data.github.io/bagong-daungan-engineering-study/"

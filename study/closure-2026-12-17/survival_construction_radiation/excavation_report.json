@@ -1,0 +1,23 @@
+{
+  "wing_fin_overburden_closure": {
+    "previous_single_wing_loss_kpa": 8.558,
+    "overburden_limit_kpa": 8.0,
+    "independent_subbanks": 8,
+    "remaining_effective_flow_fraction": 0.918,
+    "upgraded_single_bank_loss_kpa": 7.654,
+    "target_ceiling_kpa": 7.85,
+    "status": "PASS"
+  },
+  "calculix_thrust_shoulder_1145mn": {
+    "calculix_deck": "research\\asteroid-base-engineering\\closure-2026-12-17\\survival_construction_radiation\\decks\\excavation_thrust_shoulder.inp",
+    "thrust_load_mn": 1145.1,
+    "previous_collar_deficit_mn": 466.5,
+    "resolved_shoulder_width_m": 3.2,
+    "n_basalt_rock_anchors": 240,
+    "shoulder_max_vm_mpa": 0.411,
+    "anchor_rock_max_vm_mpa": 0.011,
+    "max_displacement_mm": 0.446,
+    "status": "PASS"
+  },
+  "overall_status": "PASS"
+}

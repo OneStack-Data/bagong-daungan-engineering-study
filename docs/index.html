@@ -149,13 +149,13 @@
     <section class="card">
       <div class="row" style="margin-bottom:10px;">
         <div>
-          <p class="eyebrow" id="vid-eyebrow">Gameplay-First Viral Cut · In-Engine Rust + 3D WebGL + Engineering Receipts</p>
-          <h2 id="vid-heading">Watch the 60s Launch Cut (or Full 2:14 Documentary)</h2>
+          <p class="eyebrow" id="vid-eyebrow">5-Act Walkthrough · Live Moving 3D CAD → Rotating Seals &amp; Bearings → Blender Eye-Level Walk → Playable Game</p>
+          <h2 id="vid-heading">Watch the 1:23 CAD → Engineering → Blender Walkthrough</h2>
         </div>
-        <span class="mono small" id="vid-meta">1920×1080 · 24 fps · 1:00 · H.264</span>
+        <span class="mono small" id="vid-meta">1920×1080 · 24 fps · 1:23 · H.264</span>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-        <button class="btn active" id="vid-btn-viral">60s Gameplay + Engineering Cut (X Launch)</button>
+        <button class="btn active" id="vid-btn-viral">1:23 CAD → Engineering → Blender Walkthrough</button>
         <button class="btn" id="vid-btn-doc">2:14 Full 10-Chapter Engineering Documentary</button>
       </div>
       <div class="video-wrap">
@@ -437,13 +437,13 @@
       chapterBtns.classList.toggle('hidden', isViral);
       vidSrc.src = isViral ? './bagong-daungan-viral-x-cut.mp4' : './bagong-daungan-showcase-web.mp4';
       vidMeta.textContent = isViral
-        ? '1920×1080 · 24 fps · 1:00 · H.264'
+        ? '1920×1080 · 24 fps · 1:23 · H.264'
         : '1280×720 web · 24 fps · 2:14 · 10 Chapters · H.264';
       vidEyebrow.textContent = isViral
-        ? 'Gameplay-First Viral Cut · In-Engine Rust + 3D WebGL + Engineering Receipts'
+        ? '5-Act Walkthrough · Live Moving 3D CAD → Rotating Seals & Bearings → Blender Eye-Level Walk → Playable Game'
         : 'Full 10-Chapter Engineering Documentary (Full 1080p master on GitHub Release)';
       vidHeading.textContent = isViral
-        ? 'Watch the 60s Launch Cut (or Full 2:14 Documentary)'
+        ? 'Watch the 1:23 CAD → Engineering → Blender Walkthrough'
         : 'Watch the 2:14 Full Engineering Documentary';
       vid.load();
     }
